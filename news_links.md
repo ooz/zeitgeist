@@ -4,346 +4,332 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### euro
-
-* [https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen](https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen-a-de41e408-f704-449b-878d-64acd9cafbce#ref=rss)
-* [https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets](https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets-a-1d6e7686-ad9e-4f37-a3c1-5b569b42072f#ref=rss)
-### laufen
-
-* [https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen](https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen-a-c2fcf6c2-ba55-4be7-8707-29ea81a45bcd#ref=rss)
-* [https://www.spiegel.de/sport/fussball/dfb-pokal-so-sehen-sie-die-achtelfinalspiele-live-im-tv](https://www.spiegel.de/sport/fussball/dfb-pokal-so-sehen-sie-die-achtelfinalspiele-live-im-tv-a-d80554cb-3959-4efa-b3c1-865f3117451e#ref=rss)
-* [https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen](https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen-a-24c9921a-ca55-447b-b6b5-be73ca765c88#ref=rss)
-### rente
-
-* [https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss](https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss)
-### koalition
-
-* [https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss](https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss)
-* [https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien](https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien-a-5ebed0ec-3cc8-4da7-97e5-9b5eca686d05#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### regierung
-
-* [https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss](https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss)
-* [https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien](https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien-a-5ebed0ec-3cc8-4da7-97e5-9b5eca686d05#ref=rss)
-### menschen
-
-* [https://www.spiegel.de/panorama/justiz/nevada-us-bestatter-soll-asche-von-hunderten-menschen-in-der-wueste-verteilt-haben](https://www.spiegel.de/panorama/justiz/nevada-us-bestatter-soll-asche-von-hunderten-menschen-in-der-wueste-verteilt-haben-a-071771b8-16f9-4975-864a-a5dfd61c834f#ref=rss)
-* [https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze](https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze-a-e97bb673-6f10-4266-8900-40d00fd77537#ref=rss)
-* [https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot](https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot-a-552c30ba-48c5-4069-8f71-723fcee906d1#ref=rss)
-### viele
-
-* [https://www.spiegel.de/panorama/justiz/nevada-us-bestatter-soll-asche-von-hunderten-menschen-in-der-wueste-verteilt-haben](https://www.spiegel.de/panorama/justiz/nevada-us-bestatter-soll-asche-von-hunderten-menschen-in-der-wueste-verteilt-haben-a-071771b8-16f9-4975-864a-a5dfd61c834f#ref=rss)
-* [https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig](https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig-a-6443918a-6165-43aa-8eb0-a240adc8fd3c#ref=rss)
-* [https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen](https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen-a-24c9921a-ca55-447b-b6b5-be73ca765c88#ref=rss)
-### trump
-
-* [https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien](https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien-a-5ebed0ec-3cc8-4da7-97e5-9b5eca686d05#ref=rss)
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-* [https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt](https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss)
-### kim
-
-* [https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur](https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss)
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### hannover
-
-* [https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen](https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen-a-3a294cba-555c-4d06-923d-c7e79d0ae2f2#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze](https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze-a-e97bb673-6f10-4266-8900-40d00fd77537#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-in-deutschland-dezember-startet-mit-nebel-frost-und-sonne](https://www.spiegel.de/panorama/wetter-in-deutschland-dezember-startet-mit-nebel-frost-und-sonne-a-54231ca7-7edf-456b-b420-e96ab782de27#ref=rss)
-* [https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg](https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss)
-### schauspielerin
-
-* [https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg](https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### quentin
-
-* [https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen](https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen-a-8a2d8859-c2e5-4e01-9878-6c4f1bff8df8#ref=rss)
-### tarantino
-
-* [https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen](https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen-a-8a2d8859-c2e5-4e01-9878-6c4f1bff8df8#ref=rss)
-### alter
-
-* [https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen](https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen-a-8a2d8859-c2e5-4e01-9878-6c4f1bff8df8#ref=rss)
-* [https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben](https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss)
-### eigentlich
-
-* [https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen](https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen-a-8a2d8859-c2e5-4e01-9878-6c4f1bff8df8#ref=rss)
-* [https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt](https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt-a-03c3d30d-14d8-4a75-8bb5-afea73ac3364#ref=rss)
-### 63
-
-* [https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen](https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen-a-8a2d8859-c2e5-4e01-9878-6c4f1bff8df8#ref=rss)
-* [https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss](https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss)
-### kommen
-
-* [https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen](https://www.spiegel.de/kultur/kino/quentin-tarantino-will-alte-maenner-filme-drehen-a-8a2d8859-c2e5-4e01-9878-6c4f1bff8df8#ref=rss)
-* [https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets](https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets-a-1d6e7686-ad9e-4f37-a3c1-5b569b42072f#ref=rss)
-### mutmaßliche
-
-* [https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen](https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen-a-c2fcf6c2-ba55-4be7-8707-29ea81a45bcd#ref=rss)
-* [https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot](https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot-a-552c30ba-48c5-4069-8f71-723fcee906d1#ref=rss)
-### trier
-
-* [https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen](https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen-a-c2fcf6c2-ba55-4be7-8707-29ea81a45bcd#ref=rss)
-### ermittlungen
-
-* [https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen](https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen-a-c2fcf6c2-ba55-4be7-8707-29ea81a45bcd#ref=rss)
-### möglichen
-
-* [https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen](https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen-a-c2fcf6c2-ba55-4be7-8707-29ea81a45bcd#ref=rss)
-### laut
-
-* [https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen](https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen-a-c2fcf6c2-ba55-4be7-8707-29ea81a45bcd#ref=rss)
-* [https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig](https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig-a-6443918a-6165-43aa-8eb0-a240adc8fd3c#ref=rss)
-### polizei
-
-* [https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen](https://www.spiegel.de/panorama/justiz/mutmassliche-anschlagsplaene-in-trier-generalstaatsanwaltschaft-koblenz-uebernimmt-ermittlungen-a-c2fcf6c2-ba55-4be7-8707-29ea81a45bcd#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen](https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen-a-3a294cba-555c-4d06-923d-c7e79d0ae2f2#ref=rss)
-### premierminister
-
-* [https://www.spiegel.de/sport/schwimmen-kanadas-premierminister-mark-carney-kritisiert-verband-nach-verlegung-von-wettkaempfen](https://www.spiegel.de/sport/schwimmen-kanadas-premierminister-mark-carney-kritisiert-verband-nach-verlegung-von-wettkaempfen-a-53c38ade-b112-4a1d-b317-2d64195e282d#ref=rss)
-### mark
-
-* [https://www.spiegel.de/sport/schwimmen-kanadas-premierminister-mark-carney-kritisiert-verband-nach-verlegung-von-wettkaempfen](https://www.spiegel.de/sport/schwimmen-kanadas-premierminister-mark-carney-kritisiert-verband-nach-verlegung-von-wettkaempfen-a-53c38ade-b112-4a1d-b317-2d64195e282d#ref=rss)
-### carney
-
-* [https://www.spiegel.de/sport/schwimmen-kanadas-premierminister-mark-carney-kritisiert-verband-nach-verlegung-von-wettkaempfen](https://www.spiegel.de/sport/schwimmen-kanadas-premierminister-mark-carney-kritisiert-verband-nach-verlegung-von-wettkaempfen-a-53c38ade-b112-4a1d-b317-2d64195e282d#ref=rss)
-### pedro
-
-* [https://www.spiegel.de/kultur/kino/pedro-pascal-nannte-sich-alexander-um-rollen-am-theater-zu-bekommen](https://www.spiegel.de/kultur/kino/pedro-pascal-nannte-sich-alexander-um-rollen-am-theater-zu-bekommen-a-6be03863-1f94-4582-99c6-f7bb1ce4d31c#ref=rss)
-### pascal
-
-* [https://www.spiegel.de/kultur/kino/pedro-pascal-nannte-sich-alexander-um-rollen-am-theater-zu-bekommen](https://www.spiegel.de/kultur/kino/pedro-pascal-nannte-sich-alexander-um-rollen-am-theater-zu-bekommen-a-6be03863-1f94-4582-99c6-f7bb1ce4d31c#ref=rss)
-### spd
-
-* [https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss](https://www.spiegel.de/politik/rente-koalition-einigt-sich-auf-kompromiss-a-7c3bf2bc-fbdd-439a-9433-30667cff8724#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### proteinpulver
-
-* [https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig](https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig-a-6443918a-6165-43aa-8eb0-a240adc8fd3c#ref=rss)
-### stiftung
-
-* [https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig](https://www.spiegel.de/gesundheit/proteinpulver-sind-laut-stiftung-warentest-ueberfluessig-a-6443918a-6165-43aa-8eb0-a240adc8fd3c#ref=rss)
-* [https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen](https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen-a-de41e408-f704-449b-878d-64acd9cafbce#ref=rss)
-### eisenkot
-
-* [https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien](https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien-a-5ebed0ec-3cc8-4da7-97e5-9b5eca686d05#ref=rss)
-### netanyahu
-
-* [https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien](https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien-a-5ebed0ec-3cc8-4da7-97e5-9b5eca686d05#ref=rss)
-### uspräsident
-
-* [https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien](https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien-a-5ebed0ec-3cc8-4da7-97e5-9b5eca686d05#ref=rss)
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### iran
-
-* [https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien](https://www.spiegel.de/politik/israel-gadi-eisenkot-verhandelt-neue-regierung-benjamin-netanyahu-warnt-vor-koalition-mit-arabischen-parteien-a-5ebed0ec-3cc8-4da7-97e5-9b5eca686d05#ref=rss)
-* [https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg](https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss)
-### ford
-
-* [https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln](https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss)
 ### köln
 
-* [https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln](https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss)
-### obdachloser
+* [https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut](https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut-a-ecc10d79-567b-4881-993b-dfbb171cac05#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia](https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+### ford
 
-* [https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen](https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen-a-de41e408-f704-449b-878d-64acd9cafbce#ref=rss)
-### 200
+* [https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut](https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut-a-ecc10d79-567b-4881-993b-dfbb171cac05#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia](https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+### mehr
 
-* [https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen](https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen-a-de41e408-f704-449b-878d-64acd9cafbce#ref=rss)
-### mütter
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia](https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss)
+* [https://www.spiegel.de/ausland/russland-wegen-verschwindens-von-kindern-nach-krim-annexion-verurteilt](https://www.spiegel.de/ausland/russland-wegen-verschwindens-von-kindern-nach-krim-annexion-verurteilt-a-08e30bd7-8967-4cba-a87e-b67d85217f0e#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/xerox-in-grossbritannien-qr-codes-auf-druckern-fuehren-zu-pornoseite](https://www.spiegel.de/netzwelt/web/xerox-in-grossbritannien-qr-codes-auf-druckern-fuehren-zu-pornoseite-a-b045c0ac-acdc-4a96-8615-faf34eff5321#ref=rss)
+* [https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet](https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet-a-8bed8e54-e94c-43e5-a2b7-5ce8a92a987e#ref=rss)
+### jobs
 
-* [https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen](https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen-a-de41e408-f704-449b-878d-64acd9cafbce#ref=rss)
-### jahr
-
-* [https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen](https://www.spiegel.de/panorama/stuttgart-obdachloser-schwalbe-spendete-200-euro-fuer-alleinerziehende-muetter-nun-sind-150-000-euro-zusammengekommen-a-de41e408-f704-449b-878d-64acd9cafbce#ref=rss)
-* [https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze](https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze-a-e97bb673-6f10-4266-8900-40d00fd77537#ref=rss)
-### erstmals
-
-* [https://www.spiegel.de/sport/fussball/dfb-pokal-so-sehen-sie-die-achtelfinalspiele-live-im-tv](https://www.spiegel.de/sport/fussball/dfb-pokal-so-sehen-sie-die-achtelfinalspiele-live-im-tv-a-d80554cb-3959-4efa-b3c1-865f3117451e#ref=rss)
-* [https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets](https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets-a-1d6e7686-ad9e-4f37-a3c1-5b569b42072f#ref=rss)
-### nordkoreas
-
-* [https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur](https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss)
-### jong
-
-* [https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur](https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss)
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### un
-
-* [https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur](https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss)
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### welt
-
-* [https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur](https://www.spiegel.de/ausland/tochter-von-nordkoreas-kim-jong-un-prinzessin-der-diktatur-a-93eb1f5e-e2e2-470f-8e7d-6cd5369dc462#ref=rss)
-* [https://www.spiegel.de/kultur/literatur/unsere-leser-haben-entschieden-welches-sind-die-tollsten-bibliotheken-der-welt](https://www.spiegel.de/kultur/literatur/unsere-leser-haben-entschieden-welches-sind-die-tollsten-bibliotheken-der-welt-a-ff19b5f6-487b-4051-be34-f55f3122a27c#ref=rss)
-### hochschule
-
-* [https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen](https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen-a-3a294cba-555c-4d06-923d-c7e79d0ae2f2#ref=rss)
-### professor
-
-* [https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen](https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen-a-3a294cba-555c-4d06-923d-c7e79d0ae2f2#ref=rss)
-### geschlossen
-
-* [https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen](https://www.spiegel.de/panorama/justiz/hannover-campus-linden-der-hochschule-hannover-bleibt-nach-angriff-auf-professor-geschlossen-a-3a294cba-555c-4d06-923d-c7e79d0ae2f2#ref=rss)
-### tickets
-
-* [https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets](https://www.spiegel.de/sport/fussball/fussball-wm-der-frauen-so-kommen-fans-an-tickets-a-1d6e7686-ad9e-4f37-a3c1-5b569b42072f#ref=rss)
-### schweiz
-
-* [https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze](https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze-a-e97bb673-6f10-4266-8900-40d00fd77537#ref=rss)
-### fordert
-
-* [https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze](https://www.spiegel.de/wissenschaft/technik/boellerverbote-in-der-schweiz-und-den-niederlanden-es-lebe-die-wunderkerze-a-e97bb673-6f10-4266-8900-40d00fd77537#ref=rss)
-* [https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt](https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss)
-### xi
-
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### jinping
-
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### empfängt
-
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### beziehungen
-
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-### donald
-
-* [https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten](https://www.spiegel.de/politik/china-xi-jinping-empfaengt-kim-jong-un-zu-erstem-staatsbesuch-seit-jahrzehnten-a-5ddbdbce-b58c-4471-b5e9-0e6e877d795c#ref=rss)
-* [https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt](https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss)
-### merz
-
-* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-merz-besucht-den-vatikan-und-bringt-zverev-tennisschlaeger-mit](https://www.spiegel.de/sport/tennis/papst-leo-xiv-merz-besucht-den-vatikan-und-bringt-zverev-tennisschlaeger-mit-a-12cfd6bd-c5b4-4f45-8b50-db3dac0840e2#ref=rss)
-### bekam
-
-* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-merz-besucht-den-vatikan-und-bringt-zverev-tennisschlaeger-mit](https://www.spiegel.de/sport/tennis/papst-leo-xiv-merz-besucht-den-vatikan-und-bringt-zverev-tennisschlaeger-mit-a-12cfd6bd-c5b4-4f45-8b50-db3dac0840e2#ref=rss)
-* [https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg](https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss)
-### nebel
-
-* [https://www.spiegel.de/panorama/wetter-in-deutschland-dezember-startet-mit-nebel-frost-und-sonne](https://www.spiegel.de/panorama/wetter-in-deutschland-dezember-startet-mit-nebel-frost-und-sonne-a-54231ca7-7edf-456b-b420-e96ab782de27#ref=rss)
-### woche
-
-* [https://www.spiegel.de/panorama/wetter-in-deutschland-dezember-startet-mit-nebel-frost-und-sonne](https://www.spiegel.de/panorama/wetter-in-deutschland-dezember-startet-mit-nebel-frost-und-sonne-a-54231ca7-7edf-456b-b420-e96ab782de27#ref=rss)
-* [https://www.spiegel.de/fitness/fitness-simpel-aber-effektiv-warum-wandsitzen-auch-dem-herz-hilft](https://www.spiegel.de/fitness/fitness-simpel-aber-effektiv-warum-wandsitzen-auch-dem-herz-hilft-a-231c01af-b19c-46fe-976e-8300ffbe74e1#ref=rss)
-### wann
-
-* [https://www.spiegel.de/karriere/pflege-zu-hause-wann-eine-betreuungsagentur-serioes-arbeitet](https://www.spiegel.de/karriere/pflege-zu-hause-wann-eine-betreuungsagentur-serioes-arbeitet-a-63615dd8-9ba5-462a-ad26-62ebea73793f#ref=rss)
-* [https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen](https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen-a-24c9921a-ca55-447b-b6b5-be73ca765c88#ref=rss)
-### sagen
-
-* [https://www.spiegel.de/karriere/pflege-zu-hause-wann-eine-betreuungsagentur-serioes-arbeitet](https://www.spiegel.de/karriere/pflege-zu-hause-wann-eine-betreuungsagentur-serioes-arbeitet-a-63615dd8-9ba5-462a-ad26-62ebea73793f#ref=rss)
-* [https://www.spiegel.de/fitness/fitness-simpel-aber-effektiv-warum-wandsitzen-auch-dem-herz-hilft](https://www.spiegel.de/fitness/fitness-simpel-aber-effektiv-warum-wandsitzen-auch-dem-herz-hilft-a-231c01af-b19c-46fe-976e-8300ffbe74e1#ref=rss)
-### forschenden
-
-* [https://www.spiegel.de/karriere/pflege-zu-hause-wann-eine-betreuungsagentur-serioes-arbeitet](https://www.spiegel.de/karriere/pflege-zu-hause-wann-eine-betreuungsagentur-serioes-arbeitet-a-63615dd8-9ba5-462a-ad26-62ebea73793f#ref=rss)
-* [https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt](https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt-a-03c3d30d-14d8-4a75-8bb5-afea73ac3364#ref=rss)
-### nfl
-
-* [https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben](https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss)
-### haloti
-
-* [https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben](https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss)
-### ngata
-
-* [https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben](https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss)
-### 42
-
-* [https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben](https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss)
-### jahren
-
-* [https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben](https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss)
-### gestorben
-
-* [https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben](https://www.spiegel.de/sport/american-football/nfl-defensivstar-haloti-ngata-mit-42-jahren-gestorben-a-f9aabff6-9a56-455b-a83e-82d2ae7d1b8c#ref=rss)
-### macron
-
-* [https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt](https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss)
-### le
-
-* [https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt](https://www.spiegel.de/politik/frankreich-wahlkampf-warum-macron-trumps-einmischung-zugunsten-le-pens-ablehnt-a-16d36845-7ccf-41e3-983b-7aec5b064c63#ref=rss)
-### dolly
-
-* [https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt](https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt-a-03c3d30d-14d8-4a75-8bb5-afea73ac3364#ref=rss)
-### parton
-
-* [https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt](https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt-a-03c3d30d-14d8-4a75-8bb5-afea73ac3364#ref=rss)
-### sängerin
-
-* [https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt](https://www.spiegel.de/panorama/leute/dolly-parton-tiefseewurm-nach-saengerin-benannt-a-03c3d30d-14d8-4a75-8bb5-afea73ac3364#ref=rss)
-### karibik
-
-* [https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot](https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot-a-552c30ba-48c5-4069-8f71-723fcee906d1#ref=rss)
-### eigenen
-
-* [https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot](https://www.spiegel.de/politik/karibik-sechs-tote-bei-us-angriff-auf-mutmassliches-schmugglerboot-a-552c30ba-48c5-4069-8f71-723fcee906d1#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot](https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss)
+* [https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein](https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein-a-6a8a6441-9100-483c-94e9-cc8413da07bb#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz](https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz-a-5fe90e8b-1758-469c-bae4-1d6f777bd4a8#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
 ### afd
 
-* [https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen](https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen-a-33a09c5c-a7e3-4596-861b-bc3817fb07bf#ref=rss)
-### eubehörde
+* [https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte](https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte-a-fa99e566-b61f-427a-84a3-ffd1b3c9484b#ref=rss)
+### fall
 
-* [https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen](https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen-a-33a09c5c-a7e3-4596-861b-bc3817fb07bf#ref=rss)
-### status
+* [https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede](https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede-a-f281adc7-3021-48a3-b9e3-adc8ffe3ae0c#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen](https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen-a-c553656c-175e-4b60-8570-032a6633d76b#ref=rss)
+* [https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia](https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia-a-6e9557d1-c51f-41ad-af34-31798cdf01ca#ref=rss)
+### kirche
 
-* [https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen](https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen-a-33a09c5c-a7e3-4596-861b-bc3817fb07bf#ref=rss)
-### parteienfamilie
+* [https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck](https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck-a-0a0f9d7e-24a7-4074-b869-fd0c1b648886#ref=rss)
+* [https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand](https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand-a-2b59c26c-c908-429e-9e15-3142ab2a2508#ref=rss)
+### papst
 
-* [https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen](https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen-a-33a09c5c-a7e3-4596-861b-bc3817fb07bf#ref=rss)
-### äußerungen
+* [https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck](https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck-a-0a0f9d7e-24a7-4074-b869-fd0c1b648886#ref=rss)
+* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport](https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport-a-b4d9d775-c600-4c74-b2c3-7b34b80b207e#ref=rss)
+### stehen
 
-* [https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen](https://www.spiegel.de/politik/afd-eu-behoerde-prueft-status-der-parteienfamilie-nach-rassistischen-aeusserungen-a-33a09c5c-a7e3-4596-861b-bc3817fb07bf#ref=rss)
-### moné
+* [https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte](https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte-a-fa99e566-b61f-427a-84a3-ffd1b3c9484b#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss)
+### europa
 
-* [https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg](https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss)
-### sharifi
+* [https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte](https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte-a-fa99e566-b61f-427a-84a3-ffd1b3c9484b#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz](https://www.spiegel.de/wirtschaft/unternehmen/iwf-empfiehlt-europaeern-gelockerten-kuendigungsschutz-a-5fe90e8b-1758-469c-bae4-1d6f777bd4a8#ref=rss)
+### verlieren
 
-* [https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg](https://www.spiegel.de/psychologie/mone-sharifi-vom-diskriminierten-talent-in-iran-zur-schauspielerin-in-hamburg-a-44aacc9c-c362-4803-a0e2-adbd864060d8#ref=rss)
-### wählen
+* [https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte](https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte-a-fa99e566-b61f-427a-84a3-ffd1b3c9484b#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+### folgen
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### anführer
+* [https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte](https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte-a-fa99e566-b61f-427a-84a3-ffd1b3c9484b#ref=rss)
+* [https://www.spiegel.de/panorama/unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus](https://www.spiegel.de/panorama/unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus-a-5e57d0d9-741d-4856-ba65-ccbe3486fe87#ref=rss)
+### deutschland
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### berlin
+* [https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte](https://www.spiegel.de/politik/deutschland/afd-warum-die-europapartei-esn-in-bruessel-vor-dem-aus-stehen-koennte-a-fa99e566-b61f-427a-84a3-ffd1b3c9484b#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia](https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss)
+### modelle
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot](https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss)
-### rotgrünrot
+* [https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut](https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut-a-ecc10d79-567b-4881-993b-dfbb171cac05#ref=rss)
+### gebaut
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot](https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut](https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut-a-ecc10d79-567b-4881-993b-dfbb171cac05#ref=rss)
+### autos
+
+* [https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut](https://www.spiegel.de/mobilitaet/auto/ford-diese-legendaeren-modelle-wurden-in-koeln-gebaut-a-ecc10d79-567b-4881-993b-dfbb171cac05#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia](https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss)
+### michael
+
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+### caine
+
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+### schauspieler
+
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+### alter
+
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+### 93
+
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+### jahren
+
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+### gestorben
+
+* [https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben](https://www.spiegel.de/kultur/michael-caine-ist-tot-britischer-schauspieler-im-alter-von-93-jahren-gestorben-a-e48748cd-466e-4dda-b5ed-618fcfc48278#ref=rss)
+### bauen
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia](https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss)
+* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport](https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport-a-b4d9d775-c600-4c74-b2c3-7b34b80b207e#ref=rss)
+### koalition
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia](https://www.spiegel.de/politik/deutschland/news-des-tages-ford-schliesst-werk-in-koeln-rentenreform-wikipedia-a-2f6b7cc7-57ae-485f-82f2-7d9cf80da159#ref=rss)
+* [https://www.spiegel.de/politik/rente-dgb-und-paritaetischer-gesamtverband-kritisieren-renten-kompromiss-der-koalition](https://www.spiegel.de/politik/rente-dgb-und-paritaetischer-gesamtverband-kritisieren-renten-kompromiss-der-koalition-a-a8e86861-dd83-4d0e-89ff-35068b1c1f5a#ref=rss)
+### leipzig
+
+* [https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede](https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede-a-f281adc7-3021-48a3-b9e3-adc8ffe3ae0c#ref=rss)
+### zeigt
+
+* [https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede](https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede-a-f281adc7-3021-48a3-b9e3-adc8ffe3ae0c#ref=rss)
+* [https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein](https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein-a-6a8a6441-9100-483c-94e9-cc8413da07bb#ref=rss)
+### bill
+
+* [https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede](https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede-a-f281adc7-3021-48a3-b9e3-adc8ffe3ae0c#ref=rss)
+### kaulitz
+
+* [https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede](https://www.spiegel.de/panorama/justiz/leipzig-zeigt-bill-kaulitz-an-vorwurf-der-ueblen-nachrede-a-f281adc7-3021-48a3-b9e3-adc8ffe3ae0c#ref=rss)
+### israel
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+### gadi
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+### eisenkot
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+### machtwechsel
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+### netanyahu
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+* [https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand](https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand-a-2b59c26c-c908-429e-9e15-3142ab2a2508#ref=rss)
+### wenigen
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+* [https://www.spiegel.de/fitness/wandsitzen-warum-es-auch-dem-herz-hilft](https://www.spiegel.de/fitness/wandsitzen-warum-es-auch-dem-herz-hilft-a-231c01af-b19c-46fe-976e-8300ffbe74e1#ref=rss)
+### kurz
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+* [https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia](https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia-a-6e9557d1-c51f-41ad-af34-31798cdf01ca#ref=rss)
+### ziel
+
+* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck](https://www.spiegel.de/ausland/israel-gadi-eisenkot-steht-vor-machtwechsel-benjamin-netanyahu-unter-druck-a-d339f5d2-eb5d-469e-93de-74d88287196a#ref=rss)
+* [https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia](https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia-a-6e9557d1-c51f-41ad-af34-31798cdf01ca#ref=rss)
+### weist
+
+* [https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck](https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck-a-0a0f9d7e-24a7-4074-b869-fd0c1b648886#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss)
+### piusbruderschaft
+
+* [https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck](https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck-a-0a0f9d7e-24a7-4074-b869-fd0c1b648886#ref=rss)
+### leo
+
+* [https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck](https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck-a-0a0f9d7e-24a7-4074-b869-fd0c1b648886#ref=rss)
+* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport](https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport-a-b4d9d775-c600-4c74-b2c3-7b34b80b207e#ref=rss)
+### xiv
+
+* [https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck](https://www.spiegel.de/panorama/katholische-kirche-vatikan-weist-einspruch-der-piusbruderschaft-zurueck-a-0a0f9d7e-24a7-4074-b869-fd0c1b648886#ref=rss)
+* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport](https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport-a-b4d9d775-c600-4c74-b2c3-7b34b80b207e#ref=rss)
+### stellt
+
+* [https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein](https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein-a-6a8a6441-9100-483c-94e9-cc8413da07bb#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+### berufseinsteiger
+
+* [https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein](https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein-a-6a8a6441-9100-483c-94e9-cc8413da07bb#ref=rss)
+### spielt
+
+* [https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein](https://www.spiegel.de/start/arbeitsmarkt-fast-jeder-dritte-personaler-stellt-keine-berufseinsteiger-ein-a-6a8a6441-9100-483c-94e9-cc8413da07bb#ref=rss)
+* [https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz](https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz-a-f2e06a80-2ba2-4388-9da9-33f43d322f33#ref=rss)
+### offenbar
+
+* [https://www.spiegel.de/panorama/justiz/kreis-dueren-neunjaehrige-sollen-toetung-von-mitschuelern-geplant-haben](https://www.spiegel.de/panorama/justiz/kreis-dueren-neunjaehrige-sollen-toetung-von-mitschuelern-geplant-haben-a-cef782e2-054d-4db6-b55c-398c97041f1d#ref=rss)
+* [https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia](https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia-a-6e9557d1-c51f-41ad-af34-31798cdf01ca#ref=rss)
+### usa
+
+* [https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch](https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss)
+* [https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia](https://www.spiegel.de/sport/leichtathletik/marathon-in-den-usa-25-jaehriger-stirbt-nach-zusammenbruch-in-philadelphia-a-6e9557d1-c51f-41ad-af34-31798cdf01ca#ref=rss)
+### chuck
+
+* [https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch](https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss)
+### schumer
+
+* [https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch](https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss)
+### ussenat
+
+* [https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch](https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss)
+### chris
+
+* [https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch](https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss)
+### van
+
+* [https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch](https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss)
+### hollen
+
+* [https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch](https://www.spiegel.de/ausland/usa-chuck-schumer-wird-mehrheitsfuehrer-im-us-senat-und-setzt-sich-gegen-chris-van-hollen-durch-a-0a1476db-5489-4788-9ec6-b8d71ed2d18e#ref=rss)
+### gesamtverband
+
+* [https://www.spiegel.de/politik/rente-dgb-und-paritaetischer-gesamtverband-kritisieren-renten-kompromiss-der-koalition](https://www.spiegel.de/politik/rente-dgb-und-paritaetischer-gesamtverband-kritisieren-renten-kompromiss-der-koalition-a-a8e86861-dd83-4d0e-89ff-35068b1c1f5a#ref=rss)
+### nennt
+
+* [https://www.spiegel.de/politik/rente-dgb-und-paritaetischer-gesamtverband-kritisieren-renten-kompromiss-der-koalition](https://www.spiegel.de/politik/rente-dgb-und-paritaetischer-gesamtverband-kritisieren-renten-kompromiss-der-koalition-a-a8e86861-dd83-4d0e-89ff-35068b1c1f5a#ref=rss)
+* [https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand](https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand-a-2b59c26c-c908-429e-9e15-3142ab2a2508#ref=rss)
 ### collien
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen](https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen-a-c553656c-175e-4b60-8570-032a6633d76b#ref=rss)
 ### fernandes
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### zieht
+* [https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen](https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen-a-c553656c-175e-4b60-8570-032a6633d76b#ref=rss)
+### christian
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### bilanz
+* [https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen](https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen-a-c553656c-175e-4b60-8570-032a6633d76b#ref=rss)
+### ulmen
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-### berliner
+* [https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen](https://www.spiegel.de/panorama/gesellschaft/fall-collien-fernandes-bilanz-nach-vorwuerfen-gegen-christian-ulmen-a-c553656c-175e-4b60-8570-032a6633d76b#ref=rss)
+### bräuche
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot](https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss)
-### spdmitglieder
+* [https://www.spiegel.de/panorama/unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus](https://www.spiegel.de/panorama/unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus-a-5e57d0d9-741d-4856-ba65-ccbe3486fe87#ref=rss)
+### kulturerbe
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot](https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss)
-### werben
+* [https://www.spiegel.de/panorama/unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus](https://www.spiegel.de/panorama/unesco-zeichnet-15-braeuche-weltweit-als-immaterielles-kulturerbe-aus-a-5e57d0d9-741d-4856-ba65-ccbe3486fe87#ref=rss)
+### jensen
 
-* [https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz](https://www.spiegel.de/politik/deutschland/news-demokraten-im-us-senat-waehlen-anfuehrer-spd-berlin-wirbt-fuer-rot-gruen-rot-collien-fernandes-zieht-bilanz-a-c9c384d9-8220-4a29-9d0d-ade2712a8869#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot](https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss)
-### brief
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss)
+### huang
 
-* [https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot](https://www.spiegel.de/politik/deutschland/berlin-spd-mitglieder-werben-mit-offenem-brief-fuer-rot-gruen-rot-a-65bc60a0-0b9b-484a-a674-2273815c9898#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss)
+### russland
+
+* [https://www.spiegel.de/ausland/russland-wegen-verschwindens-von-kindern-nach-krim-annexion-verurteilt](https://www.spiegel.de/ausland/russland-wegen-verschwindens-von-kindern-nach-krim-annexion-verurteilt-a-08e30bd7-8967-4cba-a87e-b67d85217f0e#ref=rss)
+* [https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte](https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte-a-b7cb120f-fe12-4674-a37e-182cd8b5e241#ref=rss)
+### kindern
+
+* [https://www.spiegel.de/ausland/russland-wegen-verschwindens-von-kindern-nach-krim-annexion-verurteilt](https://www.spiegel.de/ausland/russland-wegen-verschwindens-von-kindern-nach-krim-annexion-verurteilt-a-08e30bd7-8967-4cba-a87e-b67d85217f0e#ref=rss)
+### qrcodes
+
+* [https://www.spiegel.de/netzwelt/web/xerox-in-grossbritannien-qr-codes-auf-druckern-fuehren-zu-pornoseite](https://www.spiegel.de/netzwelt/web/xerox-in-grossbritannien-qr-codes-auf-druckern-fuehren-zu-pornoseite-a-b045c0ac-acdc-4a96-8615-faf34eff5321#ref=rss)
+### unternehmen
+
+* [https://www.spiegel.de/netzwelt/web/xerox-in-grossbritannien-qr-codes-auf-druckern-fuehren-zu-pornoseite](https://www.spiegel.de/netzwelt/web/xerox-in-grossbritannien-qr-codes-auf-druckern-fuehren-zu-pornoseite-a-b045c0ac-acdc-4a96-8615-faf34eff5321#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+### beendet
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-joshua-kimmich-fuer-drei-spiele-gesperrt](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-joshua-kimmich-fuer-drei-spiele-gesperrt-a-9a24cf1e-db3b-4e35-a8a9-c6c1dff4b262#ref=rss)
+### autoproduktion
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+### 2300
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen](https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss)
+* [https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte](https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte-a-b7cb120f-fe12-4674-a37e-182cd8b5e241#ref=rss)
+### ebola
+
+* [https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet](https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet-a-8bed8e54-e94c-43e5-a2b7-5ce8a92a987e#ref=rss)
+### kongo
+
+* [https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet](https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet-a-8bed8e54-e94c-43e5-a2b7-5ce8a92a987e#ref=rss)
+### tote
+
+* [https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet](https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet-a-8bed8e54-e94c-43e5-a2b7-5ce8a92a987e#ref=rss)
+* [https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte](https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte-a-b7cb120f-fe12-4674-a37e-182cd8b5e241#ref=rss)
+### derzeit
+
+* [https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet](https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet-a-8bed8e54-e94c-43e5-a2b7-5ce8a92a987e#ref=rss)
+* [https://www.spiegel.de/mobilitaet/deutschlandticket-app-funktioniert-nicht-moegliche-cyberattacke-trifft-verkehrsunternehmen](https://www.spiegel.de/mobilitaet/deutschlandticket-app-funktioniert-nicht-moegliche-cyberattacke-trifft-verkehrsunternehmen-a-c426548c-0ee8-4ef7-a742-796ada8e2496#ref=rss)
+### joshua
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-joshua-kimmich-fuer-drei-spiele-gesperrt](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-joshua-kimmich-fuer-drei-spiele-gesperrt-a-9a24cf1e-db3b-4e35-a8a9-c6c1dff4b262#ref=rss)
+### kimmich
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-joshua-kimmich-fuer-drei-spiele-gesperrt](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-joshua-kimmich-fuer-drei-spiele-gesperrt-a-9a24cf1e-db3b-4e35-a8a9-c6c1dff4b262#ref=rss)
+### westjordanland
+
+* [https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand](https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand-a-2b59c26c-c908-429e-9e15-3142ab2a2508#ref=rss)
+### siedler
+
+* [https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand](https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand-a-2b59c26c-c908-429e-9e15-3142ab2a2508#ref=rss)
+### auto
+
+* [https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand](https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand-a-2b59c26c-c908-429e-9e15-3142ab2a2508#ref=rss)
+### brand
+
+* [https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand](https://www.spiegel.de/ausland/westjordanland-israelische-siedler-attackieren-kirchen-und-setzen-auto-von-priester-in-brand-a-2b59c26c-c908-429e-9e15-3142ab2a2508#ref=rss)
+### ukraine
+
+* [https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte](https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte-a-b7cb120f-fe12-4674-a37e-182cd8b5e241#ref=rss)
+### großen
+
+* [https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte](https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte-a-b7cb120f-fe12-4674-a37e-182cd8b5e241#ref=rss)
+* [https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz](https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz-a-f2e06a80-2ba2-4388-9da9-33f43d322f33#ref=rss)
+### kyjiw
+
+* [https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte](https://www.spiegel.de/politik/ukraine-wolodymyr-selenskyj-meldet-grossen-luftangriff-auf-kyjiw-tote-und-verletzte-a-b7cb120f-fe12-4674-a37e-182cd8b5e241#ref=rss)
 ### wandsitzen
 
-* [https://www.spiegel.de/fitness/fitness-simpel-aber-effektiv-warum-wandsitzen-auch-dem-herz-hilft](https://www.spiegel.de/fitness/fitness-simpel-aber-effektiv-warum-wandsitzen-auch-dem-herz-hilft-a-231c01af-b19c-46fe-976e-8300ffbe74e1#ref=rss)
-### laufband
+* [https://www.spiegel.de/fitness/wandsitzen-warum-es-auch-dem-herz-hilft](https://www.spiegel.de/fitness/wandsitzen-warum-es-auch-dem-herz-hilft-a-231c01af-b19c-46fe-976e-8300ffbe74e1#ref=rss)
+### berlinale
 
-* [https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen](https://www.spiegel.de/fitness/laufen-bei-kaelte-joggen-im-freien-oder-laufband-im-gym-das-muessen-sie-wissen-a-24c9921a-ca55-447b-b6b5-be73ca765c88#ref=rss)
+* [https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz](https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz-a-f2e06a80-2ba2-4388-9da9-33f43d322f33#ref=rss)
+### willem
+
+* [https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz](https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz-a-f2e06a80-2ba2-4388-9da9-33f43d322f33#ref=rss)
+### dafoe
+
+* [https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz](https://www.spiegel.de/kultur/kino/berlinale-2027-willem-dafoe-uebernimmt-jury-vorsitz-a-f2e06a80-2ba2-4388-9da9-33f43d322f33#ref=rss)
+### barmer
+
+* [https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen](https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen-a-bc2b2ed9-d75e-4ea9-8a6c-56853b957cb9#ref=rss)
+### 5300
+
+* [https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen](https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen-a-bc2b2ed9-d75e-4ea9-8a6c-56853b957cb9#ref=rss)
+### euro
+
+* [https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen](https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen-a-bc2b2ed9-d75e-4ea9-8a6c-56853b957cb9#ref=rss)
+### steigen
+
+* [https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen](https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen-a-bc2b2ed9-d75e-4ea9-8a6c-56853b957cb9#ref=rss)
+### platz
+
+* [https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen](https://www.spiegel.de/wirtschaft/barmer-pflegeheim-eigenanteile-koennten-bis-2035-auf-5300-euro-steigen-a-bc2b2ed9-d75e-4ea9-8a6c-56853b957cb9#ref=rss)
+* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport](https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport-a-b4d9d775-c600-4c74-b2c3-7b34b80b207e#ref=rss)
+### christine
+
+* [https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden](https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss)
+### lagarde
+
+* [https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden](https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss)
+### pontifex
+
+* [https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport](https://www.spiegel.de/sport/tennis/papst-leo-xiv-der-pontifex-und-seine-leidenschaft-fuer-den-tennis-sport-a-b4d9d775-c600-4c74-b2c3-7b34b80b207e#ref=rss)
 
