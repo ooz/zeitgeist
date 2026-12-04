@@ -4,354 +4,335 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### huang
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss)
-* [https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang](https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss)
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### jensen
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss)
-* [https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang](https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss)
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/mobilitaet/elektroauto-kaufen-elektro-verdraengt-hybrid-als-beliebtesten-pkw-antrieb-in-deutschland](https://www.spiegel.de/mobilitaet/elektroauto-kaufen-elektro-verdraengt-hybrid-als-beliebtesten-pkw-antrieb-in-deutschland-a-98c109a0-98e3-4c8f-bfc8-adc303a11887#ref=rss)
-* [https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen](https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/innenministerkonferenz-wohlfahrtsverbaende-kritisieren-abschiebeplaene-fuer-obdachlose-eu-auslaender](https://www.spiegel.de/politik/deutschland/innenministerkonferenz-wohlfahrtsverbaende-kritisieren-abschiebeplaene-fuer-obdachlose-eu-auslaender-a-e100e757-7549-4177-aadb-da93e890e104#ref=rss)
-### sachsenanhalt
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren-a-a6c56b65-8693-4c59-b8c7-30c5d280b886#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag-a-70f86f90-9312-4f30-8b95-89d019e8dc61#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-gruene-ziehen-wegen-ministerpraesidenten-wahlverfahren-vor-gericht](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-gruene-ziehen-wegen-ministerpraesidenten-wahlverfahren-vor-gericht-a-5a20597d-66d2-4283-bcb0-4b2ef521db3b#ref=rss)
-### zeigt
-
-* [https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie](https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie-a-f07473ef-29a8-45a1-9b38-fe9fa7dabeb3#ref=rss)
-* [https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen](https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen-a-c5dc2e7b-8f2f-4abe-9d8c-46474436ebed#ref=rss)
-* [https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau](https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### deutschen
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss)
-* [https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau](https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss)
-### schulkinder
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht](https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht-a-c2de8c8a-7a88-404a-b912-5f3c638f7a29#ref=rss)
-### afd
-
-* [https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie](https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie-a-f07473ef-29a8-45a1-9b38-fe9fa7dabeb3#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag-a-70f86f90-9312-4f30-8b95-89d019e8dc61#ref=rss)
-### diesem
-
-* [https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie](https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie-a-f07473ef-29a8-45a1-9b38-fe9fa7dabeb3#ref=rss)
-* [https://www.spiegel.de/kultur/musik/king-gizzard-the-lizard-wizard-vielleicht-moechten-die-herren-in-zukunft-lieber-mal-wieder-eine-gitarre-auspacken](https://www.spiegel.de/kultur/musik/king-gizzard-the-lizard-wizard-vielleicht-moechten-die-herren-in-zukunft-lieber-mal-wieder-eine-gitarre-auspacken-a-e1018366-2823-4468-99d8-8a65099d18ea#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie](https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss)
-### gilt
-
-* [https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus](https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus-a-335a5609-ef5f-4498-90a6-3469736195a7#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht](https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht-a-c2de8c8a-7a88-404a-b912-5f3c638f7a29#ref=rss)
-### affäre
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss)
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### verteidigungsminister
-
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-* [https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten](https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten-a-17c5e90c-1106-450f-9074-bc41886c3ce3#ref=rss)
-### russlands
-
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### vorgehen
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### gericht
-
-* [https://www.spiegel.de/wirtschaft/soziales/wirtschaftsweise-veroeffentlichen-von-gericht-gekippten-verhaltenskodex](https://www.spiegel.de/wirtschaft/soziales/wirtschaftsweise-veroeffentlichen-von-gericht-gekippten-verhaltenskodex-a-526850f3-4b8b-4958-890d-4786b611d69c#ref=rss)
-* [https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz](https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz-a-d88cb380-1b21-44e4-a3ca-7594ec414cb3#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-gruene-ziehen-wegen-ministerpraesidenten-wahlverfahren-vor-gericht](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-gruene-ziehen-wegen-ministerpraesidenten-wahlverfahren-vor-gericht-a-5a20597d-66d2-4283-bcb0-4b2ef521db3b#ref=rss)
-### fast
-
-* [https://www.spiegel.de/mobilitaet/elektroauto-kaufen-elektro-verdraengt-hybrid-als-beliebtesten-pkw-antrieb-in-deutschland](https://www.spiegel.de/mobilitaet/elektroauto-kaufen-elektro-verdraengt-hybrid-als-beliebtesten-pkw-antrieb-in-deutschland-a-98c109a0-98e3-4c8f-bfc8-adc303a11887#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie](https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss)
-### sagt
-
-* [https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen](https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss)
-* [https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang](https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss)
-* [https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten](https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten-a-17c5e90c-1106-450f-9074-bc41886c3ce3#ref=rss)
-### spd
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren-a-a6c56b65-8693-4c59-b8c7-30c5d280b886#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### grüne
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren-a-a6c56b65-8693-4c59-b8c7-30c5d280b886#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-gruene-ziehen-wegen-ministerpraesidenten-wahlverfahren-vor-gericht](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-gruene-ziehen-wegen-ministerpraesidenten-wahlverfahren-vor-gericht-a-5a20597d-66d2-4283-bcb0-4b2ef521db3b#ref=rss)
-### vorschlag
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren-a-a6c56b65-8693-4c59-b8c7-30c5d280b886#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/innenministerkonferenz-wohlfahrtsverbaende-kritisieren-abschiebeplaene-fuer-obdachlose-eu-auslaender](https://www.spiegel.de/politik/deutschland/innenministerkonferenz-wohlfahrtsverbaende-kritisieren-abschiebeplaene-fuer-obdachlose-eu-auslaender-a-e100e757-7549-4177-aadb-da93e890e104#ref=rss)
-### euro
-
-* [https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie](https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/berlin-30-jaehriger-soll-tausende-euro-als-vermeintlicher-vermieter-kassiert-haben](https://www.spiegel.de/panorama/justiz/berlin-30-jaehriger-soll-tausende-euro-als-vermeintlicher-vermieter-kassiert-haben-a-a46f0be8-08ed-4834-8546-b6c35ac7fd03#ref=rss)
-### konradadenauerstiftung
-
-* [https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie](https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie-a-f07473ef-29a8-45a1-9b38-fe9fa7dabeb3#ref=rss)
-### fehlende
-
-* [https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie](https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie-a-f07473ef-29a8-45a1-9b38-fe9fa7dabeb3#ref=rss)
-### studie
-
-* [https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie](https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie-a-f07473ef-29a8-45a1-9b38-fe9fa7dabeb3#ref=rss)
-### ergebnis
-
-* [https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie](https://www.spiegel.de/panorama/gesellschaft/konrad-adenauer-stiftung-fehlende-anerkennung-treibt-waehler-zu-afd-und-bsw-studie-a-f07473ef-29a8-45a1-9b38-fe9fa7dabeb3#ref=rss)
-* [https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken](https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken-a-7d79f56f-c2ec-4655-8e3b-0d73e2d93f8a#ref=rss)
-### spiegelkorrespondentin
-
-* [https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch](https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch-a-67869296-2558-4c93-a700-0587a9a3f34d#ref=rss)
-### muriel
-
-* [https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch](https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch-a-67869296-2558-4c93-a700-0587a9a3f34d#ref=rss)
-### kalisch
-
-* [https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch](https://www.spiegel.de/ausland/israel-siedlergewalt-im-westjordanland-und-der-angriff-auf-spiegel-korrespondentin-muriel-kalisch-a-67869296-2558-4c93-a700-0587a9a3f34d#ref=rss)
-### king
-
-* [https://www.spiegel.de/kultur/musik/king-gizzard-the-lizard-wizard-vielleicht-moechten-die-herren-in-zukunft-lieber-mal-wieder-eine-gitarre-auspacken](https://www.spiegel.de/kultur/musik/king-gizzard-the-lizard-wizard-vielleicht-moechten-die-herren-in-zukunft-lieber-mal-wieder-eine-gitarre-auspacken-a-e1018366-2823-4468-99d8-8a65099d18ea#ref=rss)
-### gizzard
-
-* [https://www.spiegel.de/kultur/musik/king-gizzard-the-lizard-wizard-vielleicht-moechten-die-herren-in-zukunft-lieber-mal-wieder-eine-gitarre-auspacken](https://www.spiegel.de/kultur/musik/king-gizzard-the-lizard-wizard-vielleicht-moechten-die-herren-in-zukunft-lieber-mal-wieder-eine-gitarre-auspacken-a-e1018366-2823-4468-99d8-8a65099d18ea#ref=rss)
-### us5
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-### exmitglieder
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-### boyband
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-### berichten
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-* [https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz](https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz-a-fc5e2308-1730-4691-9789-64e091390330#ref=rss)
-### drogen
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-### burnout
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-### übergriffen
-
-* [https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen](https://www.spiegel.de/kultur/tv/us5-ex-mitglieder-der-boyband-berichten-von-drogen-burn-out-und-uebergriffen-a-8d0252a5-ec2f-4fec-81ac-d2eb52cf1a7f#ref=rss)
-### berlin
-
-* [https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen](https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen-a-c5dc2e7b-8f2f-4abe-9d8c-46474436ebed#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/berlin-30-jaehriger-soll-tausende-euro-als-vermeintlicher-vermieter-kassiert-haben](https://www.spiegel.de/panorama/justiz/berlin-30-jaehriger-soll-tausende-euro-als-vermeintlicher-vermieter-kassiert-haben-a-a46f0be8-08ed-4834-8546-b6c35ac7fd03#ref=rss)
-### künftige
-
-* [https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen](https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen-a-c5dc2e7b-8f2f-4abe-9d8c-46474436ebed#ref=rss)
-### landesregierung
-
-* [https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen](https://www.spiegel.de/panorama/berlin-rechnungshof-mahnt-kuenftige-landesregierung-zum-sparen-a-c5dc2e7b-8f2f-4abe-9d8c-46474436ebed#ref=rss)
-* [https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz](https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz-a-d88cb380-1b21-44e4-a3ca-7594ec414cb3#ref=rss)
-### wladimir
-
-* [https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus](https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus-a-335a5609-ef5f-4498-90a6-3469736195a7#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-### putin
-
-* [https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus](https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus-a-335a5609-ef5f-4498-90a6-3469736195a7#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-### egon
-
-* [https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus](https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus-a-335a5609-ef5f-4498-90a6-3469736195a7#ref=rss)
-### krenz
-
-* [https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus](https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus-a-335a5609-ef5f-4498-90a6-3469736195a7#ref=rss)
-### russischen
-
-* [https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus](https://www.spiegel.de/ausland/wladimir-putin-zeichnet-ex-sed-funktionaer-egon-krenz-mit-orden-aus-a-335a5609-ef5f-4498-90a6-3469736195a7#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-### weltmeister
-
-* [https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-hat-eine-idee-und-dann-puff](https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-hat-eine-idee-und-dann-puff-a-116b1faa-3242-4478-afec-79f36adf4538#ref=rss)
-### gukesh
-
-* [https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-hat-eine-idee-und-dann-puff](https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-hat-eine-idee-und-dann-puff-a-116b1faa-3242-4478-afec-79f36adf4538#ref=rss)
-### neue
-
-* [https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-hat-eine-idee-und-dann-puff](https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-hat-eine-idee-und-dann-puff-a-116b1faa-3242-4478-afec-79f36adf4538#ref=rss)
-### nvidiachef
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss)
-### räumt
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss)
-### öffentlich
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss)
-* [https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang](https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss)
-### bestätigt
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht](https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht-a-c2de8c8a-7a88-404a-b912-5f3c638f7a29#ref=rss)
-### pistorius
-
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-### kyjiw
-
-* [https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch](https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss)
-### news
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten](https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten-a-17c5e90c-1106-450f-9074-bc41886c3ce3#ref=rss)
-### nachweis
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht](https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht-a-c2de8c8a-7a88-404a-b912-5f3c638f7a29#ref=rss)
-### masernschutz
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-### bundesregierung
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### härteres
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland](https://www.spiegel.de/politik/deutschland/news-des-tages-bundespolizeichef-in-russland-nachweis-von-masernschutz-fuer-schulkinder-superreiche-in-deutschland-a-7933d6e1-8bfe-4daa-b9e6-d3eaffa92e46#ref=rss)
-* [https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz](https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz-a-d88cb380-1b21-44e4-a3ca-7594ec414cb3#ref=rss)
-### nachdem
-
-* [https://www.spiegel.de/wirtschaft/soziales/wirtschaftsweise-veroeffentlichen-von-gericht-gekippten-verhaltenskodex](https://www.spiegel.de/wirtschaft/soziales/wirtschaftsweise-veroeffentlichen-von-gericht-gekippten-verhaltenskodex-a-526850f3-4b8b-4958-890d-4786b611d69c#ref=rss)
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### frankreich
-
-* [https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen](https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss)
-### marine
-
-* [https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen](https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss)
-### le
-
-* [https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen](https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss)
-### pen
-
-* [https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen](https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss)
-### macht
-
-* [https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen](https://www.spiegel.de/ausland/frankreich-marine-le-pen-will-sich-bei-wahlsieg-von-deutschland-nicht-erpressen-lassen-a-5e477d83-cd00-4e76-8556-bed73a17d950#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss)
-### verfassungsschutz
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ein-afd-zugriff-auf-den-verfassungsschutz-bedeuten-wuerde-a-715a233e-cf8a-4fb2-8885-ee8e3a5a4dd0#ref=rss)
-### masernimpfung
-
-* [https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht](https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht-a-c2de8c8a-7a88-404a-b912-5f3c638f7a29#ref=rss)
-### grund
-
-* [https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht](https://www.spiegel.de/panorama/justiz/masernimpfung-pflicht-zum-nachweis-gilt-auch-fuer-schulkinder-bundesverwaltungsgericht-a-c2de8c8a-7a88-404a-b912-5f3c638f7a29#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie](https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss)
-### spiegelinformationen
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-spd-und-gruene-wollen-am-freitag-kandidatur-fuer-ministerpraesidentenwahl-praesentieren-a-a6c56b65-8693-4c59-b8c7-30c5d280b886#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/innenministerkonferenz-wohlfahrtsverbaende-kritisieren-abschiebeplaene-fuer-obdachlose-eu-auslaender](https://www.spiegel.de/politik/deutschland/innenministerkonferenz-wohlfahrtsverbaende-kritisieren-abschiebeplaene-fuer-obdachlose-eu-auslaender-a-e100e757-7549-4177-aadb-da93e890e104#ref=rss)
+### region
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+* [https://www.spiegel.de/ausland/indonesien-gewalt-bei-protesten-zum-unabhaengigkeitstag-in-papua](https://www.spiegel.de/ausland/indonesien-gewalt-bei-protesten-zum-unabhaengigkeitstag-in-papua-a-a33639be-17d3-4c3f-a66b-e6ba60e621c6#ref=rss)
+### getötet
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/panorama/justiz/zwei-festnahmen-bei-drogenrazzia-in-norddeutschland](https://www.spiegel.de/panorama/justiz/zwei-festnahmen-bei-drogenrazzia-in-norddeutschland-a-40650f47-ff39-4c37-bdf8-e01854c25eba#ref=rss)
+* [https://www.spiegel.de/politik/arzttermine-linnemann-will-garantie-fuer-dringende-facharztbesuche-testen](https://www.spiegel.de/politik/arzttermine-linnemann-will-garantie-fuer-dringende-facharztbesuche-testen-a-3b1718e4-a1b5-463e-b031-37ac4a27a7fa#ref=rss)
+* [https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby](https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby-a-264ee211-d097-4e9b-8426-8e727ac3ae5e#ref=rss)
+### spanien
+
+* [https://www.spiegel.de/panorama/justiz/zwei-festnahmen-bei-drogenrazzia-in-norddeutschland](https://www.spiegel.de/panorama/justiz/zwei-festnahmen-bei-drogenrazzia-in-norddeutschland-a-40650f47-ff39-4c37-bdf8-e01854c25eba#ref=rss)
+* [https://www.spiegel.de/ausland/spanien-der-sieg-der-konservativen-ist-gut-fuer-die-europaeische-asylpolitik-meinung](https://www.spiegel.de/ausland/spanien-der-sieg-der-konservativen-ist-gut-fuer-die-europaeische-asylpolitik-meinung-a-987fa137-9c4e-447e-acbf-d55ebcbc74ec#ref=rss)
+### russland
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### hotel
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+* [https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik](https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-kuriose-bus-regel-vor-auftakt-gegen-schweden](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-kuriose-bus-regel-vor-auftakt-gegen-schweden-a-04c3ce5b-82b9-493b-bf61-cb1a502a31ea#ref=rss)
+### laut
+
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis](https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis-a-33fd4702-ec35-4794-a84e-955c4d34ef13#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/trotz-hoher-treibstoffpreise-fliegen-geht-immer-noch-billig](https://www.spiegel.de/wirtschaft/service/trotz-hoher-treibstoffpreise-fliegen-geht-immer-noch-billig-a-3c99c3a3-0d4a-4bd9-9683-751d6f350e90#ref=rss)
 ### badenwürttemberg
 
-* [https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz](https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz-a-d88cb380-1b21-44e4-a3ca-7594ec414cb3#ref=rss)
-### klimaschutz
+* [https://www.spiegel.de/panorama/freudenstadt-schwarzwald-erdbeben-erschuettert-schwarzwald](https://www.spiegel.de/panorama/freudenstadt-schwarzwald-erdbeben-erschuettert-schwarzwald-a-b1cb3e46-1100-4486-92f6-1dbae38a1590#ref=rss)
+* [https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb](https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/ubstadt-weiher-lkw-fahrer-nach-toedlichem-bahnunfall-zu-bewaehrung-verurteilt](https://www.spiegel.de/panorama/justiz/ubstadt-weiher-lkw-fahrer-nach-toedlichem-bahnunfall-zu-bewaehrung-verurteilt-a-b6436bdf-de5d-45f0-b9c0-86fe27d1549d#ref=rss)
+### erst
 
-* [https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz](https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz-a-d88cb380-1b21-44e4-a3ca-7594ec414cb3#ref=rss)
-### kilowattstunde
+* [https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet](https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1#ref=rss)
+* [https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle](https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle-a-5c69b430-50db-44e4-9e0b-74764c08fbed#ref=rss)
+* [https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska](https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss)
+### pike
 
-* [https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie](https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss)
-### strom
+* [https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater](https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater-a-713475e8-96f1-4435-8286-9e106190fd5d#ref=rss)
+### vater
 
-* [https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie](https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss)
-### deutsche
+* [https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater](https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater-a-713475e8-96f1-4435-8286-9e106190fd5d#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+### ermittler
 
-* [https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie](https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss)
-* [https://www.spiegel.de/wirtschaft/bafin-genehmigt-vertrieb-israelischer-staatsanleihen](https://www.spiegel.de/wirtschaft/bafin-genehmigt-vertrieb-israelischer-staatsanleihen-a-aeb26f39-4741-4a8d-a535-754616768832#ref=rss)
-### bswpolitikerin
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag-a-70f86f90-9312-4f30-8b95-89d019e8dc61#ref=rss)
-### claudia
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag-a-70f86f90-9312-4f30-8b95-89d019e8dc61#ref=rss)
-### wittig
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-politikerin-claudia-wittig-ist-gegen-sofortige-kuendigung-von-mdr-vertrag-a-70f86f90-9312-4f30-8b95-89d019e8dc61#ref=rss)
-### nvidia
-
-* [https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang](https://www.spiegel.de/ausland/nvidia-jensen-huang-im-livestream-zu-china-chips-und-alice-huang-a-bcbac159-8512-4f48-8498-784412f213e4#ref=rss)
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### entscheidung
-
-* [https://www.spiegel.de/wirtschaft/bafin-genehmigt-vertrieb-israelischer-staatsanleihen](https://www.spiegel.de/wirtschaft/bafin-genehmigt-vertrieb-israelischer-staatsanleihen-a-aeb26f39-4741-4a8d-a535-754616768832#ref=rss)
-* [https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz](https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz-a-fc5e2308-1730-4691-9789-64e091390330#ref=rss)
-### kristin
-
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### cabot
-
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### kritisiert
-
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### rückkehr
-
-* [https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang](https://www.spiegel.de/panorama/leute/nvidia-kristin-cabot-aus-coldplay-kiss-cam-kritisiert-rueckkehr-von-jensen-huang-a-bb29f8e0-69fa-4c05-90aa-7c728e6ccc7a#ref=rss)
-### demütigungen
-
-* [https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau](https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss)
-### zwickau
-
-* [https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau](https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss)
-### unter
-
-* [https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau](https://www.spiegel.de/sport/handball/handball-bundesliga-der-frauen-machtmissbrauch-und-demuetigungen-beim-bsv-zwickau-a-22452b37-5db7-4c20-b18a-1d2fcfe6cbda#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### albstadt
-
-* [https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken](https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken-a-7d79f56f-c2ec-4655-8e3b-0d73e2d93f8a#ref=rss)
-### obduktion
-
-* [https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken](https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken-a-7d79f56f-c2ec-4655-8e3b-0d73e2d93f8a#ref=rss)
-### freizeitbad
-
-* [https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken](https://www.spiegel.de/panorama/albstadt-obduktion-nach-tod-in-freizeitbad-14-jaehriger-ertrunken-a-7d79f56f-c2ec-4655-8e3b-0d73e2d93f8a#ref=rss)
-### schattenflotte
-
-* [https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker](https://www.spiegel.de/politik/deutschland/russlands-schattenflotte-spd-draengt-auf-haerteres-vorgehen-gegen-tanker-a-3d9b7c4d-c15e-4592-9260-32dd0a7c1173#ref=rss)
-### pete
-
-* [https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten](https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten-a-17c5e90c-1106-450f-9074-bc41886c3ce3#ref=rss)
-### hegseth
-
-* [https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten](https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten-a-17c5e90c-1106-450f-9074-bc41886c3ce3#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/zwei-festnahmen-bei-drogenrazzia-in-norddeutschland](https://www.spiegel.de/panorama/justiz/zwei-festnahmen-bei-drogenrazzia-in-norddeutschland-a-40650f47-ff39-4c37-bdf8-e01854c25eba#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen](https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen-a-1cd5c0f0-b1d8-4ad2-9212-c136a4501203#ref=rss)
 ### trump
 
-* [https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten](https://www.spiegel.de/ausland/pete-hegseth-vor-rauswurf-donald-trump-will-verteidigungsminister-doch-im-amt-halten-a-17c5e90c-1106-450f-9074-bc41886c3ce3#ref=rss)
-### nadja
+* [https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut](https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut-a-1296c47c-7bfa-4957-9d19-2bf0b7b6b157#ref=rss)
+### sieht
 
-* [https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz](https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz-a-fc5e2308-1730-4691-9789-64e091390330#ref=rss)
-### scholz
+* [https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut](https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut-a-1296c47c-7bfa-4957-9d19-2bf0b7b6b157#ref=rss)
+* [https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit](https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit-a-a8d984b2-2732-4b5b-9cc9-5f0ee30a6e8c#ref=rss)
+### lange
 
-* [https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz](https://www.spiegel.de/kultur/deutschlandradio-verschiebt-wahl-von-intendantin-nadja-scholz-a-fc5e2308-1730-4691-9789-64e091390330#ref=rss)
-### 30jähriger
+* [https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut](https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut-a-1296c47c-7bfa-4957-9d19-2bf0b7b6b157#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz](https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93#ref=rss)
+### stellen
 
-* [https://www.spiegel.de/panorama/justiz/berlin-30-jaehriger-soll-tausende-euro-als-vermeintlicher-vermieter-kassiert-haben](https://www.spiegel.de/panorama/justiz/berlin-30-jaehriger-soll-tausende-euro-als-vermeintlicher-vermieter-kassiert-haben-a-a46f0be8-08ed-4834-8546-b6c35ac7fd03#ref=rss)
+* [https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut](https://www.spiegel.de/ausland/norwegen-streit-ueber-friedensnobelpreis-komitee-donald-trump-attackiert-erneut-a-1296c47c-7bfa-4957-9d19-2bf0b7b6b157#ref=rss)
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+### viele
+
+* [https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit](https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit-a-a8d984b2-2732-4b5b-9cc9-5f0ee30a6e8c#ref=rss)
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+### mehr
+
+* [https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit](https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit-a-a8d984b2-2732-4b5b-9cc9-5f0ee30a6e8c#ref=rss)
+* [https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch](https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch-a-42bd66ba-b50d-4360-be42-7463dfe2c8d3#ref=rss)
+### meldet
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### vier
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+### cherson
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+### angaben
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+* [https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby](https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby-a-264ee211-d097-4e9b-8426-8e727ac3ae5e#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson](https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss)
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### spiegel
+
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz](https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93#ref=rss)
+### sommer
+
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+### sollte
+
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+* [https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet](https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1#ref=rss)
+### studie
+
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/trotz-hoher-treibstoffpreise-fliegen-geht-immer-noch-billig](https://www.spiegel.de/wirtschaft/service/trotz-hoher-treibstoffpreise-fliegen-geht-immer-noch-billig-a-3c99c3a3-0d4a-4bd9-9683-751d6f350e90#ref=rss)
+### besten
+
+* [https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein](https://www.spiegel.de/gesundheit/diagnose/vitamin-d-niedriger-spiegel-koennte-nur-im-sommer-ein-warnsignal-sein-a-bedeae2f-5185-4255-866e-e4a10011bd55#ref=rss)
+* [https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater](https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater-a-713475e8-96f1-4435-8286-9e106190fd5d#ref=rss)
+### korean
+
+* [https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch](https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch-a-42bd66ba-b50d-4360-be42-7463dfe2c8d3#ref=rss)
+### schneckenschleim
+
+* [https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch](https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch-a-42bd66ba-b50d-4360-be42-7463dfe2c8d3#ref=rss)
+* [https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim](https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim-a-7c2218f2-d04a-4bde-b787-5a2542df5717#ref=rss)
+### deutschen
+
+* [https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch](https://www.spiegel.de/panorama/korean-skincare-im-trend-schneckenschleim-haben-wir-auch-a-42bd66ba-b50d-4360-be42-7463dfe2c8d3#ref=rss)
+* [https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik](https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss)
+### kbeauty
+
+* [https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim](https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim-a-7c2218f2-d04a-4bde-b787-5a2542df5717#ref=rss)
+### kosmetik
+
+* [https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim](https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim-a-7c2218f2-d04a-4bde-b787-5a2542df5717#ref=rss)
+### südkorea
+
+* [https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim](https://www.spiegel.de/stil/k-beauty-und-kosmetik-aus-suedkorea-schoen-mit-schneckenschleim-a-7c2218f2-d04a-4bde-b787-5a2542df5717#ref=rss)
+### drei
+
+* [https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik](https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss)
+* [https://www.spiegel.de/politik/arzttermine-linnemann-will-garantie-fuer-dringende-facharztbesuche-testen](https://www.spiegel.de/politik/arzttermine-linnemann-will-garantie-fuer-dringende-facharztbesuche-testen-a-3b1718e4-a1b5-463e-b031-37ac4a27a7fa#ref=rss)
+### sender
+
+* [https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik](https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss)
+### zuletzt
+
+* [https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik](https://www.spiegel.de/kultur/musik/1live-krone-drei-gewinner-fehlen-bei-der-gala-sender-reagiert-auf-kritik-a-ec517b64-af5f-4d65-8743-e3ac8a74b842#ref=rss)
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+### schwarzwald
+
+* [https://www.spiegel.de/panorama/freudenstadt-schwarzwald-erdbeben-erschuettert-schwarzwald](https://www.spiegel.de/panorama/freudenstadt-schwarzwald-erdbeben-erschuettert-schwarzwald-a-b1cb3e46-1100-4486-92f6-1dbae38a1590#ref=rss)
+### einmal
+
+* [https://www.spiegel.de/panorama/freudenstadt-schwarzwald-erdbeben-erschuettert-schwarzwald](https://www.spiegel.de/panorama/freudenstadt-schwarzwald-erdbeben-erschuettert-schwarzwald-a-b1cb3e46-1100-4486-92f6-1dbae38a1590#ref=rss)
+* [https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle](https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle-a-5c69b430-50db-44e4-9e0b-74764c08fbed#ref=rss)
+### linnemann
+
+* [https://www.spiegel.de/politik/arzttermine-linnemann-will-garantie-fuer-dringende-facharztbesuche-testen](https://www.spiegel.de/politik/arzttermine-linnemann-will-garantie-fuer-dringende-facharztbesuche-testen-a-3b1718e4-a1b5-463e-b031-37ac4a27a7fa#ref=rss)
+### union
+
+* [https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz](https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93#ref=rss)
+### spd
+
+* [https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz](https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93#ref=rss)
+### künftig
+
+* [https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz](https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93#ref=rss)
+* [https://www.spiegel.de/ausland/japan-us-militaer-verschaerft-ausgangsregeln-nach-okinawa-mordfall](https://www.spiegel.de/ausland/japan-us-militaer-verschaerft-ausgangsregeln-nach-okinawa-mordfall-a-143a7f63-0f03-4567-ab0f-688ee7d279a7#ref=rss)
+### spielergewerkschaft
+
+* [https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis](https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis-a-33fd4702-ec35-4794-a84e-955c4d34ef13#ref=rss)
+### fifpro
+
+* [https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis](https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis-a-33fd4702-ec35-4794-a84e-955c4d34ef13#ref=rss)
+### tage
+
+* [https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis](https://www.spiegel.de/sport/fussball/fussball-spielergewerkschaft-fifpro-fordert-14-tage-freizeit-am-stueck-fuer-profis-a-33fd4702-ec35-4794-a84e-955c4d34ef13#ref=rss)
+* [https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby](https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby-a-264ee211-d097-4e9b-8426-8e727ac3ae5e#ref=rss)
+### hacker
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen](https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen-a-1cd5c0f0-b1d8-4ad2-9212-c136a4501203#ref=rss)
+### offenbar
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen](https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen-a-1cd5c0f0-b1d8-4ad2-9212-c136a4501203#ref=rss)
+### daten
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen](https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen-a-1cd5c0f0-b1d8-4ad2-9212-c136a4501203#ref=rss)
+### 225000
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen](https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen-a-1cd5c0f0-b1d8-4ad2-9212-c136a4501203#ref=rss)
+### patienten
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen](https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen-a-1cd5c0f0-b1d8-4ad2-9212-c136a4501203#ref=rss)
+### arztpraxen
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen](https://www.spiegel.de/panorama/justiz/muenchen-hacker-erbeuten-offenbar-daten-von-225-000-patienten-von-arztpraxen-a-1cd5c0f0-b1d8-4ad2-9212-c136a4501203#ref=rss)
+### erste
+
+* [https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb](https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss)
+### einspeisevergütung
+
+* [https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet](https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1#ref=rss)
+### private
+
+* [https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet](https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1#ref=rss)
+### tom
+
+* [https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater](https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater-a-713475e8-96f1-4435-8286-9e106190fd5d#ref=rss)
+### cruise
+
+* [https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater](https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater-a-713475e8-96f1-4435-8286-9e106190fd5d#ref=rss)
+### rosamund
+
+* [https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater](https://www.spiegel.de/panorama/leute/tom-cruise-bereitete-rosamund-pike-eine-der-besten-schwangerschaften-dabei-ist-er-nicht-mal-der-vater-a-713475e8-96f1-4435-8286-9e106190fd5d#ref=rss)
+### söhnen
+
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+### dutzende
+
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+### bären
+
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+### gequält
+
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+### jahre
+
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+### mutmaßlichen
+
+* [https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben](https://www.spiegel.de/panorama/justiz/north-carolina-vater-soll-mit-soehnen-dutzende-baeren-gequaelt-und-getoetet-haben-a-d4100b76-a66d-41cb-b598-c5d866f2361a#ref=rss)
+* [https://www.spiegel.de/ausland/japan-us-militaer-verschaerft-ausgangsregeln-nach-okinawa-mordfall](https://www.spiegel.de/ausland/japan-us-militaer-verschaerft-ausgangsregeln-nach-okinawa-mordfall-a-143a7f63-0f03-4567-ab0f-688ee7d279a7#ref=rss)
+### regeln
+
+* [https://www.spiegel.de/ausland/japan-us-militaer-verschaerft-ausgangsregeln-nach-okinawa-mordfall](https://www.spiegel.de/ausland/japan-us-militaer-verschaerft-ausgangsregeln-nach-okinawa-mordfall-a-143a7f63-0f03-4567-ab0f-688ee7d279a7#ref=rss)
+### großbritannien
+
+* [https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle](https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle-a-5c69b430-50db-44e4-9e0b-74764c08fbed#ref=rss)
+### regierung
+
+* [https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle](https://www.spiegel.de/wirtschaft/grossbritannien-verschaerftes-kuendigungsschutzgesetz-befeuert-entlassungswelle-a-5c69b430-50db-44e4-9e0b-74764c08fbed#ref=rss)
+* [https://www.spiegel.de/ausland/spanien-der-sieg-der-konservativen-ist-gut-fuer-die-europaeische-asylpolitik-meinung](https://www.spiegel.de/ausland/spanien-der-sieg-der-konservativen-ist-gut-fuer-die-europaeische-asylpolitik-meinung-a-987fa137-9c4e-447e-acbf-d55ebcbc74ec#ref=rss)
+### the
+
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+### masked
+
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+### singer
+
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+### 2027
+
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+### neue
+
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+### staffel
+
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+### show
+
+* [https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show](https://www.spiegel.de/kultur/tv/the-masked-singer-prosieben-zeigt-2027-keine-neue-staffel-der-show-a-4a1b1ff7-fd78-4195-93ef-30086860c26c#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-kuriose-bus-regel-vor-auftakt-gegen-schweden](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-kuriose-bus-regel-vor-auftakt-gegen-schweden-a-04c3ce5b-82b9-493b-bf61-cb1a502a31ea#ref=rss)
+### europäische
+
+* [https://www.spiegel.de/ausland/spanien-der-sieg-der-konservativen-ist-gut-fuer-die-europaeische-asylpolitik-meinung](https://www.spiegel.de/ausland/spanien-der-sieg-der-konservativen-ist-gut-fuer-die-europaeische-asylpolitik-meinung-a-987fa137-9c4e-447e-acbf-d55ebcbc74ec#ref=rss)
+### ubstadtweiher
+
+* [https://www.spiegel.de/panorama/justiz/ubstadt-weiher-lkw-fahrer-nach-toedlichem-bahnunfall-zu-bewaehrung-verurteilt](https://www.spiegel.de/panorama/justiz/ubstadt-weiher-lkw-fahrer-nach-toedlichem-bahnunfall-zu-bewaehrung-verurteilt-a-b6436bdf-de5d-45f0-b9c0-86fe27d1549d#ref=rss)
+### verurteilt
+
+* [https://www.spiegel.de/panorama/justiz/ubstadt-weiher-lkw-fahrer-nach-toedlichem-bahnunfall-zu-bewaehrung-verurteilt](https://www.spiegel.de/panorama/justiz/ubstadt-weiher-lkw-fahrer-nach-toedlichem-bahnunfall-zu-bewaehrung-verurteilt-a-b6436bdf-de5d-45f0-b9c0-86fe27d1549d#ref=rss)
+### schweren
+
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### zwischenfall
+
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### nischni
+
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### nowgorod
+
+* [https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod](https://www.spiegel.de/wissenschaft/russland-meldet-schweren-zwischenfall-in-atomzentrum-in-region-nischni-nowgorod-a-2c11b0d8-0b96-4bb3-9514-d68865baa341#ref=rss)
+### usa
+
+* [https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska](https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss)
+### frau
+
+* [https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska](https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss)
+### verschickt
+
+* [https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska](https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss)
+### versehentlich
+
+* [https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska](https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss)
+### kater
+
+* [https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska](https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss)
+### paket
+
+* [https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska](https://www.spiegel.de/panorama/usa-frau-verschickt-versehentlich-kater-blueberry-im-paket-nach-nebraska-a-206d8c19-f852-4388-8b42-0fd43e30932d#ref=rss)
+### gewalt
+
+* [https://www.spiegel.de/ausland/indonesien-gewalt-bei-protesten-zum-unabhaengigkeitstag-in-papua](https://www.spiegel.de/ausland/indonesien-gewalt-bei-protesten-zum-unabhaengigkeitstag-in-papua-a-a33639be-17d3-4c3f-a66b-e6ba60e621c6#ref=rss)
+### protesten
+
+* [https://www.spiegel.de/ausland/indonesien-gewalt-bei-protesten-zum-unabhaengigkeitstag-in-papua](https://www.spiegel.de/ausland/indonesien-gewalt-bei-protesten-zum-unabhaengigkeitstag-in-papua-a-a33639be-17d3-4c3f-a66b-e6ba60e621c6#ref=rss)
+### kuriose
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-kuriose-bus-regel-vor-auftakt-gegen-schweden](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-kuriose-bus-regel-vor-auftakt-gegen-schweden-a-04c3ce5b-82b9-493b-bf61-cb1a502a31ea#ref=rss)
+### treibstoffpreise
+
+* [https://www.spiegel.de/wirtschaft/service/trotz-hoher-treibstoffpreise-fliegen-geht-immer-noch-billig](https://www.spiegel.de/wirtschaft/service/trotz-hoher-treibstoffpreise-fliegen-geht-immer-noch-billig-a-3c99c3a3-0d4a-4bd9-9683-751d6f350e90#ref=rss)
+### milei
+
+* [https://www.spiegel.de/ausland/argentinien-javier-milei-teilt-ki-video-mit-pruegelattacke-gegen-journalisten](https://www.spiegel.de/ausland/argentinien-javier-milei-teilt-ki-video-mit-pruegelattacke-gegen-journalisten-a-d7b3c04a-78df-4d34-b889-4f2650326c12#ref=rss)
+### kivideo
+
+* [https://www.spiegel.de/ausland/argentinien-javier-milei-teilt-ki-video-mit-pruegelattacke-gegen-journalisten](https://www.spiegel.de/ausland/argentinien-javier-milei-teilt-ki-video-mit-pruegelattacke-gegen-journalisten-a-d7b3c04a-78df-4d34-b889-4f2650326c12#ref=rss)
+### journalisten
+
+* [https://www.spiegel.de/ausland/argentinien-javier-milei-teilt-ki-video-mit-pruegelattacke-gegen-journalisten](https://www.spiegel.de/ausland/argentinien-javier-milei-teilt-ki-video-mit-pruegelattacke-gegen-journalisten-a-d7b3c04a-78df-4d34-b889-4f2650326c12#ref=rss)
+### laura
+
+* [https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby](https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby-a-264ee211-d097-4e9b-8426-8e727ac3ae5e#ref=rss)
+### wontorra
+
+* [https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby](https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby-a-264ee211-d097-4e9b-8426-8e727ac3ae5e#ref=rss)
+### erfuhr
+
+* [https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby](https://www.spiegel.de/panorama/leute/laura-wontorra-erfuhr-bei-wm-von-baby-a-264ee211-d097-4e9b-8426-8e727ac3ae5e#ref=rss)
 
