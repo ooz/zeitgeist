@@ -4,333 +4,342 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### wetten
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage-a-a9de1be4-f796-4fa3-a360-e740e7fac6ee#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim-a-f41cb0a3-5985-4518-96b5-08f51e637f0f#ref=rss)
-### bill
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage-a-a9de1be4-f796-4fa3-a360-e740e7fac6ee#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim-a-f41cb0a3-5985-4518-96b5-08f51e637f0f#ref=rss)
-### kaulitz
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage-a-a9de1be4-f796-4fa3-a360-e740e7fac6ee#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim-a-f41cb0a3-5985-4518-96b5-08f51e637f0f#ref=rss)
-### menschen
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten-a-025e5e61-00cf-4357-af51-fbe0d639d16c#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang](https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an](https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss)
-### unter
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-* [https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu](https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu-a-be8e15b3-3348-49aa-804c-33728acdde16#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten-a-025e5e61-00cf-4357-af51-fbe0d639d16c#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an](https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss)
-### tom
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage-a-a9de1be4-f796-4fa3-a360-e740e7fac6ee#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim-a-f41cb0a3-5985-4518-96b5-08f51e637f0f#ref=rss)
-### drei
-
-* [https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett](https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett-a-4d8a9631-66e2-414c-8fd8-baa31f038d5f#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-musterschiessen-bei-comet-drei-minuten-dann-sind-ein-paar-hundert-euro-verbrannt](https://www.spiegel.de/panorama/silvester-musterschiessen-bei-comet-drei-minuten-dann-sind-ein-paar-hundert-euro-verbrannt-a-de9baf4d-8e4a-44ad-bf69-89c6030879a9#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang](https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss)
-* [https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball](https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball-a-459d6aba-7dca-4d34-a945-29d51f7c22f0#ref=rss)
-### australien
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-* [https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste](https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste-a-875a4c59-ed13-4266-960b-d01e51e62481#ref=rss)
-### gut
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden](https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden-a-f7178cc5-775d-45f6-a41b-ebdec42acd2e#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage-a-a9de1be4-f796-4fa3-a360-e740e7fac6ee#ref=rss)
-### neue
-
-* [https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember](https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember-a-1c8e7bda-992a-4598-abd6-c73d939f65dd#ref=rss)
-* [https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
-* [https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart](https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart-a-fd4f62bf-a286-45c9-a637-47b6596702a9#ref=rss)
-### dezember
-
-* [https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember](https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember-a-1c8e7bda-992a-4598-abd6-c73d939f65dd#ref=rss)
-* [https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden](https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden-a-f7178cc5-775d-45f6-a41b-ebdec42acd2e#ref=rss)
-### pakistan
-
-* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt](https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt-a-28433713-ec7d-4c70-9c2f-77c78b96a6a2#ref=rss)
-### angriff
-
-* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an](https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss)
-### getötet
-
-* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih](https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss)
-### regierung
-
-* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
-* [https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet](https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten-a-025e5e61-00cf-4357-af51-fbe0d639d16c#ref=rss)
-### woche
-
-* [https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett](https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett-a-4d8a9631-66e2-414c-8fd8-baa31f038d5f#ref=rss)
-* [https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-julian-fiebach](https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-julian-fiebach-a-f60f4963-45f8-4597-a4d9-44037609f06e#ref=rss)
-### daraus
-
-* [https://www.spiegel.de/sport/schach/ki-hat-schach-revolutioniert-was-wir-daraus-lernen-koennen](https://www.spiegel.de/sport/schach/ki-hat-schach-revolutioniert-was-wir-daraus-lernen-koennen-a-2b04ca8a-ee08-4aba-932f-e54955a913c8#ref=rss)
-* [https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet](https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss)
-### offenbar
-
-* [https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart](https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart-a-fd4f62bf-a286-45c9-a637-47b6596702a9#ref=rss)
-* [https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins](https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss)
-* [https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste](https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste-a-875a4c59-ed13-4266-960b-d01e51e62481#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart](https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart-a-fd4f62bf-a286-45c9-a637-47b6596702a9#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-* [https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu](https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu-a-be8e15b3-3348-49aa-804c-33728acdde16#ref=rss)
 ### jahren
 
-* [https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart](https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart-a-fd4f62bf-a286-45c9-a637-47b6596702a9#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-* [https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu](https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu-a-be8e15b3-3348-49aa-804c-33728acdde16#ref=rss)
-### darüber
+* [https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert](https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert-a-5849291d-af01-4230-b041-fe12512f16d5#ref=rss)
+* [https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer](https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer-a-4a7aa55a-a28b-468e-ac6c-82d3365a771f#ref=rss)
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+* [https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen](https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen-a-57f6486b-3644-4a5c-b470-b74bdcd09865#ref=rss)
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+### ich
 
-* [https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles](https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles-a-cc6f7c00-37e2-4e35-aa81-ca34f90b2164#ref=rss)
-* [https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt](https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss)
-* [https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden](https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden-a-f7178cc5-775d-45f6-a41b-ebdec42acd2e#ref=rss)
-### sachsenanhalt
+* [https://www.spiegel.de/panorama/entspannungstechniken-und-dann-zieht-er-seinen-ellbogen-langsam-auf-meinem-muskel-hin-und-her](https://www.spiegel.de/panorama/entspannungstechniken-und-dann-zieht-er-seinen-ellbogen-langsam-auf-meinem-muskel-hin-und-her-a-eb9acdc4-250e-4ffa-b641-7ffece7f498d#ref=rss)
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+### erst
 
-* [https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte](https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte-a-d80d0727-1687-440b-bea1-2e93aabc8d24#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten-a-025e5e61-00cf-4357-af51-fbe0d639d16c#ref=rss)
-### new
+* [https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen](https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss)
+* [https://www.spiegel.de/kultur/tv/tatort-heute-aus-stuttgart-lucys-geburtstag-im-schnellcheck](https://www.spiegel.de/kultur/tv/tatort-heute-aus-stuttgart-lucys-geburtstag-im-schnellcheck-a-acb91435-0bd4-4c13-acf6-b7093c430e77#ref=rss)
+* [https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an](https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an-a-575ec3fd-82fa-4862-b975-51a7fa9a43e6#ref=rss)
+### sehen
 
-* [https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang](https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss)
+* [https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal](https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal-a-7bdbae97-cf7c-4f50-8494-1d1865b91654#ref=rss)
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
+### neue
+
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+* [https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten](https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten-a-49d5565f-65d1-4e07-8551-ec0a230c1443#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember](https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember-a-1c8e7bda-992a-4598-abd6-c73d939f65dd#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen](https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen-a-57f6486b-3644-4a5c-b470-b74bdcd09865#ref=rss)
+* [https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet](https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet-a-afad391f-e556-467c-b6d5-56ef3dbdb648#ref=rss)
+* [https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen](https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen-a-290aeaca-b00e-489f-a332-7eb3e349534f#ref=rss)
+### getötet
+
+* [https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet](https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet-a-afad391f-e556-467c-b6d5-56ef3dbdb648#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
+### 2028
+
+* [https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen](https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss)
+* [https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an](https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an-a-575ec3fd-82fa-4862-b975-51a7fa9a43e6#ref=rss)
+### deutschland
+
+* [https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen](https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss)
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+### zehn
+
+* [https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal](https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal-a-7bdbae97-cf7c-4f50-8494-1d1865b91654#ref=rss)
+* [https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug](https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug-a-cd66b434-68d8-433f-9961-6996aae2b3e4#ref=rss)
+* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
+### jahre
+
+* [https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal](https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal-a-7bdbae97-cf7c-4f50-8494-1d1865b91654#ref=rss)
+* [https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug](https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug-a-cd66b434-68d8-433f-9961-6996aae2b3e4#ref=rss)
+* [https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten](https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten-a-49d5565f-65d1-4e07-8551-ec0a230c1443#ref=rss)
+### geschichte
+
+* [https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal](https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal-a-7bdbae97-cf7c-4f50-8494-1d1865b91654#ref=rss)
+* [https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer](https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer-a-4a7aa55a-a28b-468e-ac6c-82d3365a771f#ref=rss)
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+### eigentlich
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-verpasst-wiedergutmachung-im-derby-gegen-bvb](https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-verpasst-wiedergutmachung-im-derby-gegen-bvb-a-c9f4d7e2-ac90-4299-b4f5-ba699f35dc2e#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember](https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember-a-1c8e7bda-992a-4598-abd6-c73d939f65dd#ref=rss)
+### polen
+
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+### land
+
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik](https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik-a-c4704f80-dce5-47b9-8214-98effa6b36a3#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger](https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger-a-6f8bd3ee-9b34-4af4-93a6-6bd2a7cc3af0#ref=rss)
+### regierung
+
+* [https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik](https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik-a-c4704f80-dce5-47b9-8214-98effa6b36a3#ref=rss)
+* [https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug](https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug-a-cd66b434-68d8-433f-9961-6996aae2b3e4#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
 ### fragen
 
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
 * [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### deutschlands
+
+* [https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen](https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
+### gegner
+
+* [https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen](https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss)
+### ende
+
+* [https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen](https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss)
+### märz
+
+* [https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen](https://www.spiegel.de/sport/fussball/auslosung-der-em-qualifikation-warum-deutschlands-gegner-erst-ende-maerz-feststehen-a-d47a30ec-6230-4e44-932e-487f4b03f2fc#ref=rss)
+### unter
+
+* [https://www.spiegel.de/panorama/entspannungstechniken-und-dann-zieht-er-seinen-ellbogen-langsam-auf-meinem-muskel-hin-und-her](https://www.spiegel.de/panorama/entspannungstechniken-und-dann-zieht-er-seinen-ellbogen-langsam-auf-meinem-muskel-hin-und-her-a-eb9acdc4-250e-4ffa-b641-7ffece7f498d#ref=rss)
+* [https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal](https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal-a-7bdbae97-cf7c-4f50-8494-1d1865b91654#ref=rss)
+### mir
+
+* [https://www.spiegel.de/panorama/entspannungstechniken-und-dann-zieht-er-seinen-ellbogen-langsam-auf-meinem-muskel-hin-und-her](https://www.spiegel.de/panorama/entspannungstechniken-und-dann-zieht-er-seinen-ellbogen-langsam-auf-meinem-muskel-hin-und-her-a-eb9acdc4-250e-4ffa-b641-7ffece7f498d#ref=rss)
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+### viele
+
+* [https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal](https://www.spiegel.de/start/migration-und-bildung-mit-fuenf-auf-der-flucht-mit-15-im-hoersaal-a-7bdbae97-cf7c-4f50-8494-1d1865b91654#ref=rss)
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+### ärztin
+
+* [https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert](https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert-a-5849291d-af01-4230-b041-fe12512f16d5#ref=rss)
+### vulva
+
+* [https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert](https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert-a-5849291d-af01-4230-b041-fe12512f16d5#ref=rss)
+### rekonstruiert
+
+* [https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert](https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert-a-5849291d-af01-4230-b041-fe12512f16d5#ref=rss)
+### weltweit
+
+* [https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert](https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert-a-5849291d-af01-4230-b041-fe12512f16d5#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
+### alcides
+
+* [https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer](https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer-a-4a7aa55a-a28b-468e-ac6c-82d3365a771f#ref=rss)
+### sagarra
+
+* [https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer](https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer-a-4a7aa55a-a28b-468e-ac6c-82d3365a771f#ref=rss)
+### derby
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-verpasst-wiedergutmachung-im-derby-gegen-bvb](https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-verpasst-wiedergutmachung-im-derby-gegen-bvb-a-c9f4d7e2-ac90-4299-b4f5-ba699f35dc2e#ref=rss)
+### 18
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-verpasst-wiedergutmachung-im-derby-gegen-bvb](https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-verpasst-wiedergutmachung-im-derby-gegen-bvb-a-c9f4d7e2-ac90-4299-b4f5-ba699f35dc2e#ref=rss)
+* [https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen](https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen-a-57f6486b-3644-4a5c-b470-b74bdcd09865#ref=rss)
+### bsw
+
+* [https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte](https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b#ref=rss)
+### frühere
+
+* [https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte](https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b#ref=rss)
+### wagenknecht
+
+* [https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte](https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b#ref=rss)
+### verlassen
+
+* [https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte](https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss)
+### erste
+
+* [https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen](https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss)
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+### beschäftigten
+
+* [https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik](https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik-a-c4704f80-dce5-47b9-8214-98effa6b36a3#ref=rss)
+* [https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten](https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten-a-49d5565f-65d1-4e07-8551-ec0a230c1443#ref=rss)
+### unternehmen
+
+* [https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik](https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik-a-c4704f80-dce5-47b9-8214-98effa6b36a3#ref=rss)
+* [https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten](https://www.spiegel.de/wirtschaft/verhaltene-umsaetze-vor-dem-zweiten-advent-haendler-attestieren-weihnachtsgeschaeft-startschwierigkeiten-a-1925a724-a98f-47f7-b618-12b53db0e971#ref=rss)
+### tatort
+
+* [https://www.spiegel.de/kultur/tv/tatort-heute-aus-stuttgart-lucys-geburtstag-im-schnellcheck](https://www.spiegel.de/kultur/tv/tatort-heute-aus-stuttgart-lucys-geburtstag-im-schnellcheck-a-acb91435-0bd4-4c13-acf6-b7093c430e77#ref=rss)
+### gewalt
+
+* [https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen](https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen-a-6e2b5d46-16f2-4f62-a027-0700e4797b09#ref=rss)
+### allem
+
+* [https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen](https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen-a-6e2b5d46-16f2-4f62-a027-0700e4797b09#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
+### zahl
+
+* [https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen](https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen-a-6e2b5d46-16f2-4f62-a027-0700e4797b09#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger](https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger-a-6f8bd3ee-9b34-4af4-93a6-6bd2a7cc3af0#ref=rss)
+### angaben
+
+* [https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen](https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen-a-6e2b5d46-16f2-4f62-a027-0700e4797b09#ref=rss)
+* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen](https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen-a-6e2b5d46-16f2-4f62-a027-0700e4797b09#ref=rss)
+* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
+### max
+
+* [https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-gewinnt-letztes-saisonrennen](https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-gewinnt-letztes-saisonrennen-a-8f2876fb-9a80-44b1-9170-f0fd313145cd#ref=rss)
+### verstappen
+
+* [https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-gewinnt-letztes-saisonrennen](https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-gewinnt-letztes-saisonrennen-a-8f2876fb-9a80-44b1-9170-f0fd313145cd#ref=rss)
+### dank
+
+* [https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-gewinnt-letztes-saisonrennen](https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-gewinnt-letztes-saisonrennen-a-8f2876fb-9a80-44b1-9170-f0fd313145cd#ref=rss)
+* [https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen](https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen-a-57f6486b-3644-4a5c-b470-b74bdcd09865#ref=rss)
+### sachsenanhalt
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss)
+### überraschende
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss)
+### wendung
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss)
+### bleibt
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss)
+* [https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug](https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug-a-cd66b434-68d8-433f-9961-6996aae2b3e4#ref=rss)
+### saal
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ueberraschende-wendung-cdu-bleibt-im-saal-und-kandidiert-a-ed6e983c-176d-44e1-90ef-1e4be7348ca0#ref=rss)
+### haft
+
+* [https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen](https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen-a-57f6486b-3644-4a5c-b470-b74bdcd09865#ref=rss)
+### außenminister
+
+* [https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen](https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen-a-57f6486b-3644-4a5c-b470-b74bdcd09865#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger](https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger-a-6f8bd3ee-9b34-4af4-93a6-6bd2a7cc3af0#ref=rss)
+### ausrastervideo
+
+* [https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug](https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug-a-cd66b434-68d8-433f-9961-6996aae2b3e4#ref=rss)
+### kongo
+
+* [https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet](https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet-a-afad391f-e556-467c-b6d5-56ef3dbdb648#ref=rss)
+### laut
+
+* [https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet](https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet-a-afad391f-e556-467c-b6d5-56ef3dbdb648#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
+### franziska
+
+* [https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen](https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss)
+### brantner
+
+* [https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen](https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss)
+### grünenchefin
+
+* [https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen](https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss)
+### reagiert
+
+* [https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen](https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss)
+### fdpgeneralsekretär
+
+* [https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen](https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss)
+### hagen
+
+* [https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen](https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss)
+### ki
+
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+### mein
+
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+### vater
+
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+### 42
+
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
+### leben
+
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+* [https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen](https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen-a-290aeaca-b00e-489f-a332-7eb3e349534f#ref=rss)
+### auto
+
+* [https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen](https://www.spiegel.de/panorama/ki-und-tod-mein-vater-nahm-sich-vor-42-jahren-das-leben-jetzt-beantwortet-er-endlich-meine-fragen-a-91b8f9e3-6db2-4045-bab0-43abecfd9efd#ref=rss)
+* [https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen](https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen-a-290aeaca-b00e-489f-a332-7eb3e349534f#ref=rss)
+### usa
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss)
+* [https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an](https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an-a-575ec3fd-82fa-4862-b975-51a7fa9a43e6#ref=rss)
+### wolodymyr
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss)
+### selenskyj
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss)
+### eingeladen
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss)
+### putin
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss)
+### drei
+
+* [https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen](https://www.spiegel.de/panorama/landkreis-peine-drei-jugendliche-sterben-bei-autounfall-in-niedersachsen-a-290aeaca-b00e-489f-a332-7eb3e349534f#ref=rss)
+### hüttenwerke
+
+* [https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten](https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten-a-49d5565f-65d1-4e07-8551-ec0a230c1443#ref=rss)
+### königsbronn
+
+* [https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten](https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten-a-49d5565f-65d1-4e07-8551-ec0a230c1443#ref=rss)
+### firma
+
+* [https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten](https://www.spiegel.de/panorama/huettenwerke-koenigsbronn-diese-firma-ist-661-jahre-alt-koennen-die-beschaeftigten-es-retten-a-49d5565f-65d1-4e07-8551-ec0a230c1443#ref=rss)
+### demokrat
+
+* [https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an](https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an-a-575ec3fd-82fa-4862-b975-51a7fa9a43e6#ref=rss)
+### chuck
+
+* [https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an](https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an-a-575ec3fd-82fa-4862-b975-51a7fa9a43e6#ref=rss)
+### schumer
+
+* [https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an](https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an-a-575ec3fd-82fa-4862-b975-51a7fa9a43e6#ref=rss)
+### frankreich
+
+* [https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger](https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger-a-6f8bd3ee-9b34-4af4-93a6-6bd2a7cc3af0#ref=rss)
+### russische
+
+* [https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger](https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger-a-6f8bd3ee-9b34-4af4-93a6-6bd2a7cc3af0#ref=rss)
+### alice
+
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+### schwarzer
+
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+### fast
+
+* [https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts](https://www.spiegel.de/kultur/alice-schwarzer-ich-lasse-mir-nicht-von-skurrilen-politsekten-sagen-was-links-ist-und-was-rechts-a-70c4fed2-1445-41ea-ace5-137d85e9a628#ref=rss)
+* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
 ### tag
 
 * [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### wissen
+### wetten
 
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-* [https://www.spiegel.de/stil/pantone-trendfarbe-aqua-splash-was-muss-man-ueber-die-farbe-des-jahres-wissen](https://www.spiegel.de/stil/pantone-trendfarbe-aqua-splash-was-muss-man-ueber-die-farbe-des-jahres-wissen-a-6140d61f-72ad-4e62-a033-4f0a31ef7ba8#ref=rss)
-### millionen
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-### sehen
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-### neuauflage
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage-a-a9de1be4-f796-4fa3-a360-e740e7fac6ee#ref=rss)
-### dassneuauflage
-
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim-a-f41cb0a3-5985-4518-96b5-08f51e637f0f#ref=rss)
+* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
 ### rekordwerte
 
-* [https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
-* [https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
+* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-fast-zehn-millionen-menschen-sehen-neuauflage-a-1be3d24d-9942-4925-b37a-d99eec4632cb#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/unternehmen/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
 ### shanghai
 
 * [https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember](https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember-a-1c8e7bda-992a-4598-abd6-c73d939f65dd#ref=rss)
-### metropole
+### dezember
 
 * [https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember](https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember-a-1c8e7bda-992a-4598-abd6-c73d939f65dd#ref=rss)
-### chinesischen
-
-* [https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember](https://www.spiegel.de/wissenschaft/natur/shanghai-chinesische-metropole-verzeichnet-neue-hoechsttemperatur-im-dezember-a-1c8e7bda-992a-4598-abd6-c73d939f65dd#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang](https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss)
 ### geiseln
 
 * [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
 ### mine
 
 * [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
-### laut
-
-* [https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet](https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss)
-* [https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins](https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
-* [https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt](https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss)
-### deutsche
-
-* [https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt](https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt-a-28433713-ec7d-4c70-9c2f-77c78b96a6a2#ref=rss)
-### hersteller
-
-* [https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal](https://www.spiegel.de/wirtschaft/auto-industrie-deutschland-als-einzige-nation-mit-umsatzrueckgang-im-dritten-quartal-a-622c85b5-5e67-49fb-b902-5d6897bf276c#ref=rss)
-* [https://www.spiegel.de/wissenschaft/technik/elektroflugzeug-ce-25a-das-rennen-ist-laengst-nicht-zugunsten-von-china-entschieden](https://www.spiegel.de/wissenschaft/technik/elektroflugzeug-ce-25a-das-rennen-ist-laengst-nicht-zugunsten-von-china-entschieden-a-a5e52dcc-2a1d-4d70-9624-b62306922a4f#ref=rss)
-### schachbrett
-
-* [https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett](https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett-a-4d8a9631-66e2-414c-8fd8-baa31f038d5f#ref=rss)
-### ohne
-
-* [https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett](https://www.spiegel.de/karriere/raetsel-der-woche-die-luecke-im-schachbrett-a-4d8a9631-66e2-414c-8fd8-baa31f038d5f#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-musterschiessen-bei-comet-drei-minuten-dann-sind-ein-paar-hundert-euro-verbrannt](https://www.spiegel.de/panorama/silvester-musterschiessen-bei-comet-drei-minuten-dann-sind-ein-paar-hundert-euro-verbrannt-a-de9baf4d-8e4a-44ad-bf69-89c6030879a9#ref=rss)
-### weit
-
-* [https://www.spiegel.de/sport/schach/ki-hat-schach-revolutioniert-was-wir-daraus-lernen-koennen](https://www.spiegel.de/sport/schach/ki-hat-schach-revolutioniert-was-wir-daraus-lernen-koennen-a-2b04ca8a-ee08-4aba-932f-e54955a913c8#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte](https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte-a-d80d0727-1687-440b-bea1-2e93aabc8d24#ref=rss)
-### ziehen
-
-* [https://www.spiegel.de/sport/schach/ki-hat-schach-revolutioniert-was-wir-daraus-lernen-koennen](https://www.spiegel.de/sport/schach/ki-hat-schach-revolutioniert-was-wir-daraus-lernen-koennen-a-2b04ca8a-ee08-4aba-932f-e54955a913c8#ref=rss)
-* [https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet](https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss)
-### johann
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt](https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt-a-28433713-ec7d-4c70-9c2f-77c78b96a6a2#ref=rss)
-### wadephul
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt](https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt-a-28433713-ec7d-4c70-9c2f-77c78b96a6a2#ref=rss)
-### partner
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt](https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt-a-28433713-ec7d-4c70-9c2f-77c78b96a6a2#ref=rss)
-* [https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden](https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden-a-f7178cc5-775d-45f6-a41b-ebdec42acd2e#ref=rss)
-### straße
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt](https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt-a-28433713-ec7d-4c70-9c2f-77c78b96a6a2#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang](https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss)
-### mh370
-
-* [https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart](https://www.spiegel.de/panorama/malaysia-airlines-suche-nach-vermisster-mh370-offenbar-vor-neustart-a-fd4f62bf-a286-45c9-a637-47b6596702a9#ref=rss)
-### meta
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-### 15
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen](https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss)
-* [https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu](https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu-a-be8e15b3-3348-49aa-804c-33728acdde16#ref=rss)
-### dani
-
-* [https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet](https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss)
-### rodrik
-
-* [https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet](https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss)
-### deutschlands
-
-* [https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet](https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss)
-### industrieriese
-
-* [https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet](https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss)
-### idris
-
-* [https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles](https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles-a-cc6f7c00-37e2-4e35-aa81-ca34f90b2164#ref=rss)
-### elba
-
-* [https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles](https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles-a-cc6f7c00-37e2-4e35-aa81-ca34f90b2164#ref=rss)
-### könig
-
-* [https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles](https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles-a-cc6f7c00-37e2-4e35-aa81-ca34f90b2164#ref=rss)
-### charles
-
-* [https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles](https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles-a-cc6f7c00-37e2-4e35-aa81-ca34f90b2164#ref=rss)
-### gesprochen
-
-* [https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles](https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles-a-cc6f7c00-37e2-4e35-aa81-ca34f90b2164#ref=rss)
-* [https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt](https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss)
-### cartoons
-
-* [https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-julian-fiebach](https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-julian-fiebach-a-f60f4963-45f8-4597-a4d9-44037609f06e#ref=rss)
-### cdu
-
-* [https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte](https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte-a-d80d0727-1687-440b-bea1-2e93aabc8d24#ref=rss)
-### sonntag
-
-* [https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte](https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte-a-d80d0727-1687-440b-bea1-2e93aabc8d24#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih](https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss)
-### china
-
-* [https://www.spiegel.de/wissenschaft/technik/elektroflugzeug-ce-25a-das-rennen-ist-laengst-nicht-zugunsten-von-china-entschieden](https://www.spiegel.de/wissenschaft/technik/elektroflugzeug-ce-25a-das-rennen-ist-laengst-nicht-zugunsten-von-china-entschieden-a-a5e52dcc-2a1d-4d70-9624-b62306922a4f#ref=rss)
-### nafas
-
-* [https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih](https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss)
-### sabih
-
-* [https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih](https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss)
-### demnach
-
-* [https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih](https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an](https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss)
-### billie
-
-* [https://www.spiegel.de/kultur/billie-holiday-donald-trump-rehabilitiert-jazz-legende](https://www.spiegel.de/kultur/billie-holiday-donald-trump-rehabilitiert-jazz-legende-a-72f7cf57-d6a8-437a-ae32-ad9a539c38f1#ref=rss)
-### holiday
-
-* [https://www.spiegel.de/kultur/billie-holiday-donald-trump-rehabilitiert-jazz-legende](https://www.spiegel.de/kultur/billie-holiday-donald-trump-rehabilitiert-jazz-legende-a-72f7cf57-d6a8-437a-ae32-ad9a539c38f1#ref=rss)
-### comet
-
-* [https://www.spiegel.de/panorama/silvester-musterschiessen-bei-comet-drei-minuten-dann-sind-ein-paar-hundert-euro-verbrannt](https://www.spiegel.de/panorama/silvester-musterschiessen-bei-comet-drei-minuten-dann-sind-ein-paar-hundert-euro-verbrannt-a-de9baf4d-8e4a-44ad-bf69-89c6030879a9#ref=rss)
-### ciachef
-
-* [https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins](https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss)
-### gerade
-
-* [https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu](https://www.spiegel.de/gesundheit/alkohol-rauschtrinken-bei-kindern-und-jugendlichen-nimmt-wieder-zu-a-be8e15b3-3348-49aa-804c-33728acdde16#ref=rss)
-* [https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball](https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball-a-459d6aba-7dca-4d34-a945-29d51f7c22f0#ref=rss)
-### robert
-
-* [https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt](https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss)
-### habeck
-
-* [https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt](https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss)
-### hätte
-
-* [https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt](https://www.spiegel.de/wirtschaft/robert-habeck-raeumt-ein-akw-weiterbetrieb-haette-fuer-billigeren-strom-gesorgt-a-7100c688-0bf9-4cfb-a73e-07cbe6b47be8#ref=rss)
-### afd
-
-* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-wie-sich-menschen-auf-eine-moegliche-regierung-unter-ulrich-siegmund-vorbereiten-a-025e5e61-00cf-4357-af51-fbe0d639d16c#ref=rss)
-### surfer
-
-* [https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste](https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste-a-875a4c59-ed13-4266-960b-d01e51e62481#ref=rss)
-### einsatzkräfte
-
-* [https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste](https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste-a-875a4c59-ed13-4266-960b-d01e51e62481#ref=rss)
-### finden
-
-* [https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste](https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste-a-875a4c59-ed13-4266-960b-d01e51e62481#ref=rss)
-* [https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden](https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden-a-f7178cc5-775d-45f6-a41b-ebdec42acd2e#ref=rss)
-### teile
-
-* [https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste](https://www.spiegel.de/panorama/australien-surfer-vermisst-einsatzkraefte-finden-menschliche-ueberreste-a-875a4c59-ed13-4266-960b-d01e51e62481#ref=rss)
-### freude
-
-* [https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden](https://www.spiegel.de/partnerschaft/weihnachtsgeschenke-fuer-den-partner-wie-sie-das-richtige-finden-und-streit-vermeiden-a-f7178cc5-775d-45f6-a41b-ebdec42acd2e#ref=rss)
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-kindliche-freude-am-klimbim-a-f41cb0a3-5985-4518-96b5-08f51e637f0f#ref=rss)
-### reaktionen
-
-* [https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage](https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-reaktionen-zur-neuauflage-a-a9de1be4-f796-4fa3-a360-e740e7fac6ee#ref=rss)
-### yorker
-
-* [https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang](https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss)
-### russischen
-
-* [https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an](https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss)
-### weihnachtsbaum
-
-* [https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an](https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss)
-### saporischschja
-
-* [https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an](https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss)
-### timothée
-
-* [https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball](https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball-a-459d6aba-7dca-4d34-a945-29d51f7c22f0#ref=rss)
-### chalamet
-
-* [https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball](https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball-a-459d6aba-7dca-4d34-a945-29d51f7c22f0#ref=rss)
-### berlin
-
-* [https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball](https://www.spiegel.de/panorama/leute/timothee-chalamet-ist-fuer-dune-premiere-in-berlin-und-schaut-amateurfussball-a-459d6aba-7dca-4d34-a945-29d51f7c22f0#ref=rss)
 
