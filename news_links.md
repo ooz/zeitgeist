@@ -4,328 +4,426 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### angriff
+### deutschland
 
-* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen](https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss)
-* [https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben](https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben-a-f362d40d-52f6-4ba4-9ab6-75713516ae6f#ref=rss)
-### iran
-
-* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen](https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss)
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-### leben
-
-* [https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert](https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert-a-94bd2657-787a-455d-bc66-823bd4fcf763#ref=rss)
-* [https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot](https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot-a-b8bbb30b-ec38-4348-85de-2b7950f64b48#ref=rss)
-* [https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers](https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers-a-dfc2c4db-e500-4712-9bd6-f9d911121cb8#ref=rss)
-### gestorben
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-* [https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot](https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot-a-b8bbb30b-ec38-4348-85de-2b7950f64b48#ref=rss)
-### jahren
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-* [https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern](https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern-a-353f26b0-ddf0-4823-9a41-13b2a6153e6d#ref=rss)
-* [https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl](https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl-a-570f9627-3f04-4be8-9446-f42a3a2e44c0#ref=rss)
-### viele
-
-* [https://www.spiegel.de/wissenschaft/super-el-nino-wetterphaenomen-bedroht-tierwelt-im-pazifik](https://www.spiegel.de/wissenschaft/super-el-nino-wetterphaenomen-bedroht-tierwelt-im-pazifik-a-ac922bae-74ba-4ecd-9aee-340a6b6fb6fe#ref=rss)
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-* [https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion](https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion-a-e2b8ee2f-6632-4071-aa71-9326a5167154#ref=rss)
-### frauen
-
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-* [https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-lucys-geburtstag-mit-lannert-und-bootz](https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-lucys-geburtstag-mit-lannert-und-bootz-a-f76aaf05-09d9-4777-8e05-0654d6f8bec1#ref=rss)
-### formel
-
-* [https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist](https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist-a-9d61213f-422a-4a2b-a958-e5851e4ea2af#ref=rss)
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-### 1
-
-* [https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist](https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist-a-9d61213f-422a-4a2b-a958-e5851e4ea2af#ref=rss)
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-### selbst
-
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-* [https://www.spiegel.de/ausland/oman-us-militaer-hat-wohl-versehentlich-eigenen-kampfjet-abgeschossen](https://www.spiegel.de/ausland/oman-us-militaer-hat-wohl-versehentlich-eigenen-kampfjet-abgeschossen-a-5249e3d3-1c06-4f2d-b59d-d023b829e877#ref=rss)
-### großbritannien
-
-* [https://www.spiegel.de/panorama/grossbritannien-erstmals-duerfen-paare-in-stonehenge-heiraten](https://www.spiegel.de/panorama/grossbritannien-erstmals-duerfen-paare-in-stonehenge-heiraten-a-77c4b2e6-8b9f-4767-b123-9a04f1062738#ref=rss)
-### macht
-
-* [https://www.spiegel.de/panorama/grossbritannien-erstmals-duerfen-paare-in-stonehenge-heiraten](https://www.spiegel.de/panorama/grossbritannien-erstmals-duerfen-paare-in-stonehenge-heiraten-a-77c4b2e6-8b9f-4767-b123-9a04f1062738#ref=rss)
-* [https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal](https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal-a-12da3bf0-4a96-4837-8330-0bab7c092a52#ref=rss)
-### schließen
-
-* [https://www.spiegel.de/panorama/grossbritannien-erstmals-duerfen-paare-in-stonehenge-heiraten](https://www.spiegel.de/panorama/grossbritannien-erstmals-duerfen-paare-in-stonehenge-heiraten-a-77c4b2e6-8b9f-4767-b123-9a04f1062738#ref=rss)
-* [https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein](https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein-a-970344c8-6b1a-4eb0-bfbf-8330576cc912#ref=rss)
-### eisenkot
-
-* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen](https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss)
-### partei
-
-* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen](https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss)
-### katz
-
-* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen](https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss)
-### neuen
-
-* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen](https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss)
-### ministerpräsidenten
-
-* [https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen](https://www.spiegel.de/ausland/israel-gadi-eisenkot-wuerde-us-israelischen-angriff-auf-iran-laut-partei-unterstuetzen-a-9c2d5daf-aaea-4a74-a114-1457753cb73d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss)
-### florence
-
-* [https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe](https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe-a-2ddb6059-5540-4121-8f80-3f3085bfe18c#ref=rss)
-### pugh
-
-* [https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe](https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe-a-2ddb6059-5540-4121-8f80-3f3085bfe18c#ref=rss)
-### regisseur
-
-* [https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe](https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe-a-2ddb6059-5540-4121-8f80-3f3085bfe18c#ref=rss)
-### denis
-
-* [https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe](https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe-a-2ddb6059-5540-4121-8f80-3f3085bfe18c#ref=rss)
-### villeneuve
-
-* [https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe](https://www.spiegel.de/kultur/kino/florence-pugh-will-bei-james-bond-dabei-sein-und-laesst-regisseur-denis-villeneuve-einfach-nicht-in-ruhe-a-2ddb6059-5540-4121-8f80-3f3085bfe18c#ref=rss)
-### gewinner
-
-* [https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert](https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert-a-94bd2657-787a-455d-bc66-823bd4fcf763#ref=rss)
-### gewinnt
-
-* [https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert](https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert-a-94bd2657-787a-455d-bc66-823bd4fcf763#ref=rss)
-* [https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl](https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl-a-570f9627-3f04-4be8-9446-f42a3a2e44c0#ref=rss)
-### zwei
-
-* [https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert](https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert-a-94bd2657-787a-455d-bc66-823bd4fcf763#ref=rss)
-* [https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-lucys-geburtstag-mit-lannert-und-bootz](https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-lucys-geburtstag-mit-lannert-und-bootz-a-f76aaf05-09d9-4777-8e05-0654d6f8bec1#ref=rss)
-### hannes
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-### heer
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-### tot
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-* [https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot](https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot-a-b8bbb30b-ec38-4348-85de-2b7950f64b48#ref=rss)
-### ausstellung
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-### verbrechen
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-### wehrmacht
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-### später
-
-* [https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben](https://www.spiegel.de/kultur/hannes-heer-ist-tot-kurator-der-ausstellung-verbrechen-der-wehrmacht-1941-bis-1944-gestorben-a-362ab8f3-819d-4473-983a-55d3f1226ab3#ref=rss)
-* [https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte](https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss)
-### fehlt
-
-* [https://www.spiegel.de/wissenschaft/super-el-nino-wetterphaenomen-bedroht-tierwelt-im-pazifik](https://www.spiegel.de/wissenschaft/super-el-nino-wetterphaenomen-bedroht-tierwelt-im-pazifik-a-ac922bae-74ba-4ecd-9aee-340a6b6fb6fe#ref=rss)
-* [https://www.spiegel.de/sport/fussball/schalke-04-in-der-krise-sechs-tore-in-zwoelf-spielen-vorne-fehlt-es-koenigsblau-an-allem](https://www.spiegel.de/sport/fussball/schalke-04-in-der-krise-sechs-tore-in-zwoelf-spielen-vorne-fehlt-es-koenigsblau-an-allem-a-8d705e5a-b51e-4ffb-a25c-d974a1c63257#ref=rss)
-### anderen
-
-* [https://www.spiegel.de/wissenschaft/super-el-nino-wetterphaenomen-bedroht-tierwelt-im-pazifik](https://www.spiegel.de/wissenschaft/super-el-nino-wetterphaenomen-bedroht-tierwelt-im-pazifik-a-ac922bae-74ba-4ecd-9aee-340a6b6fb6fe#ref=rss)
-* [https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser](https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser-a-0643d91d-d568-4e4c-b7af-bca48d643709#ref=rss)
-### künftig
-
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-### tragen
-
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-* [https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte](https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss)
-### gelten
-
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen](https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss)
-### strenge
-
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen](https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss)
-### regeln
-
-* [https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen](https://www.spiegel.de/ausland/iran-erlaubt-frauen-kuenftig-den-motorrad-fuehrerschein-wenn-sie-hidschab-tragen-a-0ea7b441-aeda-42e0-bc00-fc080c8963a8#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen](https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss)
-### nsa
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen](https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss)
-### kifirmen
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen](https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss)
-### offenbar
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen](https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss)
-* [https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben](https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben-a-f362d40d-52f6-4ba4-9ab6-75713516ae6f#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen](https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss)
-* [https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl](https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl-a-570f9627-3f04-4be8-9446-f42a3a2e44c0#ref=rss)
-### schalke
-
-* [https://www.spiegel.de/sport/fussball/schalke-04-in-der-krise-sechs-tore-in-zwoelf-spielen-vorne-fehlt-es-koenigsblau-an-allem](https://www.spiegel.de/sport/fussball/schalke-04-in-der-krise-sechs-tore-in-zwoelf-spielen-vorne-fehlt-es-koenigsblau-an-allem-a-8d705e5a-b51e-4ffb-a25c-d974a1c63257#ref=rss)
-### zurück
-
-* [https://www.spiegel.de/sport/fussball/schalke-04-in-der-krise-sechs-tore-in-zwoelf-spielen-vorne-fehlt-es-koenigsblau-an-allem](https://www.spiegel.de/sport/fussball/schalke-04-in-der-krise-sechs-tore-in-zwoelf-spielen-vorne-fehlt-es-koenigsblau-an-allem-a-8d705e5a-b51e-4ffb-a25c-d974a1c63257#ref=rss)
-* [https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern](https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern-a-353f26b0-ddf0-4823-9a41-13b2a6153e6d#ref=rss)
-### neue
-
-* [https://www.spiegel.de/wirtschaft/deutschland-warum-buerger-gegen-neue-ki-rechenzentren-protestieren](https://www.spiegel.de/wirtschaft/deutschland-warum-buerger-gegen-neue-ki-rechenzentren-protestieren-a-0750aaaa-a750-48a3-bfce-b46e2d4aa101#ref=rss)
-* [https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl](https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl-a-570f9627-3f04-4be8-9446-f42a3a2e44c0#ref=rss)
-### kirechenzentren
-
-* [https://www.spiegel.de/wirtschaft/deutschland-warum-buerger-gegen-neue-ki-rechenzentren-protestieren](https://www.spiegel.de/wirtschaft/deutschland-warum-buerger-gegen-neue-ki-rechenzentren-protestieren-a-0750aaaa-a750-48a3-bfce-b46e2d4aa101#ref=rss)
-### berlin
-
-* [https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern](https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern-a-353f26b0-ddf0-4823-9a41-13b2a6153e6d#ref=rss)
-### hund
-
-* [https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern](https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern-a-353f26b0-ddf0-4823-9a41-13b2a6153e6d#ref=rss)
-### besitzern
-
-* [https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern](https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern-a-353f26b0-ddf0-4823-9a41-13b2a6153e6d#ref=rss)
+* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
 ### sachsenanhalt
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss)
-### erklärt
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### siegmund
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss)
-* [https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern](https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern-a-9316f4c3-9d8b-4746-8f19-e59f8428258d#ref=rss)
-### dritten
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### ulrich
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss)
-### wahlgang
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### wetten
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss)
-### margriet
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### weniger
 
-* [https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot](https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot-a-b8bbb30b-ec38-4348-85de-2b7950f64b48#ref=rss)
-### de
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
+### offenbar
 
-* [https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot](https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot-a-b8bbb30b-ec38-4348-85de-2b7950f64b48#ref=rss)
-### moor
+* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
+### laut
 
-* [https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot](https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot-a-b8bbb30b-ec38-4348-85de-2b7950f64b48#ref=rss)
-### australien
+* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### neue
 
-* [https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben](https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben-a-f362d40d-52f6-4ba4-9ab6-75713516ae6f#ref=rss)
-### hai
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### trump
 
-* [https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben](https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben-a-f362d40d-52f6-4ba4-9ab6-75713516ae6f#ref=rss)
+* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus](https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus-a-31c18a5d-772b-45f4-a6cc-db182e1b9ea7#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
+### millionen
+
+* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
+### verurteilt
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier](https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier-a-5c2d143d-2385-41d7-9330-9235adfbf5df#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
+### termin
+
+* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### 2026
+
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+### deutschlands
+
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
+### audi
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### diesem
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+### mossad
+
+* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
+### schin
+
+* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
+### bet
+
+* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
+### tamara
+
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### zieschang
+
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### wahl
+
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
 ### drei
 
-* [https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben](https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben-a-f362d40d-52f6-4ba4-9ab6-75713516ae6f#ref=rss)
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-### mann
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+### mehr
 
-* [https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben](https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben-a-f362d40d-52f6-4ba4-9ab6-75713516ae6f#ref=rss)
-* [https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-lucys-geburtstag-mit-lannert-und-bootz](https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-lucys-geburtstag-mit-lannert-und-bootz-a-f76aaf05-09d9-4777-8e05-0654d6f8bec1#ref=rss)
-### frankreich
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### tennisspielerin
 
-* [https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will](https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will-a-99680b65-d1ba-44a8-8821-4114b6c0ad9c#ref=rss)
-* [https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern](https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern-a-9316f4c3-9d8b-4746-8f19-e59f8428258d#ref=rss)
-### le
+* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
+### anastasia
 
-* [https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will](https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will-a-99680b65-d1ba-44a8-8821-4114b6c0ad9c#ref=rss)
-### pen
+* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
+### potapova
 
-* [https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will](https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will-a-99680b65-d1ba-44a8-8821-4114b6c0ad9c#ref=rss)
-### achse
+* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
+### russland
 
-* [https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will](https://www.spiegel.de/ausland/frankreich-wie-le-pen-mit-meloni-die-deutsch-franzoesische-achse-schwaechen-will-a-99680b65-d1ba-44a8-8821-4114b6c0ad9c#ref=rss)
-### katy
+* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
+### kritik
 
-* [https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein](https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein-a-970344c8-6b1a-4eb0-bfbf-8330576cc912#ref=rss)
-### perry
+* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### trifft
 
-* [https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein](https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein-a-970344c8-6b1a-4eb0-bfbf-8330576cc912#ref=rss)
-### australische
+* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
+### micha
 
-* [https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein](https://www.spiegel.de/panorama/leute/katy-perry-australische-polizei-stellt-ermittlungen-ein-a-970344c8-6b1a-4eb0-bfbf-8330576cc912#ref=rss)
-### saisonfinale
+* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
+### baram
 
-* [https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist](https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist-a-9d61213f-422a-4a2b-a958-e5851e4ea2af#ref=rss)
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-### abu
+* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
+### jahre
 
-* [https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist](https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist-a-9d61213f-422a-4a2b-a958-e5851e4ea2af#ref=rss)
-### dhabi
+* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
+### leben
 
-* [https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist](https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist-a-9d61213f-422a-4a2b-a958-e5851e4ea2af#ref=rss)
-### max
+* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### johann
 
-* [https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist](https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist-a-9d61213f-422a-4a2b-a958-e5851e4ea2af#ref=rss)
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-### verstappen
+* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
+### wadephul
 
-* [https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist](https://www.spiegel.de/sport/formel1/formel-1-pressestimmen-niemand-kann-es-mit-einem-fahrer-aufnehmen-der-von-den-goettern-gesegnet-ist-a-9d61213f-422a-4a2b-a958-e5851e4ea2af#ref=rss)
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-### heraus
+* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
+### außenminister
 
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid](https://www.spiegel.de/sport/formel1/formel-1-ferrari-streit-max-verstappen-comeback-und-rueckkehr-zum-v8-turbo-hybrid-a-a570911a-2f2c-40e0-ad4a-cef64fee8004#ref=rss)
-* [https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte](https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss)
-### oman
+* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
+### immerhin
 
-* [https://www.spiegel.de/ausland/oman-us-militaer-hat-wohl-versehentlich-eigenen-kampfjet-abgeschossen](https://www.spiegel.de/ausland/oman-us-militaer-hat-wohl-versehentlich-eigenen-kampfjet-abgeschossen-a-5249e3d3-1c06-4f2d-b59d-d023b829e877#ref=rss)
-### stürzt
+* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+### china
 
-* [https://www.spiegel.de/ausland/oman-us-militaer-hat-wohl-versehentlich-eigenen-kampfjet-abgeschossen](https://www.spiegel.de/ausland/oman-us-militaer-hat-wohl-versehentlich-eigenen-kampfjet-abgeschossen-a-5249e3d3-1c06-4f2d-b59d-d023b829e877#ref=rss)
-### bahnportal
+* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
+* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
+### größter
 
-* [https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal](https://www.spiegel.de/wirtschaft/flixtrain-tickets-gibt-es-jetzt-auch-in-bahn-portal-a-12da3bf0-4a96-4837-8330-0bab7c092a52#ref=rss)
-### papenburg
+* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
+### rüstungsmesse
 
-* [https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser](https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser-a-0643d91d-d568-4e4c-b7af-bca48d643709#ref=rss)
-### ems
+* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
+### chinas
 
-* [https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser](https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser-a-0643d91d-d568-4e4c-b7af-bca48d643709#ref=rss)
-### frachter
+* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
+* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
+### shiyan
 
-* [https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser](https://www.spiegel.de/panorama/papenburg-kollision-auf-der-ems-frachter-laeuft-voll-wasser-a-0643d91d-d568-4e4c-b7af-bca48d643709#ref=rss)
-### wiedervereinigung
+* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
+### 33
 
-* [https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl](https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl-a-570f9627-3f04-4be8-9446-f42a3a2e44c0#ref=rss)
-### türkischen
+* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
+### usa
 
-* [https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl](https://www.spiegel.de/ausland/nord-zypern-fuer-wiedervereinigung-eintretende-opposition-gewinnt-parlamentswahl-a-570f9627-3f04-4be8-9446-f42a3a2e44c0#ref=rss)
-### lg
+* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### donald
 
-* [https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion](https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion-a-e2b8ee2f-6632-4071-aa71-9326a5167154#ref=rss)
-### bürgermeister
+* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
+### busch
 
-* [https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern](https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern-a-9316f4c3-9d8b-4746-8f19-e59f8428258d#ref=rss)
-### toulouse
+* [https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus](https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus-a-31c18a5d-772b-45f4-a6cc-db182e1b9ea7#ref=rss)
+### außenministerin
 
-* [https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern](https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern-a-9316f4c3-9d8b-4746-8f19-e59f8428258d#ref=rss)
-### charles
+* [https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus](https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus-a-31c18a5d-772b-45f4-a6cc-db182e1b9ea7#ref=rss)
+### harrison
 
-* [https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern](https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern-a-9316f4c3-9d8b-4746-8f19-e59f8428258d#ref=rss)
-### kushner
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+### ford
 
-* [https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern](https://www.spiegel.de/ausland/toulouse-buergermeister-will-us-botschafter-charles-kushner-empfang-verweigern-a-9316f4c3-9d8b-4746-8f19-e59f8428258d#ref=rss)
-### dina
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+### star
 
-* [https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte](https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss)
-### el
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+### gut
 
-* [https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte](https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss)
-### omari
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
+### generationen
 
-* [https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte](https://www.spiegel.de/psychologie/kopftuch-debatte-warum-dina-el-omari-ihr-kopftuch-ablegte-a-d0233609-065e-414c-9b59-d0a598ae9e81#ref=rss)
-### carsten
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### rolle
 
-* [https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers](https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers-a-dfc2c4db-e500-4712-9bd6-f9d911121cb8#ref=rss)
-### maschmeyer
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+* [https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag](https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag-a-2a87de19-5f3d-4edf-837c-589f3d5c3530#ref=rss)
+### zuschauer
 
-* [https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers](https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers-a-dfc2c4db-e500-4712-9bd6-f9d911121cb8#ref=rss)
-### system
+* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
+* [https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag](https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag-a-2a87de19-5f3d-4edf-837c-589f3d5c3530#ref=rss)
+### vincent
 
-* [https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers](https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers-a-dfc2c4db-e500-4712-9bd6-f9d911121cb8#ref=rss)
-### profinetzwerkers
+* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
+### bolloré
 
-* [https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers](https://www.spiegel.de/karriere/carsten-maschmeyer-weihnachten-im-system-des-profi-netzwerkers-a-dfc2c4db-e500-4712-9bd6-f9d911121cb8#ref=rss)
+* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
+### paris
+
+* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
+### kam
+
+* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
+### letterboxd
+
+* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+### new
+
+* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+### york
+
+* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+### times
+
+* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+### dollar
+
+* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
+### peter
+
+* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
+### hegemann
+
+* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
+### erhält
+
+* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### zehn
+
+* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### frau
+
+* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
+### tiktok
+
+* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
+### muse
+
+* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
+### überhaupt
+
+* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### frauen
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+### white
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+### afdmann
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### stellen
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
+### mordes
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier](https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier-a-5c2d143d-2385-41d7-9330-9235adfbf5df#ref=rss)
+### schattenflotte
+
+* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
+### dobrindt
+
+* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
+### hinter
+
+* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### jahr
+
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+### schnitt
+
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### straßen
+
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### prozent
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### aufsichtsrat
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### neckarsulm
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### perspektive
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+### auftritt
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### erste
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+### werk
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+### dienstag
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
+### bestätigt
+
+* [https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier](https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier-a-5c2d143d-2385-41d7-9330-9235adfbf5df#ref=rss)
+### warten
+
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### tage
+
+* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
+### deutsche
+
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
+### jahrescharts
+
+* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
+### vicky
+
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### leandros
+
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### charts
+
+* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
+### brüssel
+
+* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
+### haft
+
+* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
+### cdu
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+### großen
+
+* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### sandra
+
+* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
+### hüller
+
+* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
+### schauspielerin
+
+* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
+### golden
+
+* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
+### globes
+
+* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
+### you
+
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### can
+
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### see
+
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### everything
+
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### elizabeth
+
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+### holmes
+
+* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
 
