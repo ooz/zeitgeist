@@ -4,426 +4,359 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### deutschland
-
-* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
-### sachsenanhalt
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
-### siegmund
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
-### ulrich
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
-### wetten
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### weniger
-
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
-### offenbar
-
-* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
-### laut
-
-* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### neue
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### trump
-
-* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### zwei
-
-* [https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus](https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus-a-31c18a5d-772b-45f4-a6cc-db182e1b9ea7#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
-### millionen
-
-* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
-### verurteilt
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier](https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier-a-5c2d143d-2385-41d7-9330-9235adfbf5df#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
-### termin
-
-* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### 2026
-
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-### deutschlands
-
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
-### audi
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### diesem
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-### mossad
-
-* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
-### schin
-
-* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
-### bet
-
-* [https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln](https://www.spiegel.de/ausland/gadi-eisenkot-will-offenbar-rasch-die-spitzen-von-mossad-und-schin-bet-wechseln-a-cf86a919-8ab7-47dc-9d83-c215cf46f2a0#ref=rss)
-### tamara
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
-### zieschang
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
-### wahl
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-### drei
-
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
 ### mehr
 
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang](https://www.spiegel.de/politik/deutschland/ministerpraesidentenwahl-in-sachsen-anhalt-spd-und-gruene-unterstuetzen-zieschang-a-acdab98b-e5d0-407a-b2c6-c63b5e7d29da#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### tennisspielerin
-
-* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
-### anastasia
-
-* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
-### potapova
-
-* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
-### russland
-
-* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
-### kritik
-
-* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### trifft
-
-* [https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen](https://www.spiegel.de/sport/tennis-spielerin-anastasia-potapova-dreist-aber-nicht-verlogen-a-18b7c603-4a72-4fb5-967c-6b8adbb40835#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
-### micha
-
-* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
-### baram
-
-* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
-### jahre
-
-* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
-* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
-### leben
-
-* [https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt](https://www.spiegel.de/kultur/israel-magnum-starfotograf-micha-bar-am-ist-tot-er-wurde-96-jahre-alt-a-52cd1632-de06-4dc5-9907-5f565ca2a371#ref=rss)
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### johann
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
-### wadephul
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
-### außenminister
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
-### immerhin
-
-* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt](https://www.spiegel.de/politik/deutschland/johann-wadephul-wie-der-aussenminister-die-chinesen-auf-einen-haerteren-kurs-beim-handel-einstimmt-a-7c5dc378-97b1-46d3-b520-d635f0f2cc29#ref=rss)
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-### china
-
-* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
-* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
-### größter
-
-* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
-### rüstungsmesse
-
-* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
-### chinas
-
-* [https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai](https://www.spiegel.de/ausland/china-schwimmpanzer-und-kampfroboter-auf-groesster-ruestungsmesse-in-zhuhai-a-979d9ef9-6b04-4354-8bc0-50aa5111e62b#ref=rss)
-* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
-### shiyan
-
-* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
-### 33
-
-* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
-### usa
-
-* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### donald
-
-* [https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa](https://www.spiegel.de/wissenschaft/weltall/shiyan-33-chinas-test-einer-weltraumwaffe-alarmiert-die-usa-a-bc9b99cd-c2fd-486e-a1d8-6552cbf8baac#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
-### busch
-
-* [https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus](https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus-a-31c18a5d-772b-45f4-a6cc-db182e1b9ea7#ref=rss)
-### außenministerin
-
-* [https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus](https://www.spiegel.de/panorama/justiz/ebba-busch-schwedens-aussenministerin-vertreibt-einbrecher-aus-ihrem-haus-a-31c18a5d-772b-45f4-a6cc-db182e1b9ea7#ref=rss)
-### harrison
-
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-### ford
-
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-### star
-
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-### gut
-
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
-### generationen
-
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### rolle
-
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-* [https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag](https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag-a-2a87de19-5f3d-4edf-837c-589f3d5c3530#ref=rss)
-### zuschauer
-
-* [https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen](https://www.spiegel.de/kultur/tv/harrison-ford-warum-es-dem-star-wars-star-so-gut-gefaellt-in-serien-mitzuspielen-a-2e7eb5e6-449e-41eb-a38c-1208d3665888#ref=rss)
-* [https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag](https://www.spiegel.de/kultur/theater-die-stimme-des-publikums-muss-einen-verstaerker-bekommen-gastbeitrag-a-2a87de19-5f3d-4edf-837c-589f3d5c3530#ref=rss)
-### vincent
-
-* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
-### bolloré
-
-* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
-### paris
-
-* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
-### kam
-
-* [https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt](https://www.spiegel.de/ausland/vincent-bollore-milliardaer-vor-gerichtssaal-in-paris-geohrfeigt-a-a534cdca-e8ed-4752-bed8-86acdbc77de8#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
-### letterboxd
-
-* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+* [https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012](https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia](https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004](https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004-a-6392a4d2-a5c6-4010-acc9-eaa8cb6f57b2#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten](https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss)
 ### new
 
-* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt](https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt-a-b75b7ba1-6524-4adb-9720-744c92252baf#ref=rss)
+* [https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings](https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss)
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
 ### york
 
-* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
-### times
+* [https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt](https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt-a-b75b7ba1-6524-4adb-9720-744c92252baf#ref=rss)
+* [https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings](https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss)
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
+### trump
 
-* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
-### dollar
-
-* [https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform](https://www.spiegel.de/kultur/letterboxd-new-york-times-uebernimmt-filmplattform-a-3b727c10-097e-4427-bb66-661e2dfe42cc#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
-### peter
-
-* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
-### hegemann
-
-* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
-### erhält
-
-* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### zehn
-
-* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### frau
-
-* [https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat](https://www.spiegel.de/wissenschaft/medizin/nobelpreistraeger-peter-hegemann-im-interview-es-beginnt-mit-fragen-die-sich-noch-niemand-gestellt-hat-a-c1685f14-967b-4129-acf7-f334ad3cf1b3#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
-### tiktok
-
-* [https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington](https://www.spiegel.de/ausland/donald-trump-finanzierte-tiktok-prunkbauten-in-washington-a-899e712b-d895-4cbc-ab82-806b94d4bd23#ref=rss)
-### muse
-
-* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
-### überhaupt
-
-* [https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent](https://www.spiegel.de/netzwelt/apps/muse-startet-in-deutschland-das-taugt-metas-neuer-persoenlicher-ki-agent-a-6e334c61-4e6c-4cad-abf1-aa2c5f0d43a6#ref=rss)
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### frauen
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-### white
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-### afdmann
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
-### stellen
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
-### mordes
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass](https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier](https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier-a-5c2d143d-2385-41d7-9330-9235adfbf5df#ref=rss)
-### schattenflotte
-
-* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
-### dobrindt
-
-* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
-### hinter
-
-* [https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss](https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+* [https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus](https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss)
 ### jahr
 
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-### schnitt
+* [https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012](https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket](https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004](https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004-a-6392a4d2-a5c6-4010-acc9-eaa8cb6f57b2#ref=rss)
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+* [https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
+### donald
 
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### straßen
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+* [https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus](https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss)
+### unternehmen
 
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
-### menschen
+* [https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012](https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss)
+* [https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings](https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004](https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004-a-6392a4d2-a5c6-4010-acc9-eaa8cb6f57b2#ref=rss)
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+### 2027
 
-* [https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026](https://www.spiegel.de/mobilitaet/strassenverkehr-weniger-verkehrstote-in-deutschland-im-jahr-2026-a-a8b504f0-59a7-4ca9-9bdf-4316a0763024#ref=rss)
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### prozent
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004](https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004-a-6392a4d2-a5c6-4010-acc9-eaa8cb6f57b2#ref=rss)
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+### deutschland
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen](https://www.spiegel.de/wirtschaft/unternehmen/audi-will-weitere-12-500-jobs-streichen-a-d502e9cb-39ef-4263-bbf6-d912dc1cb974#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### aufsichtsrat
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia](https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss)
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+* [https://www.spiegel.de/panorama/deutscher-wetterdienst-warnt-vor-erhoehter-glatteisgefahr](https://www.spiegel.de/panorama/deutscher-wetterdienst-warnt-vor-erhoehter-glatteisgefahr-a-7758f077-a530-4ab0-965b-5e5cb4d66b69#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten](https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss)
+### uspräsident
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### neckarsulm
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+* [https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus](https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss)
+### diesem
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### perspektive
+* [https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012](https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket](https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss)
+* [https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
+### droht
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-### auftritt
+* [https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt](https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt-a-b75b7ba1-6524-4adb-9720-744c92252baf#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten](https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss)
+### michael
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### erste
+* [https://www.spiegel.de/kultur/musik/michael-jackson-rote-jacke-aus-thriller-versteigert](https://www.spiegel.de/kultur/musik/michael-jackson-rote-jacke-aus-thriller-versteigert-a-788033f6-b734-4bae-ad3d-d315b38b5855#ref=rss)
+* [https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann](https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss)
+### usa
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-### werk
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia](https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
+### knicks
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive](https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss)
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-### dienstag
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+### haus
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
-### bestätigt
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+* [https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus](https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss)
+### glauben
 
-* [https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier](https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bestaetigt-mordurteil-gegen-frueheren-stasi-offizier-a-5c2d143d-2385-41d7-9330-9235adfbf5df#ref=rss)
-### warten
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher](https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09#ref=rss)
+### afghanistan
 
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### tage
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+### kennedy
 
-* [https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin](https://www.spiegel.de/wirtschaft/service/facharzt-kassenpatienten-warten-laut-umfrage-im-schnitt-14-tage-auf-termin-a-a897ce84-ae54-4223-b50a-5b8448bd9455#ref=rss)
-### deutsche
+* [https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus](https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss)
+### center
 
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
-### jahrescharts
+* [https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus](https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss)
+### zahl
 
-* [https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026](https://www.spiegel.de/kultur/musik/die-beliebtesten-singles-des-jahres-stammen-gar-nicht-aus-2026-a-02f567ff-09bc-4212-9583-37400f502773#ref=rss)
-### vicky
+* [https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012](https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten](https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss)
+### 2026
 
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### leandros
+* [https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012](https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss)
+* [https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
+### allein
 
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### charts
+* [https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012](https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher](https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09#ref=rss)
+### frei
 
-* [https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes](https://www.spiegel.de/kultur/musik/vicky-leandros-erobert-die-charts-zumindest-bei-itunes-a-e7c22882-4828-492b-b647-37abc994950e#ref=rss)
-### brüssel
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+### anders
 
-* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress-a-1100c256-90ee-4bab-85e7-476a1981487a#ref=rss)
+### spd
+
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket](https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss)
+### union
+
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket](https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss)
+### zeit
+
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+* [https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig](https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig-a-459cd71f-36c3-49e0-800a-398f881b3fa4#ref=rss)
+### wir
+
+* [https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027](https://www.spiegel.de/politik/deutschland/rente-thorsten-frei-rechtfertigt-verschiebung-des-rentenpakets-auf-2027-a-0e0a187c-a477-4107-b594-281f56f36e0c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/frank-walter-steinmeier-ist-der-lieblingsmensch-seiner-flugzeugbesatzung](https://www.spiegel.de/politik/deutschland/frank-walter-steinmeier-ist-der-lieblingsmensch-seiner-flugzeugbesatzung-a-4c93c9cf-0f9f-4b06-8606-43dd33313e5f#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt](https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt-a-b75b7ba1-6524-4adb-9720-744c92252baf#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
 ### haft
 
-* [https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam](https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss)
-### cdu
+* [https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt](https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt-a-b75b7ba1-6524-4adb-9720-744c92252baf#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
+### laufen
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2#ref=rss)
-### großen
+* [https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt](https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt-a-b75b7ba1-6524-4adb-9720-744c92252baf#ref=rss)
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+### thriller
 
-* [https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen](https://www.spiegel.de/panorama/wetter-deutscher-wetterdienst-warnt-vor-glatten-strassen-und-wegen-a-d661ef84-28c0-45b4-b1de-c872f71a1e1b#ref=rss)
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### sandra
+* [https://www.spiegel.de/kultur/musik/michael-jackson-rote-jacke-aus-thriller-versteigert](https://www.spiegel.de/kultur/musik/michael-jackson-rote-jacke-aus-thriller-versteigert-a-788033f6-b734-4bae-ad3d-d315b38b5855#ref=rss)
+### versteigert
 
-* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
-### hüller
+* [https://www.spiegel.de/kultur/musik/michael-jackson-rote-jacke-aus-thriller-versteigert](https://www.spiegel.de/kultur/musik/michael-jackson-rote-jacke-aus-thriller-versteigert-a-788033f6-b734-4bae-ad3d-d315b38b5855#ref=rss)
+### lionel
 
-* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
-### schauspielerin
+* [https://www.spiegel.de/sport/fussball/lionel-messi-wie-der-tod-seines-vaters-ihn-belastete](https://www.spiegel.de/sport/fussball/lionel-messi-wie-der-tod-seines-vaters-ihn-belastete-a-4e065b2f-ea7e-4c96-9eee-729433aa6e23#ref=rss)
+### messi
 
-* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
-### golden
+* [https://www.spiegel.de/sport/fussball/lionel-messi-wie-der-tod-seines-vaters-ihn-belastete](https://www.spiegel.de/sport/fussball/lionel-messi-wie-der-tod-seines-vaters-ihn-belastete-a-4e065b2f-ea7e-4c96-9eee-729433aa6e23#ref=rss)
+### interview
 
-* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
-### globes
+* [https://www.spiegel.de/sport/fussball/lionel-messi-wie-der-tod-seines-vaters-ihn-belastete](https://www.spiegel.de/sport/fussball/lionel-messi-wie-der-tod-seines-vaters-ihn-belastete-a-4e065b2f-ea7e-4c96-9eee-729433aa6e23#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+### audi
 
-* [https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert](https://www.spiegel.de/kultur/kino/sandra-hueller-ist-fuer-gleich-zwei-golden-globes-nominiert-a-43fbad72-b0a2-4ce0-b8e8-a273ec82cbe7#ref=rss)
-### you
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia](https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss)
+### zustimmung
 
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### can
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia](https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss)
+### vier
 
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### see
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia](https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss)
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+### milliarden
 
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### everything
+* [https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia](https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+### zerkratzt
 
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### elizabeth
+* [https://www.spiegel.de/panorama/justiz/italien-29-jaehriger-soll-in-bologna-wertvolles-gemaelde-mit-schluessel-zerkratzt-haben](https://www.spiegel.de/panorama/justiz/italien-29-jaehriger-soll-in-bologna-wertvolles-gemaelde-mit-schluessel-zerkratzt-haben-a-991dac7d-3eaa-4ca2-a659-19822a61f814#ref=rss)
+### wochenende
 
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
-### holmes
+* [https://www.spiegel.de/panorama/justiz/italien-29-jaehriger-soll-in-bologna-wertvolles-gemaelde-mit-schluessel-zerkratzt-haben](https://www.spiegel.de/panorama/justiz/italien-29-jaehriger-soll-in-bologna-wertvolles-gemaelde-mit-schluessel-zerkratzt-haben-a-991dac7d-3eaa-4ca2-a659-19822a61f814#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004](https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004-a-6392a4d2-a5c6-4010-acc9-eaa8cb6f57b2#ref=rss)
+### wenige
 
-* [https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle](https://www.spiegel.de/kultur/tv/doku-hit-you-can-see-everything-ueber-elizabeth-holmes-wow-noch-ein-interessantes-detail-im-grossen-persoenlichkeitspuzzle-a-c41f6c9a-9865-45a0-83ba-4937d3b736b7#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket](https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss)
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+### elon
+
+* [https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings](https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss)
+### musk
+
+* [https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings](https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss)
+### times
+
+* [https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings](https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss)
+### spacexsi
+
+* [https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings](https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss)
+### viele
+
+* [https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004](https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004-a-6392a4d2-a5c6-4010-acc9-eaa8cb6f57b2#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher](https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09#ref=rss)
+### nie
+
+* [https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004](https://www.spiegel.de/wirtschaft/service/feiertage-am-wochenende-2027-hat-so-viele-arbeitstage-wie-nie-seit-2004-a-6392a4d2-a5c6-4010-acc9-eaa8cb6f57b2#ref=rss)
+* [https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
+### wayne
+
+* [https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig](https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig-a-459cd71f-36c3-49e0-800a-398f881b3fa4#ref=rss)
+### rooney
+
+* [https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig](https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig-a-459cd71f-36c3-49e0-800a-398f881b3fa4#ref=rss)
+### krönt
+
+* [https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig](https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig-a-459cd71f-36c3-49e0-800a-398f881b3fa4#ref=rss)
+### könig
+
+* [https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig](https://www.spiegel.de/sport/fussball/wayne-rooney-ist-dschungelkoenig-ex-fussballstar-kroent-sich-zum-koenig-a-459cd71f-36c3-49e0-800a-398f881b3fa4#ref=rss)
+### gastfreundschaft
+
+* [https://www.spiegel.de/panorama/gastfreundschaft-in-griechenland-einer-legte-einen-haufen-geld-auf-den-tisch](https://www.spiegel.de/panorama/gastfreundschaft-in-griechenland-einer-legte-einen-haufen-geld-auf-den-tisch-a-d904fb36-91cb-453f-ba92-c9b7bb953dd3#ref=rss)
+### hisbollah
+
+* [https://www.spiegel.de/ausland/libanon-machtkampf-zwischen-regierung-und-hisbollah](https://www.spiegel.de/ausland/libanon-machtkampf-zwischen-regierung-und-hisbollah-a-a8b0b12c-3ed7-47d1-9de0-34016660c138#ref=rss)
+### trikot
+
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+### meisterring
+
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+### besuch
+
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+### weiße
+
+* [https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus](https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss)
+* [https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus](https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss)
+### schönen
+
+* [https://www.spiegel.de/politik/deutschland/frank-walter-steinmeier-ist-der-lieblingsmensch-seiner-flugzeugbesatzung](https://www.spiegel.de/politik/deutschland/frank-walter-steinmeier-ist-der-lieblingsmensch-seiner-flugzeugbesatzung-a-4c93c9cf-0f9f-4b06-8606-43dd33313e5f#ref=rss)
+* [https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen](https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen-a-01768f61-4156-4e2e-9cd0-8ff0615865bc#ref=rss)
+### hannover
+
+* [https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann](https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss)
+### 96
+
+* [https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann](https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss)
+### leo
+
+* [https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann](https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss)
+### weinkauf
+
+* [https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann](https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss)
+### ratajczak
+
+* [https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann](https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss)
+### traf
+
+* [https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann](https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+### maxton
+
+* [https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen](https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen-a-01768f61-4156-4e2e-9cd0-8ff0615865bc#ref=rss)
+### harriet
+
+* [https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen](https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen-a-01768f61-4156-4e2e-9cd0-8ff0615865bc#ref=rss)
+### herbigmatten
+
+* [https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen](https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen-a-01768f61-4156-4e2e-9cd0-8ff0615865bc#ref=rss)
+### wenig
+
+* [https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr](https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+### handballem
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+### spanierin
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+### daniela
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+### delgado
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+### wirft
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+### 22
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+### rekord
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore](https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss)
+* [https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
+### pakistan
+
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+### mine
+
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
+### getötet
+
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
+### unterstützen
+
+* [https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine](https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+### ukraine
+
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+### selenskyj
+
+* [https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump](https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss)
+### zehn
+
+* [https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht](https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+### huang
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress-a-1100c256-90ee-4bab-85e7-476a1981487a#ref=rss)
+### punkten
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress-a-1100c256-90ee-4bab-85e7-476a1981487a#ref=rss)
+### siegmund
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+### ersten
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+### wahlgang
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+### stimmen
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+### bekommen
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-politiker-siegmund-scheitert-im-ersten-wahlgang-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten](https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss)
+### tokio
+
+* [https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
+### regen
+
+* [https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
+* [https://www.spiegel.de/panorama/deutscher-wetterdienst-warnt-vor-erhoehter-glatteisgefahr](https://www.spiegel.de/panorama/deutscher-wetterdienst-warnt-vor-erhoehter-glatteisgefahr-a-7758f077-a530-4ab0-965b-5e5cb4d66b69#ref=rss)
+### personal
+
+* [https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten](https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss)
 
