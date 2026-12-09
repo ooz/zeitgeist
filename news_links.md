@@ -4,373 +4,322 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
+### menschen
+
+* [https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene](https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene-a-b398fb45-fb14-4d79-83a4-33cc0c864ec1#ref=rss)
+* [https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln](https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet](https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet-a-96061539-02f5-4212-a863-edd61abda8d4#ref=rss)
+* [https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert](https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss)
 ### ulrich
 
-* [https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt](https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss)
-### sachsenanhalt
+* [https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung](https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss)
+* [https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen](https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen-a-d53114b1-af06-4ef9-97dc-aeea1f30e672#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss)
+### bayern
 
-* [https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt](https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt](https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt-a-ea88d8e5-7586-412e-a41d-061931786cbc#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm-a-5e019a92-9e2d-4d6f-b13a-4d7e60a8793f#ref=rss)
-### siegmund
+* [https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf](https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf-a-1e2adc2c-1770-4ad5-947c-1c7bd4effc1d#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent-a-dcffb56f-f5f4-4ffb-af8b-6ed095908678#ref=rss)
+### kritisiert
 
-* [https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt](https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss)
-### wahl
+* [https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen](https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen-a-78d57c41-2579-4b90-be11-fc706524863d#ref=rss)
+* [https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene](https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene-a-b398fb45-fb14-4d79-83a4-33cc0c864ec1#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent-a-dcffb56f-f5f4-4ffb-af8b-6ed095908678#ref=rss)
+### israel
 
-* [https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt](https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss)
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss)
-### afd
+* [https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform](https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform-a-b8e3ca81-29d1-4132-b9ab-3f06b85673e7#ref=rss)
+* [https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf](https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf-a-ea7a040b-a675-483b-929c-5add51f3d11b#ref=rss)
+### netanyahu
 
-* [https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty](https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty-a-a60c3336-8098-4990-bc25-7eee87fc583b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm-a-5e019a92-9e2d-4d6f-b13a-4d7e60a8793f#ref=rss)
-### landtag
+* [https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform](https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform-a-b8e3ca81-29d1-4132-b9ab-3f06b85673e7#ref=rss)
+* [https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf](https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf-a-ea7a040b-a675-483b-929c-5add51f3d11b#ref=rss)
+### regierung
 
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt](https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt-a-ea88d8e5-7586-412e-a41d-061931786cbc#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss)
-### neue
-
-* [https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte](https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss)
-* [https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an](https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an-a-5181b634-6cf5-4e2b-96b5-98b68469cc45#ref=rss)
-* [https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird](https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird-a-6627b916-2c74-4cb2-8f2f-8f68f054b935#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/gesundheitsreform-sie-haben-keine-ueberweisung-dann-uebernimmt-die-kasse-ihre-facharztbehandlung-kuenftig-wohl-nicht-mehr](https://www.spiegel.de/wirtschaft/soziales/gesundheitsreform-sie-haben-keine-ueberweisung-dann-uebernimmt-die-kasse-ihre-facharztbehandlung-kuenftig-wohl-nicht-mehr-a-1c25eb38-5992-462f-9f5a-901563e8d77f#ref=rss)
-### froboess
-
-* [https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern](https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern-a-2d475446-4405-48d7-80c0-29d0436404c9#ref=rss)
-* [https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot](https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot-a-1960aa22-e3f9-4a01-a001-33115a3169a7#ref=rss)
-### merz
-
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-### fragen
-
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### tages
-
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### ministerpräsidentenwahl
-
-* [https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty](https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty-a-a60c3336-8098-4990-bc25-7eee87fc583b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt](https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt-a-ea88d8e5-7586-412e-a41d-061931786cbc#ref=rss)
-### alexandria
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### ocasiocortez
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### oktoberfest
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn](https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn-a-62aab627-001d-4f7f-962c-a32f3bb8f8fb#ref=rss)
-### szenen
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss)
-### sven
-
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-### schulze
-
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-### straße
-
-* [https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln](https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln-a-c1cc328a-3858-4c7c-8cc3-f138748d2cb1#ref=rss)
-* [https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel](https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel-a-df939481-0c20-4a1b-9280-611783fca4aa#ref=rss)
-### internationale
-
-* [https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt](https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss)
-### geben
-
-* [https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt](https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt](https://www.spiegel.de/politik/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss)
-* [https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird](https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird-a-6627b916-2c74-4cb2-8f2f-8f68f054b935#ref=rss)
-### gadi
-
-* [https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte](https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss)
-### eisenkot
-
-* [https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte](https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss)
-### kurz
-
-* [https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte](https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss)
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-### regierungschef
-
-* [https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte](https://www.spiegel.de/ausland/israel-was-sich-unter-einem-premier-gadi-eisenkot-veraendern-koennte-a-2591dbb5-1810-4ad5-9937-c3f843ec12ff#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
+* [https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung](https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung-a-b5c3ee0d-b7e8-4741-af9d-9947190abf4b#ref=rss)
+* [https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf](https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf-a-ea7a040b-a675-483b-929c-5add51f3d11b#ref=rss)
 ### siegmundwahl
 
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-### friedrich
-
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
 * [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-### kanzler
+* [https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen](https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen-a-d53114b1-af06-4ef9-97dc-aeea1f30e672#ref=rss)
+### deutschland
 
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+* [https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027](https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027-a-5ec3617c-2499-4c3d-8556-b610de5faa01#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-2026-drittes-spiel-dritter-sieg-deutschland-gelingt-perfekte-vorrunde](https://www.spiegel.de/sport/handball/handball-em-2026-drittes-spiel-dritter-sieg-deutschland-gelingt-perfekte-vorrunde-a-9cc3f24b-b3fe-4eb4-a059-7f8e34dd82d8#ref=rss)
+### siegmund
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung](https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss)
+### ohne
+
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent-a-dcffb56f-f5f4-4ffb-af8b-6ed095908678#ref=rss)
+### 35
+
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+* [https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf](https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf-a-1e2adc2c-1770-4ad5-947c-1c7bd4effc1d#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent-a-dcffb56f-f5f4-4ffb-af8b-6ed095908678#ref=rss)
+### fc
+
+* [https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf](https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf-a-1e2adc2c-1770-4ad5-947c-1c7bd4effc1d#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent-a-dcffb56f-f5f4-4ffb-af8b-6ed095908678#ref=rss)
+### slavia
+
+* [https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf](https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf-a-1e2adc2c-1770-4ad5-947c-1c7bd4effc1d#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent-a-dcffb56f-f5f4-4ffb-af8b-6ed095908678#ref=rss)
+### prag
+
+* [https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf](https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf-a-1e2adc2c-1770-4ad5-947c-1c7bd4effc1d#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-verliert-3-5-gegen-slavia-prag-alarmstimmung-im-advent-a-dcffb56f-f5f4-4ffb-af8b-6ed095908678#ref=rss)
+### new
+
+* [https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor](https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor-a-695a539f-e0a0-4c3f-b7de-ccefa03b7f88#ref=rss)
+* [https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert](https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss)
+### tankstellen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen](https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen-a-78d57c41-2579-4b90-be11-fc706524863d#ref=rss)
 ### bundesregierung
 
-* [https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem](https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-friedrich-merz-hat-jetzt-ein-richtiges-problem-a-cff337ff-6c27-42e6-a5f7-4311b0ccb8fe#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm-a-5e019a92-9e2d-4d6f-b13a-4d7e60a8793f#ref=rss)
-### mdr
+* [https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen](https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen-a-78d57c41-2579-4b90-be11-fc706524863d#ref=rss)
+### 12uhrregel
 
-* [https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty](https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty-a-a60c3336-8098-4990-bc25-7eee87fc583b#ref=rss)
-### ja
+* [https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen](https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen-a-78d57c41-2579-4b90-be11-fc706524863d#ref=rss)
+### warnen
 
-* [https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty](https://www.spiegel.de/kultur/tv/der-mdr-und-die-afd-die-wahlparty-vor-der-abrissparty-a-a60c3336-8098-4990-bc25-7eee87fc583b#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu](https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu-a-70a26180-9f28-4763-81bd-133388d293c9#ref=rss)
-### unionsfraktion
-
-* [https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu](https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu-a-70a26180-9f28-4763-81bd-133388d293c9#ref=rss)
-### stimmt
-
-* [https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu](https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu-a-70a26180-9f28-4763-81bd-133388d293c9#ref=rss)
-* [https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt](https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt-a-ea88d8e5-7586-412e-a41d-061931786cbc#ref=rss)
-### ministerpräsident
-
+* [https://www.spiegel.de/wissenschaft/natur/verhaltensbiologie-tauben-warnen-mit-blicken-vor-gefahr](https://www.spiegel.de/wissenschaft/natur/verhaltensbiologie-tauben-warnen-mit-blicken-vor-gefahr-a-7c3f5904-b22c-49f7-a131-a23efbd88b7c#ref=rss)
 * [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-turbulente-wahl-von-ulrich-siegmund-das-waren-die-chaotischsten-szenen-im-landtag-a-f54b8dbe-2478-45d2-8d90-83bbef07025b#ref=rss)
-### spiegel
+### gefahr
 
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### news
+* [https://www.spiegel.de/wissenschaft/natur/verhaltensbiologie-tauben-warnen-mit-blicken-vor-gefahr](https://www.spiegel.de/wissenschaft/natur/verhaltensbiologie-tauben-warnen-mit-blicken-vor-gefahr-a-7c3f5904-b22c-49f7-a131-a23efbd88b7c#ref=rss)
+### weihnachtsmarkt
 
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-### pink
+* [https://www.spiegel.de/panorama/leute/prinz-william-zapft-freibier-auf-dem-weihnachtsmarkt](https://www.spiegel.de/panorama/leute/prinz-william-zapft-freibier-auf-dem-weihnachtsmarkt-a-ca0f5d1b-f744-4d7c-a6cd-da40a041d9ef#ref=rss)
+### britische
 
-* [https://www.spiegel.de/panorama/leute/pink-und-carey-hart-lassen-sich-in-aller-freundschaft-scheiden](https://www.spiegel.de/panorama/leute/pink-und-carey-hart-lassen-sich-in-aller-freundschaft-scheiden-a-e7dd0434-8080-4771-b7d7-afcde7197155#ref=rss)
-### carey
+* [https://www.spiegel.de/panorama/leute/prinz-william-zapft-freibier-auf-dem-weihnachtsmarkt](https://www.spiegel.de/panorama/leute/prinz-william-zapft-freibier-auf-dem-weihnachtsmarkt-a-ca0f5d1b-f744-4d7c-a6cd-da40a041d9ef#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern](https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern-a-bbe0e7c0-bbe5-4574-99cc-906f714e13da#ref=rss)
+### seines
 
-* [https://www.spiegel.de/panorama/leute/pink-und-carey-hart-lassen-sich-in-aller-freundschaft-scheiden](https://www.spiegel.de/panorama/leute/pink-und-carey-hart-lassen-sich-in-aller-freundschaft-scheiden-a-e7dd0434-8080-4771-b7d7-afcde7197155#ref=rss)
-### hart
+* [https://www.spiegel.de/panorama/leute/prinz-william-zapft-freibier-auf-dem-weihnachtsmarkt](https://www.spiegel.de/panorama/leute/prinz-william-zapft-freibier-auf-dem-weihnachtsmarkt-a-ca0f5d1b-f744-4d7c-a6cd-da40a041d9ef#ref=rss)
+* [https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf](https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf-a-ea7a040b-a675-483b-929c-5add51f3d11b#ref=rss)
+### knesset
 
-* [https://www.spiegel.de/panorama/leute/pink-und-carey-hart-lassen-sich-in-aller-freundschaft-scheiden](https://www.spiegel.de/panorama/leute/pink-und-carey-hart-lassen-sich-in-aller-freundschaft-scheiden-a-e7dd0434-8080-4771-b7d7-afcde7197155#ref=rss)
-### cornelia
+* [https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform](https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform-a-b8e3ca81-29d1-4132-b9ab-3f06b85673e7#ref=rss)
+### benjamin
 
-* [https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern](https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern-a-2d475446-4405-48d7-80c0-29d0436404c9#ref=rss)
-* [https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot](https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot-a-1960aa22-e3f9-4a01-a001-33115a3169a7#ref=rss)
-### gestorben
+* [https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform](https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform-a-b8e3ca81-29d1-4132-b9ab-3f06b85673e7#ref=rss)
+* [https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf](https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf-a-ea7a040b-a675-483b-929c-5add51f3d11b#ref=rss)
+### justizreform
 
-* [https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern](https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern-a-2d475446-4405-48d7-80c0-29d0436404c9#ref=rss)
-* [https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot](https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot-a-1960aa22-e3f9-4a01-a001-33115a3169a7#ref=rss)
-### bildern
-
-* [https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern](https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern-a-2d475446-4405-48d7-80c0-29d0436404c9#ref=rss)
-### später
-
-* [https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern](https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern-a-2d475446-4405-48d7-80c0-29d0436404c9#ref=rss)
-* [https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot](https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot-a-1960aa22-e3f9-4a01-a001-33115a3169a7#ref=rss)
-### conny
-
-* [https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern](https://www.spiegel.de/kultur/cornelia-froboess-gestorben-ihr-leben-in-bildern-a-2d475446-4405-48d7-80c0-29d0436404c9#ref=rss)
-* [https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot](https://www.spiegel.de/kultur/musik/cornelia-froboess-ist-tot-a-1960aa22-e3f9-4a01-a001-33115a3169a7#ref=rss)
-### chuck
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### schumer
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### münchen
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn](https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn-a-62aab627-001d-4f7f-962c-a32f3bb8f8fb#ref=rss)
-### erste
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-### afdministerpräsident
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-### amt
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-### bier
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest](https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmund-sachsen-anhalt-usa-chuck-schumer-alexandria-ocasio-cortez-muenchen-oktoberfest-a-7a28e0de-f545-44e2-8f91-546d03a31e2f#ref=rss)
-* [https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn](https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn-a-62aab627-001d-4f7f-962c-a32f3bb8f8fb#ref=rss)
-### tag
-
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### wir
-
-* [https://www.spiegel.de/panorama/gesellschaft/berlin-wie-ich-einen-alten-engel-vorm-kapitalismus-retten-wollte-und-mich-auch](https://www.spiegel.de/panorama/gesellschaft/berlin-wie-ich-einen-alten-engel-vorm-kapitalismus-retten-wollte-und-mich-auch-a-3d116a53-8505-4ccc-a01c-56666c67b569#ref=rss)
-### karlsruhe
-
-* [https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann](https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann-a-0b90aafb-c80d-4b66-afa6-4fd3da4f9f5a#ref=rss)
-### hochseilartist
-
-* [https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann](https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann-a-0b90aafb-c80d-4b66-afa6-4fd3da4f9f5a#ref=rss)
-### falko
-
-* [https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann](https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann-a-0b90aafb-c80d-4b66-afa6-4fd3da4f9f5a#ref=rss)
-### traber
-
-* [https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann](https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann-a-0b90aafb-c80d-4b66-afa6-4fd3da4f9f5a#ref=rss)
-### weihnachtsmann
-
-* [https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann](https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann-a-0b90aafb-c80d-4b66-afa6-4fd3da4f9f5a#ref=rss)
-### jahrzehnten
-
-* [https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann](https://www.spiegel.de/panorama/karlsruhe-hochseilartist-falko-traber-erzaehlt-von-seinem-job-als-fliegender-weihnachtsmann-a-0b90aafb-c80d-4b66-afa6-4fd3da4f9f5a#ref=rss)
-* [https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn](https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn-a-62aab627-001d-4f7f-962c-a32f3bb8f8fb#ref=rss)
-### autozulieferer
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren](https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren-a-97ece023-e0e2-470e-81f0-ec570a8d257e#ref=rss)
-### schaeffler
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren](https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren-a-97ece023-e0e2-470e-81f0-ec570a8d257e#ref=rss)
-### rede
-
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-### ministerpräsidenten
-
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-### zunächst
-
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### abweichler
-
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-### scharf
-
-* [https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag](https://www.spiegel.de/politik/sven-schulze-haelt-nach-der-wahl-von-ulrich-siegmund-eine-emotionale-rede-im-landtag-a-d99acb6f-5153-4d3c-b72b-da6795ac8f7b#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-### kündigt
-
-* [https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an](https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an-a-5181b634-6cf5-4e2b-96b5-98b68469cc45#ref=rss)
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### reaktoren
-
-* [https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an](https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an-a-5181b634-6cf5-4e2b-96b5-98b68469cc45#ref=rss)
-### türkei
-
-* [https://www.spiegel.de/ausland/tuerkei-egmr-ruegt-unzureichende-ermittlungen-nach-tod-von-demonstrant](https://www.spiegel.de/ausland/tuerkei-egmr-ruegt-unzureichende-ermittlungen-nach-tod-von-demonstrant-a-df14f7c0-1fd1-4c95-8acd-44d150b63ded#ref=rss)
-### egmr
-
-* [https://www.spiegel.de/ausland/tuerkei-egmr-ruegt-unzureichende-ermittlungen-nach-tod-von-demonstrant](https://www.spiegel.de/ausland/tuerkei-egmr-ruegt-unzureichende-ermittlungen-nach-tod-von-demonstrant-a-df14f7c0-1fd1-4c95-8acd-44d150b63ded#ref=rss)
-### demonstrant
-
-* [https://www.spiegel.de/ausland/tuerkei-egmr-ruegt-unzureichende-ermittlungen-nach-tod-von-demonstrant](https://www.spiegel.de/ausland/tuerkei-egmr-ruegt-unzureichende-ermittlungen-nach-tod-von-demonstrant-a-df14f7c0-1fd1-4c95-8acd-44d150b63ded#ref=rss)
-### applechef
-
-* [https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird](https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird-a-6627b916-2c74-4cb2-8f2f-8f68f054b935#ref=rss)
-### john
-
-* [https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird](https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird-a-6627b916-2c74-4cb2-8f2f-8f68f054b935#ref=rss)
-### ternus
-
-* [https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird](https://www.spiegel.de/netzwelt/apple-chef-john-ternus-glaubt-nicht-dass-ki-menschliche-kreativitaet-ersetzen-wird-a-6627b916-2c74-4cb2-8f2f-8f68f054b935#ref=rss)
-### sebastian
-
-* [https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt](https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt-a-ea88d8e5-7586-412e-a41d-061931786cbc#ref=rss)
-### krumbiegel
-
-* [https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt](https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt-a-ea88d8e5-7586-412e-a41d-061931786cbc#ref=rss)
-### erklärt
-
-* [https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt](https://www.spiegel.de/kultur/sebastian-krumbiegel-berichtet-von-seinem-afd-protest-im-landtag-von-sachsen-anhalt-a-ea88d8e5-7586-412e-a41d-061931786cbc#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
+* [https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform](https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform-a-b8e3ca81-29d1-4132-b9ab-3f06b85673e7#ref=rss)
 ### ersten
 
-* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-wie-der-erste-afd-ministerpraesident-die-wahl-gewann-a-c90e8c37-2766-4084-ba68-4346fc9f326a#ref=rss)
-* [https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd](https://www.spiegel.de/politik/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss)
-### köln
+* [https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform](https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform-a-b8e3ca81-29d1-4132-b9ab-3f06b85673e7#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-2026-drittes-spiel-dritter-sieg-deutschland-gelingt-perfekte-vorrunde](https://www.spiegel.de/sport/handball/handball-em-2026-drittes-spiel-dritter-sieg-deutschland-gelingt-perfekte-vorrunde-a-9cc3f24b-b3fe-4eb4-a059-7f8e34dd82d8#ref=rss)
+### marco
 
-* [https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln](https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln-a-c1cc328a-3858-4c7c-8cc3-f138748d2cb1#ref=rss)
-### kiel
+* [https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung](https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung-a-b5c3ee0d-b7e8-4741-af9d-9947190abf4b#ref=rss)
+### chiesa
 
-* [https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln](https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln-a-c1cc328a-3858-4c7c-8cc3-f138748d2cb1#ref=rss)
-### maddie
+* [https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung](https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung-a-b5c3ee0d-b7e8-4741-af9d-9947190abf4b#ref=rss)
+### neuen
 
-* [https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln](https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln-a-c1cc328a-3858-4c7c-8cc3-f138748d2cb1#ref=rss)
-### christian
-
-* [https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln](https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln-a-c1cc328a-3858-4c7c-8cc3-f138748d2cb1#ref=rss)
-### b
-
-* [https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln](https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln-a-c1cc328a-3858-4c7c-8cc3-f138748d2cb1#ref=rss)
-### fall
-
-* [https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln](https://www.spiegel.de/panorama/justiz/koeln-kiel-madeleine-maddie-mccann-hauptverdaechtiger-christian-b-wohnt-jetzt-in-koeln-a-c1cc328a-3858-4c7c-8cc3-f138748d2cb1#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm-a-5e019a92-9e2d-4d6f-b13a-4d7e60a8793f#ref=rss)
-### wiesn
-
-* [https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn](https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn-a-62aab627-001d-4f7f-962c-a32f3bb8f8fb#ref=rss)
+* [https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung](https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung-a-b5c3ee0d-b7e8-4741-af9d-9947190abf4b#ref=rss)
+* [https://www.spiegel.de/ausland/nordkorea-feuert-mehrere-kurzstreckenraketen-ab](https://www.spiegel.de/ausland/nordkorea-feuert-mehrere-kurzstreckenraketen-ab-a-43f9da44-12d9-46e2-8cbd-bdc7fb276432#ref=rss)
 ### andere
 
-* [https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn](https://www.spiegel.de/wirtschaft/oktoberfest-muenchen-oeffnet-tuer-fuer-weitere-brauereien-bei-der-wiesn-a-62aab627-001d-4f7f-962c-a32f3bb8f8fb#ref=rss)
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### nachwuchsserie
+* [https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung](https://www.spiegel.de/politik/schweiz-eu-skeptiker-marco-chiesa-neu-in-regierung-a-b5c3ee0d-b7e8-4741-af9d-9947190abf4b#ref=rss)
+* [https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen](https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen-a-d53114b1-af06-4ef9-97dc-aeea1f30e672#ref=rss)
+### wochen
 
-* [https://www.spiegel.de/sport/formel1/mclaren-in-der-formel-1-haekkinen-tochter-faehrt-in-der-nachwuchsserie-f1-academy](https://www.spiegel.de/sport/formel1/mclaren-in-der-formel-1-haekkinen-tochter-faehrt-in-der-nachwuchsserie-f1-academy-a-67889b55-5a7a-4925-a1d0-b0c00596da62#ref=rss)
-### häkkinen
+* [https://www.spiegel.de/ausland/nordkorea-feuert-mehrere-kurzstreckenraketen-ab](https://www.spiegel.de/ausland/nordkorea-feuert-mehrere-kurzstreckenraketen-ab-a-43f9da44-12d9-46e2-8cbd-bdc7fb276432#ref=rss)
+* [https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert](https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss)
+### sachsenanhalt
 
-* [https://www.spiegel.de/sport/formel1/mclaren-in-der-formel-1-haekkinen-tochter-faehrt-in-der-nachwuchsserie-f1-academy](https://www.spiegel.de/sport/formel1/mclaren-in-der-formel-1-haekkinen-tochter-faehrt-in-der-nachwuchsserie-f1-academy-a-67889b55-5a7a-4925-a1d0-b0c00596da62#ref=rss)
-### 2028
+* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss)
+### alexandra
 
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-demokratin-strebt-us-senatssitz-2028-an-a-7ae106e5-c7fd-41ef-86cc-51a17b41bbf9#ref=rss)
-### hormus
+* [https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027](https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027-a-5ec3617c-2499-4c3d-8556-b610de5faa01#ref=rss)
+### popp
 
-* [https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel](https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel-a-df939481-0c20-4a1b-9280-611783fca4aa#ref=rss)
-### eigenen
+* [https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027](https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027-a-5ec3617c-2499-4c3d-8556-b610de5faa01#ref=rss)
+### allerdings
 
-* [https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel](https://www.spiegel.de/ausland/strasse-von-hormus-warum-schossen-die-amerikaner-ihren-eigenen-kampfjet-vom-himmel-a-df939481-0c20-4a1b-9280-611783fca4aa#ref=rss)
-### nestlé
+* [https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027](https://www.spiegel.de/sport/fussball/alexandra-popp-wird-tv-expertin-fuer-die-fussball-wm-2027-a-5ec3617c-2499-4c3d-8556-b610de5faa01#ref=rss)
+* [https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht](https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht-a-5a8923b6-0919-41fb-9441-95be847414e7#ref=rss)
+### emojis
 
-* [https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar](https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar-a-ee7ef7b3-c99a-4e03-88b2-223d6d3d6f69#ref=rss)
-### cybersicherheitsvorfall
+* [https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht](https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht-a-5a8923b6-0919-41fb-9441-95be847414e7#ref=rss)
+### job
 
-* [https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar](https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar-a-ee7ef7b3-c99a-4e03-88b2-223d6d3d6f69#ref=rss)
-### fordern
+* [https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht](https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht-a-5a8923b6-0919-41fb-9441-95be847414e7#ref=rss)
+### wann
 
-* [https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar](https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar-a-ee7ef7b3-c99a-4e03-88b2-223d6d3d6f69#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm](https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-gruene-fordern-bundesweites-demokratie-notfallprogramm-a-5e019a92-9e2d-4d6f-b13a-4d7e60a8793f#ref=rss)
+* [https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht](https://www.spiegel.de/start/emojis-im-job-wann-sie-im-buero-sinnvoll-sind-und-wann-nicht-a-5a8923b6-0919-41fb-9441-95be847414e7#ref=rss)
+### 240
+
+* [https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene](https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene-a-b398fb45-fb14-4d79-83a4-33cc0c864ec1#ref=rss)
+### millionen
+
+* [https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene](https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene-a-b398fb45-fb14-4d79-83a4-33cc0c864ec1#ref=rss)
+### euro
+
+* [https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene](https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene-a-b398fb45-fb14-4d79-83a4-33cc0c864ec1#ref=rss)
+### versuchsstrecke
+
+* [https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene](https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene-a-b398fb45-fb14-4d79-83a4-33cc0c864ec1#ref=rss)
+### waren
+
+* [https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene](https://www.spiegel.de/mobilitaet/bus-bahn/hyperloop-240-millionen-euro-fuer-versuchsstrecke-fahrgastverband-kritisiert-plaene-a-b398fb45-fb14-4d79-83a4-33cc0c864ec1#ref=rss)
+* [https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen](https://www.spiegel.de/kultur/tv-talkrunden-zur-siegmund-wahl-es-waren-auf-jeden-fall-die-anderen-a-d53114b1-af06-4ef9-97dc-aeea1f30e672#ref=rss)
+### sonde
+
+* [https://www.spiegel.de/wissenschaft/weltall/sonde-bepicolombo-der-merkur-soll-seine-geheimnisse-preisgeben](https://www.spiegel.de/wissenschaft/weltall/sonde-bepicolombo-der-merkur-soll-seine-geheimnisse-preisgeben-a-0c4bee12-7345-48d2-9a94-754ab5ef849c#ref=rss)
+### bepicolombo
+
+* [https://www.spiegel.de/wissenschaft/weltall/sonde-bepicolombo-der-merkur-soll-seine-geheimnisse-preisgeben](https://www.spiegel.de/wissenschaft/weltall/sonde-bepicolombo-der-merkur-soll-seine-geheimnisse-preisgeben-a-0c4bee12-7345-48d2-9a94-754ab5ef849c#ref=rss)
+### merkur
+
+* [https://www.spiegel.de/wissenschaft/weltall/sonde-bepicolombo-der-merkur-soll-seine-geheimnisse-preisgeben](https://www.spiegel.de/wissenschaft/weltall/sonde-bepicolombo-der-merkur-soll-seine-geheimnisse-preisgeben-a-0c4bee12-7345-48d2-9a94-754ab5ef849c#ref=rss)
+### wirtschaft
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung](https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss)
+### afdregierung
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung](https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss)
+### unternehmer
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung](https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss)
+### mehr
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung](https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss)
+* [https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln](https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss)
+### offen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung](https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss)
+* [https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln](https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss)
+### wladimir
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### klitschko
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### battle
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### of
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### britain
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### anthony
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### joshua
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### beide
+
+* [https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback](https://www.spiegel.de/sport/boxen/wladimir-klitschko-tippt-auf-anthony-joshua-und-droht-tyson-fury-mit-comeback-a-1984b6a8-636e-4bb2-8bb7-53850f340a6b#ref=rss)
+### kalifornien
+
+* [https://www.spiegel.de/panorama/justiz/kalifornien-brandstifter-des-park-fire-zu-langer-freiheitsstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/kalifornien-brandstifter-des-park-fire-zu-langer-freiheitsstrafe-verurteilt-a-bc513bd9-c841-4de2-aece-4cd1baa64aec#ref=rss)
+### gefängnis
+
+* [https://www.spiegel.de/panorama/justiz/kalifornien-brandstifter-des-park-fire-zu-langer-freiheitsstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/kalifornien-brandstifter-des-park-fire-zu-langer-freiheitsstrafe-verurteilt-a-bc513bd9-c841-4de2-aece-4cd1baa64aec#ref=rss)
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+### microsoft
+
+* [https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln](https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss)
+### anthropic
+
+* [https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln](https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss)
+### reporter
+
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+### grenzen
+
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+### journalisten
+
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+### vergangenen
+
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+* [https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert](https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss)
+### viele
+
+* [https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen](https://www.spiegel.de/ausland/reporter-ohne-grenzen-zaehlt-weniger-getoetete-journalisten-aber-hunderte-inhaftierungen-a-c109f3be-8b41-4746-80b9-0b9183d42963#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/e-auto-kaufen-an-diesem-modell-zeigt-sich-das-ganze-drama-der-deutschen-autoindustrie](https://www.spiegel.de/mobilitaet/auto/e-auto-kaufen-an-diesem-modell-zeigt-sich-das-ganze-drama-der-deutschen-autoindustrie-a-fc5c6b37-9541-44e7-9606-fff766c2bb0d#ref=rss)
+### vorrunde
+
+* [https://www.spiegel.de/sport/handball/handball-em-2026-drittes-spiel-dritter-sieg-deutschland-gelingt-perfekte-vorrunde](https://www.spiegel.de/sport/handball/handball-em-2026-drittes-spiel-dritter-sieg-deutschland-gelingt-perfekte-vorrunde-a-9cc3f24b-b3fe-4eb4-a059-7f8e34dd82d8#ref=rss)
+### afghanistan
+
+* [https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet](https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet-a-96061539-02f5-4212-a863-edd61abda8d4#ref=rss)
+### islamabad
+
+* [https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet](https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet-a-96061539-02f5-4212-a863-edd61abda8d4#ref=rss)
+### separatisten
+
+* [https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet](https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet-a-96061539-02f5-4212-a863-edd61abda8d4#ref=rss)
+### tausenden
+
+* [https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern](https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern-a-bbe0e7c0-bbe5-4574-99cc-906f714e13da#ref=rss)
+* [https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert](https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss)
+### ermittler
+
+* [https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern](https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern-a-bbe0e7c0-bbe5-4574-99cc-906f714e13da#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-megaspeed-ermoeglichte-laut-us-ermittlern-chip-schmuggel-nach-china](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-megaspeed-ermoeglichte-laut-us-ermittlern-chip-schmuggel-nach-china-a-2329b1a4-10c8-4cde-a996-ba75c6d5f3d9#ref=rss)
+### berichten
+
+* [https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern](https://www.spiegel.de/panorama/justiz/britische-polizei-berichtet-von-online-vergewaltigungs-netzwerken-mit-tausenden-mitgliedern-a-bbe0e7c0-bbe5-4574-99cc-906f714e13da#ref=rss)
+* [https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos](https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos-a-bc6f9ea6-b603-4559-89ba-58dfcb99b10e#ref=rss)
+### champions
+
+* [https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf](https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf-a-1e2adc2c-1770-4ad5-947c-1c7bd4effc1d#ref=rss)
+### league
+
+* [https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf](https://www.spiegel.de/sport/fussball/pressestimmen-zum-3-5-gegen-prag-dem-fc-bayern-waechst-die-saison-ueber-den-kopf-a-1e2adc2c-1770-4ad5-947c-1c7bd4effc1d#ref=rss)
+### verhindern
+
+* [https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf](https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-protesten-gegen-gadi-eisenkot-auf-a-ea7a040b-a675-483b-929c-5add51f3d11b#ref=rss)
+### zweifeln
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-megaspeed-ermoeglichte-laut-us-ermittlern-chip-schmuggel-nach-china](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-megaspeed-ermoeglichte-laut-us-ermittlern-chip-schmuggel-nach-china-a-2329b1a4-10c8-4cde-a996-ba75c6d5f3d9#ref=rss)
+* [https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos](https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos-a-bc6f9ea6-b603-4559-89ba-58dfcb99b10e#ref=rss)
+### unternehmen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-megaspeed-ermoeglichte-laut-us-ermittlern-chip-schmuggel-nach-china](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-megaspeed-ermoeglichte-laut-us-ermittlern-chip-schmuggel-nach-china-a-2329b1a4-10c8-4cde-a996-ba75c6d5f3d9#ref=rss)
+* [https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor](https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor-a-695a539f-e0a0-4c3f-b7de-ccefa03b7f88#ref=rss)
+### york
+
+* [https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor](https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor-a-695a539f-e0a0-4c3f-b7de-ccefa03b7f88#ref=rss)
+* [https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert](https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss)
+### mamdani
+
+* [https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor](https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor-a-695a539f-e0a0-4c3f-b7de-ccefa03b7f88#ref=rss)
+### nehmen
+
+* [https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor](https://www.spiegel.de/ausland/new-york-zohran-mamdani-stellt-plaene-fuer-hoehere-reichensteuer-vor-a-695a539f-e0a0-4c3f-b7de-ccefa03b7f88#ref=rss)
+### versteigert
+
+* [https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert](https://www.spiegel.de/panorama/leute/dianas-rachekleid-wird-verteigert-a-03be6534-7063-46b3-9db2-21e69df1f177#ref=rss)
+### antónio
+
+* [https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos](https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos-a-bc6f9ea6-b603-4559-89ba-58dfcb99b10e#ref=rss)
+### campinos
+
+* [https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos](https://www.spiegel.de/wirtschaft/eu-patentamt-die-merkwuerdigen-methoden-des-antonio-campinos-a-bc6f9ea6-b603-4559-89ba-58dfcb99b10e#ref=rss)
+### afd
+
+* [https://www.spiegel.de/politik/deutschland/afd-verbot-laender-wollen-arbeitsgruppe-zu-moeglichem-parteiverbot-einsetzen](https://www.spiegel.de/politik/deutschland/afd-verbot-laender-wollen-arbeitsgruppe-zu-moeglichem-parteiverbot-einsetzen-a-50929937-5758-4ce6-8138-13a4938a8aa8#ref=rss)
+### deutschen
+
+* [https://www.spiegel.de/mobilitaet/auto/e-auto-kaufen-an-diesem-modell-zeigt-sich-das-ganze-drama-der-deutschen-autoindustrie](https://www.spiegel.de/mobilitaet/auto/e-auto-kaufen-an-diesem-modell-zeigt-sich-das-ganze-drama-der-deutschen-autoindustrie-a-fc5c6b37-9541-44e7-9606-fff766c2bb0d#ref=rss)
+### kabinett
+
+* [https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/afd-regierung-sachsen-anhalt-das-ist-das-kabinett-von-ulrich-siegmund-a-a27c90b1-d118-4da1-95cf-aab6fd99606c#ref=rss)
 
