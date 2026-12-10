@@ -4,353 +4,384 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### sachsenanhalt
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will](https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach](https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-### kanzler
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump](https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss)
-### ulrich
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
 ### siegmund
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
-### tag
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-c78ecad1-4617-459c-8648-a714a5fb6266#ref=rss)
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
+### wichtigsten
 
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen](https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen-a-13a2ba38-d136-49fb-88b3-4350a6032a5b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### deutschland
+* [https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert](https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert-a-62ee74d3-a847-4200-b0b1-b1eebecd6fdb#ref=rss)
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
+### ulrich
 
-* [https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee](https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee-a-14490e86-6ef1-4c8c-9702-c6e2c8107d25#ref=rss)
-* [https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten](https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten-a-a441ee8e-621a-4e19-83ff-83c383f96be9#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will](https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten](https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten-a-63e6987c-6ece-4f86-8faf-f3e4e59e662b#ref=rss)
-* [https://www.spiegel.de/reise/schlittschuhlaufen-das-sind-die-schoensten-eisbahnen-in-deutschland-oesterreich-und-der-schweiz](https://www.spiegel.de/reise/schlittschuhlaufen-das-sind-die-schoensten-eisbahnen-in-deutschland-oesterreich-und-der-schweiz-a-09f4b0e7-c411-429f-878d-f21c23b10d52#ref=rss)
-### christina
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### block
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### europa
-
-* [https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne](https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne-a-5fa0c86d-6183-416f-adbf-c5adb3245969#ref=rss)
-* [https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker](https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21#ref=rss)
-* [https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump](https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss)
-### menschen
-
-* [https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne](https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne-a-5fa0c86d-6183-416f-adbf-c5adb3245969#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will](https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten](https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten-a-63e6987c-6ece-4f86-8faf-f3e4e59e662b#ref=rss)
-* [https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief](https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief-a-36ec71ac-17ac-491f-8c8c-bbd061fbdfe7#ref=rss)
-### zwei
-
-* [https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen](https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen-a-13a2ba38-d136-49fb-88b3-4350a6032a5b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs](https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs-a-c23d97c2-fb80-4602-b0e7-6e52fae82a51#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-c78ecad1-4617-459c-8648-a714a5fb6266#ref=rss)
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
 ### mehr
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-* [https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne](https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne-a-5fa0c86d-6183-416f-adbf-c5adb3245969#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### merz
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+* [https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren](https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren-a-46419dae-3d45-49fd-b29e-f0c8a2016c88#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/afd-fans-in-ostdeutschland-die-sind-nicht-frustriert-die-haben-richtig-bock](https://www.spiegel.de/panorama/gesellschaft/afd-fans-in-ostdeutschland-die-sind-nicht-frustriert-die-haben-richtig-bock-a-08e33078-9bf6-49fa-9c20-faa5ac9d2436#ref=rss)
+* [https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben](https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben-a-ab1431ff-ea02-4996-8de5-172af071909e#ref=rss)
+### antworten
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump](https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss)
-### wahl
+* [https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert](https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert-a-62ee74d3-a847-4200-b0b1-b1eebecd6fdb#ref=rss)
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
+### sachsenanhalt
 
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen](https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen-a-1e885d4a-c5b5-4314-bbcb-9ea9bc65e6f9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-c78ecad1-4617-459c-8648-a714a5fb6266#ref=rss)
+### deutschland
+
+* [https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-zwei-grad-marke](https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-zwei-grad-marke-a-5659c9b5-9597-4c70-957c-111354e150de#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+* [https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen](https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen-a-1e885d4a-c5b5-4314-bbcb-9ea9bc65e6f9#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee](https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee-a-df7e9466-898a-439c-ae84-c1127da66244#ref=rss)
+### finden
+
+* [https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert](https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert-a-62ee74d3-a847-4200-b0b1-b1eebecd6fdb#ref=rss)
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
 ### fragen
 
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### bundestag
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten](https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten-a-63e6987c-6ece-4f86-8faf-f3e4e59e662b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-### wirkt
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker](https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21#ref=rss)
-* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise-a-6a6456ca-efff-42b7-89c3-6c1c377e158b#ref=rss)
-### dritte
-
-* [https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen](https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen-a-07c48732-3c58-4d16-80f9-63bc378c4a24#ref=rss)
-* [https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm](https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm-a-7f685488-ef05-4ab0-91cf-356a65a278fe#ref=rss)
-### amtszeit
-
-* [https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen](https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen-a-07c48732-3c58-4d16-80f9-63bc378c4a24#ref=rss)
-* [https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm](https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm-a-7f685488-ef05-4ab0-91cf-356a65a278fe#ref=rss)
-### afdregierung
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach](https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss)
-### sollte
-
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs](https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs-a-c23d97c2-fb80-4602-b0e7-6e52fae82a51#ref=rss)
-### rolle
-
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
-* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise-a-6a6456ca-efff-42b7-89c3-6c1c377e158b#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### eu
-
-* [https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten](https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten-a-a441ee8e-621a-4e19-83ff-83c383f96be9#ref=rss)
-* [https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump](https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss)
-### stihl
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot](https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot-a-b4f37b6c-4c75-48de-87e9-26c3d93717c3#ref=rss)
-### nancy
-
-* [https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus](https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus-a-fa91209e-a34c-449d-bc4d-990afb17743e#ref=rss)
-### pelosi
-
-* [https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus](https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus-a-fa91209e-a34c-449d-bc4d-990afb17743e#ref=rss)
-### letzte
-
-* [https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus](https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus-a-fa91209e-a34c-449d-bc4d-990afb17743e#ref=rss)
-### rede
-
-* [https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus](https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus-a-fa91209e-a34c-449d-bc4d-990afb17743e#ref=rss)
-### repräsentantenhaus
-
-* [https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus](https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus-a-fa91209e-a34c-449d-bc4d-990afb17743e#ref=rss)
-### trump
-
-* [https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus](https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus-a-fa91209e-a34c-449d-bc4d-990afb17743e#ref=rss)
-* [https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump](https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss)
-### merkel
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-### schließt
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8#ref=rss)
-### siegmundwahl
-
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-### stur
-
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-### rechtsextremen
-
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will](https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss)
-### ministerpräsidenten
-
-* [https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet](https://www.spiegel.de/politik/friedrich-merz-warum-der-kanzler-nach-der-siegmund-wahl-auf-stur-schaltet-a-06ac7e99-b15e-487d-b031-3c2d3dbd43c0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will](https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss)
-### familie
-
-* [https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne](https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne-a-ad4ea607-bb72-4f43-be39-e9e29f019b68#ref=rss)
-### kind
-
-* [https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne](https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne-a-ad4ea607-bb72-4f43-be39-e9e29f019b68#ref=rss)
-### kolumne
-
-* [https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne](https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne-a-ad4ea607-bb72-4f43-be39-e9e29f019b68#ref=rss)
-* [https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne](https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne-a-5fa0c86d-6183-416f-adbf-c5adb3245969#ref=rss)
-### wir
-
-* [https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne](https://www.spiegel.de/familie/familie-je-kleiner-das-kind-desto-groesser-der-koffer-kolumne-a-ad4ea607-bb72-4f43-be39-e9e29f019b68#ref=rss)
-* [https://www.spiegel.de/reise/schlittschuhlaufen-das-sind-die-schoensten-eisbahnen-in-deutschland-oesterreich-und-der-schweiz](https://www.spiegel.de/reise/schlittschuhlaufen-das-sind-die-schoensten-eisbahnen-in-deutschland-oesterreich-und-der-schweiz-a-09f4b0e7-c411-429f-878d-f21c23b10d52#ref=rss)
-### alexandria
-
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-warum-aoc-auf-eine-praesidentschaftskandidatur-verzichtet](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-warum-aoc-auf-eine-praesidentschaftskandidatur-verzichtet-a-a5bf2889-2d1a-4a54-a5e4-9462d887c731#ref=rss)
-### ocasiocortez
-
-* [https://www.spiegel.de/ausland/alexandria-ocasio-cortez-warum-aoc-auf-eine-praesidentschaftskandidatur-verzichtet](https://www.spiegel.de/ausland/alexandria-ocasio-cortez-warum-aoc-auf-eine-praesidentschaftskandidatur-verzichtet-a-a5bf2889-2d1a-4a54-a5e4-9462d887c731#ref=rss)
-### tages
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### prozess
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### statt
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen](https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen-a-13a2ba38-d136-49fb-88b3-4350a6032a5b#ref=rss)
-### gericht
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### untreuevorwurf
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### fallen
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block](https://www.spiegel.de/politik/deutschland/news-des-tages-ministerpraesident-ulrich-siegmund-tankrabatt-prozess-gegen-christina-block-a-9a0873f5-8f82-4a22-a7a1-a89c79331254#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### junge
-
-* [https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne](https://www.spiegel.de/politik/jugendproteste-in-europa-warum-junge-menschen-mehr-mitsprache-fordern-kolumne-a-5fa0c86d-6183-416f-adbf-c5adb3245969#ref=rss)
-* [https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief](https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief-a-36ec71ac-17ac-491f-8c8c-bbd061fbdfe7#ref=rss)
-### frank
-
-* [https://www.spiegel.de/kultur/frank-miller-ist-tot-er-zog-batman-die-strumpfhosen-aus](https://www.spiegel.de/kultur/frank-miller-ist-tot-er-zog-batman-die-strumpfhosen-aus-a-7ac44745-ae9a-4c2d-b752-89e1f2c2ff24#ref=rss)
-### miller
-
-* [https://www.spiegel.de/kultur/frank-miller-ist-tot-er-zog-batman-die-strumpfhosen-aus](https://www.spiegel.de/kultur/frank-miller-ist-tot-er-zog-batman-die-strumpfhosen-aus-a-7ac44745-ae9a-4c2d-b752-89e1f2c2ff24#ref=rss)
-### tot
-
-* [https://www.spiegel.de/kultur/frank-miller-ist-tot-er-zog-batman-die-strumpfhosen-aus](https://www.spiegel.de/kultur/frank-miller-ist-tot-er-zog-batman-die-strumpfhosen-aus-a-7ac44745-ae9a-4c2d-b752-89e1f2c2ff24#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot](https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot-a-b4f37b6c-4c75-48de-87e9-26c3d93717c3#ref=rss)
-### sorgen
-
-* [https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker](https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee](https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee-a-14490e86-6ef1-4c8c-9702-c6e2c8107d25#ref=rss)
-### folgen
-
-* [https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker](https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will](https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss)
-### dagegen
-
-* [https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker](https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette](https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss)
-### antónio
-
-* [https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen](https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen-a-07c48732-3c58-4d16-80f9-63bc378c4a24#ref=rss)
-### campinos
-
-* [https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen](https://www.spiegel.de/wirtschaft/eu-patentamt-antonio-campinos-muss-um-dritte-amtszeit-bangen-a-07c48732-3c58-4d16-80f9-63bc378c4a24#ref=rss)
-### demonstranten
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-### angst
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-### viele
-
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-demonstranten-haben-angst-vor-afd-regierung-a-af0435cf-0a53-4581-bf52-43cc3a5ea6de#ref=rss)
-### iran
-
-* [https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen](https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen-a-13a2ba38-d136-49fb-88b3-4350a6032a5b#ref=rss)
-### online
-
-* [https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen](https://www.spiegel.de/ausland/iran-steht-still-um-grippewelle-und-energiekrise-einzudaemmen-a-13a2ba38-d136-49fb-88b3-4350a6032a5b#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette](https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss)
-### jürgen
-
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
-### klopp
-
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
-### eingreifen
-
-* [https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde](https://www.spiegel.de/sport/fussball/ministerpraesidenten-wahl-in-sachsen-anhalt-wie-juergen-klopp-in-den-magdeburger-wahlkrimi-eingreifen-sollte-aber-dann-doch-nichts-daraus-wurde-a-5b87b9e8-1347-48cc-a746-70c0aff9602d#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach](https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss)
-### glätte
-
-* [https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee](https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee-a-14490e86-6ef1-4c8c-9702-c6e2c8107d25#ref=rss)
-### deutsche
-
-* [https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee](https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee-a-14490e86-6ef1-4c8c-9702-c6e2c8107d25#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs](https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs-a-c23d97c2-fb80-4602-b0e7-6e52fae82a51#ref=rss)
-### warnt
-
-* [https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee](https://www.spiegel.de/panorama/gesellschaft/wetter-in-deutschland-dwd-rechnet-weiter-mit-glaette-eis-und-schnee-a-14490e86-6ef1-4c8c-9702-c6e2c8107d25#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will](https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss)
-### unternehmen
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette](https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss)
-* [https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief](https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief-a-36ec71ac-17ac-491f-8c8c-bbd061fbdfe7#ref=rss)
-### brüssel
-
-* [https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten](https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten-a-a441ee8e-621a-4e19-83ff-83c383f96be9#ref=rss)
-* [https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump](https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss)
-### millionen
-
-* [https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten](https://www.spiegel.de/wirtschaft/bruessel-eu-kommission-will-kuekentoeten-und-huehnerkaefige-verbieten-a-a441ee8e-621a-4e19-83ff-83c383f96be9#ref=rss)
-### wissenschaftler
-
-* [https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach](https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss)
-### unter
-
-* [https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach](https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss)
-* [https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump](https://www.spiegel.de/wirtschaft/eu-bruessel-entwickelt-instrumente-gegen-erpressung-durch-china-und-trump-a-c4efa9b8-876a-4b57-a17c-7c2fff7568fb#ref=rss)
-### politischen
-
-* [https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach](https://www.spiegel.de/wissenschaft/mensch/afd-regierung-in-sachsen-anhalt-dfg-denkt-ueber-exil-optionen-fuer-wissenschaftler-nach-a-d0eb9d7e-8eec-4641-ae94-8867192aa609#ref=rss)
-* [https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm](https://www.spiegel.de/politik/europaparlament-parteien-der-politischen-mitte-einigen-sich-auf-programm-a-7f685488-ef05-4ab0-91cf-356a65a278fe#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert](https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert-a-62ee74d3-a847-4200-b0b1-b1eebecd6fdb#ref=rss)
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
 ### wissen
 
-* [https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten](https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten-a-63e6987c-6ece-4f86-8faf-f3e4e59e662b#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### zahl
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+* [https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel](https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss)
+### afd
 
-* [https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten](https://www.spiegel.de/wissenschaft/mensch/organspende-was-sie-ueber-die-widerspruchsloesung-wissen-sollten-a-63e6987c-6ece-4f86-8faf-f3e4e59e662b#ref=rss)
-* [https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief](https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief-a-36ec71ac-17ac-491f-8c8c-bbd061fbdfe7#ref=rss)
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### macht
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen](https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen-a-1e885d4a-c5b5-4314-bbcb-9ea9bc65e6f9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-c78ecad1-4617-459c-8648-a714a5fb6266#ref=rss)
+### cdu
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-c78ecad1-4617-459c-8648-a714a5fb6266#ref=rss)
+### euro
+
+* [https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen](https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen-a-ef2b67db-ec26-428d-aed3-bcd3c92221a8#ref=rss)
+* [https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor](https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss)
+### november
+
+* [https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-zwei-grad-marke](https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-zwei-grad-marke-a-5659c9b5-9597-4c70-957c-111354e150de#ref=rss)
+* [https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel](https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss)
+### jahren
+
+* [https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-zwei-grad-marke](https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-zwei-grad-marke-a-5659c9b5-9597-4c70-957c-111354e150de#ref=rss)
+* [https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren](https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren-a-46419dae-3d45-49fd-b29e-f0c8a2016c88#ref=rss)
+* [https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel](https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss)
+### berlin
+
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea#ref=rss)
+* [https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin](https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin-a-05051eb4-7ac8-49e2-a04e-67be2db9cd6a#ref=rss)
+### eu
+
+* [https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu](https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu-a-f9fe8e61-e5a2-4d88-9953-1aa508dfad02#ref=rss)
+* [https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor](https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss)
+### taucht
+
+* [https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert](https://www.spiegel.de/geschichte/nsdap-und-nationalsozialismus-ns-frauenschaft-und-deutsches-frauenwerk-erklaert-a-62ee74d3-a847-4200-b0b1-b1eebecd6fdb#ref=rss)
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+### nsdaparchiv
+
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
+### sollten
+
+* [https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten](https://www.spiegel.de/geschichte/nazi-kartei-jetzt-mit-links-zu-ss-akten-was-sie-ueber-die-ss-wissen-sollten-a-c249d4a9-a869-4d57-be94-da70db9b320a#ref=rss)
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+### sa
+
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+### braunhemden
+
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+### nazis
+
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+### trug
+
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+* [https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel](https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss)
+### opfer
+
+* [https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte](https://www.spiegel.de/geschichte/faq-was-man-ueber-die-sa-wissen-sollte-a-9884a77d-172a-4625-92a6-bf3e5c9cd247#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-das-erste-opfer-des-rechtspopulismus-sind-immer-die-konservativen-spiegel-talk-a-c78ecad1-4617-459c-8648-a714a5fb6266#ref=rss)
+### wehrmacht
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### mein
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### opa
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### offizier
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### rolle
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### armee
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### unter
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### hitler
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten](https://www.spiegel.de/geschichte/nsdap-archiv-was-sie-ueber-die-wehrmacht-wissen-sollten-a-ab2aa765-9e6d-4a07-a2d1-b68293eeb532#ref=rss)
+### domen
+
+* [https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt](https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt-a-efccbe08-1d8f-4872-b4fa-10530af7aace#ref=rss)
+### prevc
+
+* [https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt](https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt-a-efccbe08-1d8f-4872-b4fa-10530af7aace#ref=rss)
+### gesperrt
+
+* [https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt](https://www.spiegel.de/sport/wintersport/skispringen-olympiasieger-domen-prevc-wegen-fehlendem-prueflabel-gesperrt-a-efccbe08-1d8f-4872-b4fa-10530af7aace#ref=rss)
+### spiegelchatbot
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
+### naziarchiv
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
+### wo
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet](https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet-a-1d4f22e8-6fe0-471a-8e49-5811d5ca83e3#ref=rss)
+### neuen
+
+* [https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv](https://www.spiegel.de/geschichte/nsdap-archiv-so-funktioniert-der-spiegel-chatbot-zum-nazi-archiv-a-55713f08-dfb2-4b42-b8e1-8a825aeeddfb#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet](https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet-a-1d4f22e8-6fe0-471a-8e49-5811d5ca83e3#ref=rss)
+### wut
+
+* [https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe](https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe-a-05b9b170-96f7-49d7-be2c-a120ac21ae06#ref=rss)
+### deutsche
+
+* [https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe](https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe-a-05b9b170-96f7-49d7-be2c-a120ac21ae06#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe](https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe-a-05b9b170-96f7-49d7-be2c-a120ac21ae06#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea#ref=rss)
+### deutschen
+
+* [https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe](https://www.spiegel.de/ausland/oesterreich-einreiseverbot-auf-lebenszeit-wut-auf-deutsche-croissant-diebe-a-05b9b170-96f7-49d7-be2c-a120ac21ae06#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe](https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe-a-c7462c79-2dc9-4ad3-9511-85034e648f4d#ref=rss)
+### wladimir
+
+* [https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken](https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss)
+### putin
+
+* [https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken](https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss)
+### kaliningrad
+
+* [https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken](https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss)
+### präsident
+
+* [https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken](https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### dokument
+
+* [https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken](https://www.spiegel.de/ausland/russland-wladimir-putin-will-militaerpraesenz-in-kaliningrad-verstaerken-a-c1e519e4-abb1-428a-ac8c-b8eeea131b71#ref=rss)
+* [https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben](https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben-a-ab1431ff-ea02-4996-8de5-172af071909e#ref=rss)
 ### spd
 
-* [https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs](https://www.spiegel.de/politik/deutschland/spd-deutsche-favorisieren-manuela-schwesig-und-boris-pistorius-als-parteichefs-a-c23d97c2-fb80-4602-b0e7-6e52fae82a51#ref=rss)
-### ausbildungsverträge
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+### wahl
 
-* [https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief](https://www.spiegel.de/start/ausbildung-zahl-neuer-ausbildungsvertraege-faellt-auf-rekordtief-a-36ec71ac-17ac-491f-8c8c-bbd061fbdfe7#ref=rss)
-### jens
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
+### merz
 
-* [https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma](https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma-a-529640a4-37e6-4385-afcb-fb1eb39e9ff9#ref=rss)
-### spahn
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-was-macht-der-sieg-von-ulrich-siegmund-mit-spd-und-cdu-a-4e0f5767-dae4-48e7-a09f-dbec8e3a911c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea#ref=rss)
+### verdi
 
-* [https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma](https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma-a-529640a4-37e6-4385-afcb-fb1eb39e9ff9#ref=rss)
-### daniel
+* [https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen](https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen-a-ef2b67db-ec26-428d-aed3-bcd3c92221a8#ref=rss)
+### pulver
 
-* [https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma](https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma-a-529640a4-37e6-4385-afcb-fb1eb39e9ff9#ref=rss)
-### funke
+* [https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen](https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen-a-ef2b67db-ec26-428d-aed3-bcd3c92221a8#ref=rss)
+### verschickt
 
-* [https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma](https://www.spiegel.de/politik/deutschland/jens-spahn-fuehrt-mit-ehemann-daniel-funke-frisch-gegruendete-beratungsfirma-a-529640a4-37e6-4385-afcb-fb1eb39e9ff9#ref=rss)
-### münchen
+* [https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen](https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen-a-ef2b67db-ec26-428d-aed3-bcd3c92221a8#ref=rss)
+### anklage
 
-* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise-a-6a6456ca-efff-42b7-89c3-6c1c377e158b#ref=rss)
-### spielt
+* [https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen](https://www.spiegel.de/panorama/justiz/ver-di-pulver-verschickt-staatsanwaltschaft-erhebt-anklage-gegen-64-jaehrigen-a-ef2b67db-ec26-428d-aed3-bcd3c92221a8#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles](https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss)
+### ministerpräsidentenkonferenz
 
-* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-das-sind-die-gruende-fuer-die-krise-a-6a6456ca-efff-42b7-89c3-6c1c377e158b#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### hamburg
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-bei-seiner-ersten-ministerpraesidentenkonferenz-isoliert-a-dc315e5c-67e5-47ff-8a02-c18ab2a93aea#ref=rss)
+### plant
 
-* [https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen](https://www.spiegel.de/panorama/justiz/block-prozess-in-hamburg-christina-block-gericht-laesst-untreuevorwurf-fallen-a-5f165ce2-4878-45e4-9b34-e8f5892586df#ref=rss)
-### denkwürdige
+* [https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu](https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu-a-f9fe8e61-e5a2-4d88-9953-1aa508dfad02#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe](https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe-a-c7462c79-2dc9-4ad3-9511-85034e648f4d#ref=rss)
+### gebühr
 
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-### tage
+* [https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu](https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu-a-f9fe8e61-e5a2-4d88-9953-1aa508dfad02#ref=rss)
+### pakete
 
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
-### minutenprotokoll
+* [https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu](https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu-a-f9fe8e61-e5a2-4d88-9953-1aa508dfad02#ref=rss)
+### china
 
-* [https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog](https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss)
+* [https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu](https://www.spiegel.de/wirtschaft/paketgebuehren-bruessel-plant-dritte-gebuehr-fuer-pakete-ausserhalb-der-eu-a-f9fe8e61-e5a2-4d88-9953-1aa508dfad02#ref=rss)
+* [https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren](https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren-a-46419dae-3d45-49fd-b29e-f0c8a2016c88#ref=rss)
+### mercedes
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit](https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit-a-62acecd6-fe2e-4ce0-8b94-3b351ee17ff1#ref=rss)
+### plan
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit](https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit-a-62acecd6-fe2e-4ce0-8b94-3b351ee17ff1#ref=rss)
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
+### gitta
+
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+### connemann
+
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+### manuela
+
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+### schwesig
+
+* [https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig](https://www.spiegel.de/politik/deutschland/cdu-und-spd-gitta-connemann-fordert-kurswechsel-von-manuela-schwesig-a-cfd4d029-c4bf-457e-a5ef-3155fa4ec719#ref=rss)
+### frankreich
+
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe](https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe-a-c7462c79-2dc9-4ad3-9511-85034e648f4d#ref=rss)
+### édouard
+
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### philippe
+
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### angst
+
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### bruch
+
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### emmanuel
+
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### macron
+
+* [https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron](https://www.spiegel.de/ausland/frankreich-edouard-philippe-ueber-seine-angst-vor-der-afd-und-den-bruch-mit-emmanuel-macron-a-0f943327-e0b5-49fb-af27-c93b5fb81742#ref=rss)
+### michel
+
+* [https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen](https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen-a-1e885d4a-c5b5-4314-bbcb-9ea9bc65e6f9#ref=rss)
+### friedman
+
+* [https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen](https://www.spiegel.de/politik/michel-friedman-und-der-dammbruch-von-sachsen-anhalt-versprochen-gebrochen-a-1e885d4a-c5b5-4314-bbcb-9ea9bc65e6f9#ref=rss)
+### autohersteller
+
+* [https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren](https://www.spiegel.de/wirtschaft/honda-autohersteller-aus-japan-holt-den-juengsten-chef-seit-50-jahren-a-46419dae-3d45-49fd-b29e-f0c8a2016c88#ref=rss)
+### viele
+
+* [https://www.spiegel.de/panorama/gesellschaft/afd-fans-in-ostdeutschland-die-sind-nicht-frustriert-die-haben-richtig-bock](https://www.spiegel.de/panorama/gesellschaft/afd-fans-in-ostdeutschland-die-sind-nicht-frustriert-die-haben-richtig-bock-a-08e33078-9bf6-49fa-9c20-faa5ac9d2436#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet](https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet-a-1d4f22e8-6fe0-471a-8e49-5811d5ca83e3#ref=rss)
+### truppe
+
+* [https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet](https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet-a-1d4f22e8-6fe0-471a-8e49-5811d5ca83e3#ref=rss)
+### krieg
+
+* [https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet](https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet-a-1d4f22e8-6fe0-471a-8e49-5811d5ca83e3#ref=rss)
+* [https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben](https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben-a-ab1431ff-ea02-4996-8de5-172af071909e#ref=rss)
+### entstehen
+
+* [https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet](https://www.spiegel.de/politik/deutschland/wie-boris-pistorius-seine-truppe-auf-den-krieg-vorbereitet-a-1d4f22e8-6fe0-471a-8e49-5811d5ca83e3#ref=rss)
+* [https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin](https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin-a-05051eb4-7ac8-49e2-a04e-67be2db9cd6a#ref=rss)
+### afdchefin
+
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
+### alice
+
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
+### weidel
+
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
+### kanzleramt
+
+* [https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt](https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss)
+### grau
+
+* [https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee](https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee-a-df7e9466-898a-439c-ae84-c1127da66244#ref=rss)
+### erst
+
+* [https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee](https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee-a-df7e9466-898a-439c-ae84-c1127da66244#ref=rss)
+### regen
+
+* [https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee](https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee-a-df7e9466-898a-439c-ae84-c1127da66244#ref=rss)
+### schnee
+
+* [https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee](https://www.spiegel.de/panorama/wetter-in-deutschland-wird-grau-erst-regen-dann-schnee-a-df7e9466-898a-439c-ae84-c1127da66244#ref=rss)
+### amazon
+
+* [https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin](https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin-a-05051eb4-7ac8-49e2-a04e-67be2db9cd6a#ref=rss)
+### baruth/mark
+
+* [https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin](https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin-a-05051eb4-7ac8-49e2-a04e-67be2db9cd6a#ref=rss)
+### rechenzentrum
+
+* [https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin](https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin-a-05051eb4-7ac8-49e2-a04e-67be2db9cd6a#ref=rss)
 ### hans
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot](https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot-a-b4f37b6c-4c75-48de-87e9-26c3d93717c3#ref=rss)
-### peter
+* [https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel](https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss)
+### hoyng
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot](https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot-a-b4f37b6c-4c75-48de-87e9-26c3d93717c3#ref=rss)
+* [https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel](https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss)
+### spiegel
+
+* [https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel](https://www.spiegel.de/ausland/hans-hoyng-ist-tot-nachruf-auf-einen-praegenden-auslandschef-des-spiegel-a-8125f1a7-3da5-4558-b02e-3096e835dbd0#ref=rss)
+### iran
+
+* [https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben](https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben-a-ab1431ff-ea02-4996-8de5-172af071909e#ref=rss)
+### legt
+
+* [https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben](https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben-a-ab1431ff-ea02-4996-8de5-172af071909e#ref=rss)
+* [https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor](https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss)
+### rakete
+
+* [https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe](https://www.spiegel.de/ausland/frankreich-plant-konventionelle-rakete-fuer-weitreichende-praezisionsangriffe-a-c7462c79-2dc9-4ad3-9511-85034e648f4d#ref=rss)
+### virtuelle
+
+* [https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor](https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss)
+### patientenschützer
+
+* [https://www.spiegel.de/politik/deutschland/organspende-patientenschuetzer-nennen-widerspruchs-beschluss-pseudosieg](https://www.spiegel.de/politik/deutschland/organspende-patientenschuetzer-nennen-widerspruchs-beschluss-pseudosieg-a-33c31851-6fa6-41d7-a550-3c4853c4ead8#ref=rss)
+### thomas
+
+* [https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles](https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss)
+### markle
+
+* [https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles](https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss)
+### vater
+
+* [https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles](https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss)
+### herzogin
+
+* [https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles](https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss)
+### meghan
+
+* [https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles](https://www.spiegel.de/panorama/justiz/thomas-markle-vater-von-herzogin-meghan-muss-zur-anklageerhebung-nach-los-angeles-a-ef83d5e7-0c85-4fa8-a1c0-f3d8dddfa395#ref=rss)
 
