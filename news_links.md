@@ -4,295 +4,281 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### macht
-
-* [https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen](https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss)
-* [https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey](https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey-a-d433c5a7-ef05-4ccc-a27c-a0a1e55825ea#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
 ### rüstungsfabrik
 
+* [https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion](https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
 * [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
-* [https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+### ulrich
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne](https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne-a-c581b308-e171-4005-9a1d-4dbb53a8ee54#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-woidke-stellt-ost-buendnisinfrage](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-woidke-stellt-ost-buendnisinfrage-a-36cffba5-e52d-4563-9e15-6f082fb50f5f#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss)
+* [https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer](https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer-a-3bfe153c-db92-41a6-b9a6-c5b9cfdf52f6#ref=rss)
+### siegmund
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-woidke-stellt-ost-buendnisinfrage](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-woidke-stellt-ost-buendnisinfrage-a-36cffba5-e52d-4563-9e15-6f082fb50f5f#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss)
+* [https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer](https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer-a-3bfe153c-db92-41a6-b9a6-c5b9cfdf52f6#ref=rss)
+### serbien
+
+* [https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion](https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug](https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug-a-370c9803-77cc-4460-92b7-20193b360e3b#ref=rss)
+* [https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion](https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde](https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde-a-ca133c3a-5f74-4f0c-b8c4-d0612dcb1e0c#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug](https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug-a-370c9803-77cc-4460-92b7-20193b360e3b#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei](https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei-a-8697ca2f-3c42-4313-b964-7bcd9953ecd5#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen](https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen-a-b213bf5a-8078-4037-b71f-75a091d0dbbe#ref=rss)
+### sachsenanhalt
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei](https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei-a-8697ca2f-3c42-4313-b964-7bcd9953ecd5#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss)
+* [https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer](https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer-a-3bfe153c-db92-41a6-b9a6-c5b9cfdf52f6#ref=rss)
+### macht
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn](https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wir-erwarten-von-peking-endlich-eine-klare-botschaft-an-putin](https://www.spiegel.de/politik/deutschland/johann-wadephul-wir-erwarten-von-peking-endlich-eine-klare-botschaft-an-putin-a-8bc216a2-b0eb-454d-8a6f-af69b13a7586#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss)
+* [https://www.spiegel.de/ausland/mark-kelly-us-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen](https://www.spiegel.de/ausland/mark-kelly-us-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss)
+### berlin
+
+* [https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei](https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei-a-8697ca2f-3c42-4313-b964-7bcd9953ecd5#ref=rss)
+* [https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne](https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne-a-c581b308-e171-4005-9a1d-4dbb53a8ee54#ref=rss)
+* [https://www.spiegel.de/panorama/berlin-daher-stammen-die-knallgeraeusche](https://www.spiegel.de/panorama/berlin-daher-stammen-die-knallgeraeusche-a-6cc62c28-8b8a-4f92-8b13-a7b2da95d684#ref=rss)
+### fragen
+
+* [https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion](https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss)
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### kinder
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+* [https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen](https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen-a-3a192d0c-9103-48c0-b460-18d63e996b70#ref=rss)
+### belgrad
+
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
+### mehr
+
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen](https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen-a-b213bf5a-8078-4037-b71f-75a091d0dbbe#ref=rss)
+### explosionen
+
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
+### afd
+
+* [https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei](https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei-a-8697ca2f-3c42-4313-b964-7bcd9953ecd5#ref=rss)
+* [https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer](https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer-a-3bfe153c-db92-41a6-b9a6-c5b9cfdf52f6#ref=rss)
+### selbst
+
+* [https://www.spiegel.de/panorama/leute/grossbritannien-warum-die-royals-zu-weihnachten-auf-die-waage-steigen](https://www.spiegel.de/panorama/leute/grossbritannien-warum-die-royals-zu-weihnachten-auf-die-waage-steigen-a-9b930b3f-6ae3-40b5-9e5d-0bc673b0d909#ref=rss)
+* [https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt](https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin](https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss)
+### katastrophe
+
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
 ### nahe
 
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
 * [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
-* [https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
-### neue
+### tag
 
-* [https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export](https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export-a-8a224bb9-179e-45cb-a75b-74c4632b39bd#ref=rss)
-* [https://www.spiegel.de/ausland/israel-noam-tibon-am-7-oktober-rettete-er-seinen-sohn-vor-der-hamas-jetzt-ist-er-israels-umweltschutz](https://www.spiegel.de/ausland/israel-noam-tibon-am-7-oktober-rettete-er-seinen-sohn-vor-der-hamas-jetzt-ist-er-israels-umweltschutz-a-cbe6e7fa-d52e-4b71-be37-033d748a2dd9#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-### deutsche
+* [https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen](https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen-a-3a192d0c-9103-48c0-b460-18d63e996b70#ref=rss)
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### ortenaukreis
 
-* [https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt](https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt-a-04548d92-ea04-49a3-bedf-6f69f35b9d84#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/deutsche-post-filialen-fehlen-an-114-pflichtstandorten](https://www.spiegel.de/wirtschaft/service/deutsche-post-filialen-fehlen-an-114-pflichtstandorten-a-54d867b1-dc54-416b-8b97-18e47f2eb474#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-### bayern
+* [https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug](https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug-a-370c9803-77cc-4460-92b7-20193b360e3b#ref=rss)
+### ultraleichtflugzeug
 
-* [https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben](https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben-a-48fb11c6-2f85-498b-86bd-58b5a44c627d#ref=rss)
-* [https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht](https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss)
-### österreich
+* [https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug](https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug-a-370c9803-77cc-4460-92b7-20193b360e3b#ref=rss)
+### unklar
 
-* [https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht](https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss)
-* [https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz](https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz-a-067e65d2-c3a6-4ec7-bcdc-5ef5bf89ab3c#ref=rss)
+* [https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug](https://www.spiegel.de/panorama/ettenheim-im-ortenaukreis-zwei-menschen-sterben-bei-absturz-von-ultraleichtflugzeug-a-370c9803-77cc-4460-92b7-20193b360e3b#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+### regierung
+
+* [https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion](https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss)
+* [https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt](https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce#ref=rss)
+### afdregierung
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer](https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer-a-3bfe153c-db92-41a6-b9a6-c5b9cfdf52f6#ref=rss)
+### zusammen
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin](https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss)
+### wahl
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss)
+### merz
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung](https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss)
+### ernst
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+### heimes
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+### rottenburg
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+### neckar
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+### geld
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+### verschenkt
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+### jeden
+
+* [https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt](https://www.spiegel.de/panorama/ernst-heimes-warum-ein-mann-in-rottenburg-am-neckar-geld-verschenkt-a-d2182b40-4513-4cdf-a070-a32eb8be2f6f#ref=rss)
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### anwohner
+
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+### berichten
+
+* [https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien](https://www.spiegel.de/ausland/serbien-belgrad-elf-tote-und-mehr-als-1700-verletzte-dreitaegige-staatstrauer-in-serbien-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+### borussia
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn](https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss)
+### dortmund
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn](https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss)
+### elversberg
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn](https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss)
+### dominiert
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn](https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss)
+### vier
+
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn](https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss)
+* [https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt](https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce#ref=rss)
 ### fast
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne](https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne-a-14c779a9-240e-4955-9c1a-6a157d655006#ref=rss)
-* [https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt](https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss)
-### katalonien
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn](https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-glaenzt-eine-halbzeit-elversberg-dominiert-paderborn-a-53fb8508-83a9-4926-a6ef-1a3a1d4b0ef6#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen](https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen-a-b213bf5a-8078-4037-b71f-75a091d0dbbe#ref=rss)
+### fordern
 
+* [https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei](https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei-a-8697ca2f-3c42-4313-b964-7bcd9953ecd5#ref=rss)
+### partei
+
+* [https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei](https://www.spiegel.de/politik/afd-demonstranten-in-berlkin-fordern-ein-verbot-der-partei-a-8697ca2f-3c42-4313-b964-7bcd9953ecd5#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin](https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss)
+### sky
+
+* [https://www.spiegel.de/kultur/tv/sky-du-mont-ist-froh-und-erleichtert-ueber-karriereende](https://www.spiegel.de/kultur/tv/sky-du-mont-ist-froh-und-erleichtert-ueber-karriereende-a-d1ff6518-72a4-4d2b-8051-7662b7fbadb1#ref=rss)
+### du
+
+* [https://www.spiegel.de/kultur/tv/sky-du-mont-ist-froh-und-erleichtert-ueber-karriereende](https://www.spiegel.de/kultur/tv/sky-du-mont-ist-froh-und-erleichtert-ueber-karriereende-a-d1ff6518-72a4-4d2b-8051-7662b7fbadb1#ref=rss)
+### mont
+
+* [https://www.spiegel.de/kultur/tv/sky-du-mont-ist-froh-und-erleichtert-ueber-karriereende](https://www.spiegel.de/kultur/tv/sky-du-mont-ist-froh-und-erleichtert-ueber-karriereende-a-d1ff6518-72a4-4d2b-8051-7662b7fbadb1#ref=rss)
+### sam
+
+* [https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne](https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne-a-c581b308-e171-4005-9a1d-4dbb53a8ee54#ref=rss)
+### max
+
+* [https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne](https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne-a-c581b308-e171-4005-9a1d-4dbb53a8ee54#ref=rss)
+### single
+
+* [https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne](https://www.spiegel.de/kultur/theaterpremiere-mit-ulrich-matthes-in-berlin-sam-max-modernisiert-a-single-man-fuer-die-buehne-a-c581b308-e171-4005-9a1d-4dbb53a8ee54#ref=rss)
+### stammen
+
+* [https://www.spiegel.de/panorama/berlin-daher-stammen-die-knallgeraeusche](https://www.spiegel.de/panorama/berlin-daher-stammen-die-knallgeraeusche-a-6cc62c28-8b8a-4f92-8b13-a7b2da95d684#ref=rss)
+### johann
+
+* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wir-erwarten-von-peking-endlich-eine-klare-botschaft-an-putin](https://www.spiegel.de/politik/deutschland/johann-wadephul-wir-erwarten-von-peking-endlich-eine-klare-botschaft-an-putin-a-8bc216a2-b0eb-454d-8a6f-af69b13a7586#ref=rss)
+### wadephul
+
+* [https://www.spiegel.de/politik/deutschland/johann-wadephul-wir-erwarten-von-peking-endlich-eine-klare-botschaft-an-putin](https://www.spiegel.de/politik/deutschland/johann-wadephul-wir-erwarten-von-peking-endlich-eine-klare-botschaft-an-putin-a-8bc216a2-b0eb-454d-8a6f-af69b13a7586#ref=rss)
+### weihnachten
+
+* [https://www.spiegel.de/panorama/leute/grossbritannien-warum-die-royals-zu-weihnachten-auf-die-waage-steigen](https://www.spiegel.de/panorama/leute/grossbritannien-warum-die-royals-zu-weihnachten-auf-die-waage-steigen-a-9b930b3f-6ae3-40b5-9e5d-0bc673b0d909#ref=rss)
+* [https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen](https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen-a-3a192d0c-9103-48c0-b460-18d63e996b70#ref=rss)
+### vw
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/vw-bittet-bandarbeiter-ueberstunden-abzubummeln-weil-der-konzern-sie-sonst-fuers-nichtstun-bezahlen-muss](https://www.spiegel.de/wirtschaft/unternehmen/vw-bittet-bandarbeiter-ueberstunden-abzubummeln-weil-der-konzern-sie-sonst-fuers-nichtstun-bezahlen-muss-a-5b888842-f490-4473-a529-4652d11ae2c0#ref=rss)
+### belgien
+
+* [https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt](https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce#ref=rss)
 * [https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien](https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5#ref=rss)
+### ministerpräsident
+
+* [https://www.spiegel.de/politik/deutschland/ulrich-siegmund-woidke-stellt-ost-buendnisinfrage](https://www.spiegel.de/politik/deutschland/ulrich-siegmund-woidke-stellt-ost-buendnisinfrage-a-36cffba5-e52d-4563-9e15-6f082fb50f5f#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde](https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde-a-ca133c3a-5f74-4f0c-b8c4-d0612dcb1e0c#ref=rss)
+### bayern
+
+* [https://www.spiegel.de/panorama/bayern-lkw-fahrer-verteilt-unfreiwillig-bier](https://www.spiegel.de/panorama/bayern-lkw-fahrer-verteilt-unfreiwillig-bier-a-dd0039c7-22d7-4c13-8a05-46851b219e63#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen](https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen-a-b213bf5a-8078-4037-b71f-75a091d0dbbe#ref=rss)
+### häuser
+
+* [https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik](https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
+### cdu
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-und-die-cdu-der-deutungskampf-um-die-wahl-von-ulrich-siegmund-a-6000be81-3ad7-4177-86c3-ca9f671f1b07#ref=rss)
+### boris
+
+* [https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde](https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde-a-ca133c3a-5f74-4f0c-b8c4-d0612dcb1e0c#ref=rss)
+### rhein
+
+* [https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde](https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde-a-ca133c3a-5f74-4f0c-b8c4-d0612dcb1e0c#ref=rss)
+### cdupolitiker
+
+* [https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde](https://www.spiegel.de/politik/deutschland/boris-rhein-wenn-markus-soeder-und-hendrik-wuest-einander-blockieren-schlaegt-seine-stunde-a-ca133c3a-5f74-4f0c-b8c4-d0612dcb1e0c#ref=rss)
+* [https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer](https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-mike-mohring-und-michael-beleites-die-psychologie-der-ueberlaeufer-a-3bfe153c-db92-41a6-b9a6-c5b9cfdf52f6#ref=rss)
+### zweifeln
+
+* [https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen](https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen-a-3a192d0c-9103-48c0-b460-18d63e996b70#ref=rss)
+### eltern
+
+* [https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen](https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen-a-3a192d0c-9103-48c0-b460-18d63e996b70#ref=rss)
+### reagieren
+
+* [https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen](https://www.spiegel.de/familie/weihnachten-wenn-kinder-am-weihnachtsmann-zweifeln-und-wie-eltern-reagieren-koennen-a-3a192d0c-9103-48c0-b460-18d63e996b70#ref=rss)
+### manuela
+
+* [https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin](https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss)
+### schwesig
+
+* [https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin](https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3#ref=rss)
+### philips
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/pantone-382-c-philips-klagt-gegen-limettengruenen-rasierer](https://www.spiegel.de/wirtschaft/unternehmen/pantone-382-c-philips-klagt-gegen-limettengruenen-rasierer-a-3488d357-a3de-487a-b562-970d0347faf2#ref=rss)
 ### carles
 
 * [https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien](https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5#ref=rss)
 ### puigdemont
 
 * [https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien](https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5#ref=rss)
-### heimat
-
-* [https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien](https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5#ref=rss)
-* [https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden](https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden-a-43f9bdca-ccde-421e-a9ec-593c172846f6#ref=rss)
-### 7
-
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-* [https://www.spiegel.de/ausland/israel-noam-tibon-am-7-oktober-rettete-er-seinen-sohn-vor-der-hamas-jetzt-ist-er-israels-umweltschutz](https://www.spiegel.de/ausland/israel-noam-tibon-am-7-oktober-rettete-er-seinen-sohn-vor-der-hamas-jetzt-ist-er-israels-umweltschutz-a-cbe6e7fa-d52e-4b71-be37-033d748a2dd9#ref=rss)
-### fragen
-
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### tag
-
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
 ### mark
 
-* [https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen](https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss)
+* [https://www.spiegel.de/ausland/mark-kelly-us-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen](https://www.spiegel.de/ausland/mark-kelly-us-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss)
 ### kelly
 
-* [https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen](https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss)
-### serbien
-
-* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
-* [https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
-### zeigen
-
-* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-### belgrad
-
-* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
-* [https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss)
-### hauptstadt
-
-* [https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad](https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss)
-* [https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum](https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum-a-11381e02-2817-4961-ac6f-028726d97650#ref=rss)
-### usregierung
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export](https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export-a-8a224bb9-179e-45cb-a75b-74c4632b39bd#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-### usa
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export](https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export-a-8a224bb9-179e-45cb-a75b-74c4632b39bd#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion](https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss)
-### nationalspieler
-
-* [https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt](https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt-a-04548d92-ea04-49a3-bedf-6f69f35b9d84#ref=rss)
-### yann
-
-* [https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt](https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt-a-04548d92-ea04-49a3-bedf-6f69f35b9d84#ref=rss)
-### aurel
-
-* [https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt](https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt-a-04548d92-ea04-49a3-bedf-6f69f35b9d84#ref=rss)
-### bisseck
-
-* [https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt](https://www.spiegel.de/sport/fussball/fussball-nationalspieler-yann-aurel-bisseck-in-autounfall-verwickelt-a-04548d92-ea04-49a3-bedf-6f69f35b9d84#ref=rss)
-### reform
-
-* [https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels](https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels-a-f1607707-76e2-4985-b677-10eaa99114e9#ref=rss)
-### sagt
-
-* [https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels](https://www.spiegel.de/wirtschaft/service/klimaschutz-eu-umweltminister-scheitern-mit-reform-des-emissionshandels-a-f1607707-76e2-4985-b677-10eaa99114e9#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt](https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt-a-15f5fff4-9149-4d55-a45e-f91efa5f1e25#ref=rss)
-### schalke
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv](https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv-a-e316c174-3a09-40fc-98f8-44d32ee8e946#ref=rss)
-### zweite
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv](https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv-a-e316c174-3a09-40fc-98f8-44d32ee8e946#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-### gegner
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv](https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-siegt-beim-hamburger-sv-a-e316c174-3a09-40fc-98f8-44d32ee8e946#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne](https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne-a-14c779a9-240e-4955-9c1a-6a157d655006#ref=rss)
-### netflix
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms](https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss)
-### usrechte
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms](https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss)
-### fußballwms
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms](https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss)
-### lange
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms](https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-### sport
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms](https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss)
-### kritiker
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms](https://www.spiegel.de/wirtschaft/unternehmen/netflix-sichert-sich-us-rechte-fuer-fussball-wms-a-d958325d-e552-463d-a405-1c01f78c5222#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-### schachweltmeister
-
-* [https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben](https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben-a-48fb11c6-2f85-498b-86bd-58b5a44c627d#ref=rss)
-### javokhir
-
-* [https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben](https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben-a-48fb11c6-2f85-498b-86bd-58b5a44c627d#ref=rss)
-### sindarov
-
-* [https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben](https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben-a-48fb11c6-2f85-498b-86bd-58b5a44c627d#ref=rss)
-### kasparow
-
-* [https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben](https://www.spiegel.de/sport/schach/schach-weltmeister-javokhir-sindarov-im-interview-hoffentlich-werde-ich-eine-karriere-wie-kasparow-haben-a-48fb11c6-2f85-498b-86bd-58b5a44c627d#ref=rss)
-### schweiz
-
-* [https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht](https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss)
-### hohe
-
-* [https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht](https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss)
-### lawinengefahr
-
-* [https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht](https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss)
-### alpen
-
-* [https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht](https://www.spiegel.de/panorama/oesterreich-schweiz-bayern-hohe-lawinengefahr-in-den-alpen-hoechste-vorsicht-a-5fa20b72-7d04-4802-b20d-5102206d2da5#ref=rss)
-### armut
-
-* [https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt](https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt-a-15f5fff4-9149-4d55-a45e-f91efa5f1e25#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt](https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt-a-15f5fff4-9149-4d55-a45e-f91efa5f1e25#ref=rss)
-### tafeln
-
-* [https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt](https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt-a-15f5fff4-9149-4d55-a45e-f91efa5f1e25#ref=rss)
-### land
-
-* [https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt](https://www.spiegel.de/wirtschaft/soziales/armut-in-deutschland-nachfrage-bei-den-tafeln-steigt-a-15f5fff4-9149-4d55-a45e-f91efa5f1e25#ref=rss)
-* [https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf](https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf-a-afa3abae-678d-432a-b022-9ef27f1c1ba7#ref=rss)
-### post
-
-* [https://www.spiegel.de/wirtschaft/service/deutsche-post-filialen-fehlen-an-114-pflichtstandorten](https://www.spiegel.de/wirtschaft/service/deutsche-post-filialen-fehlen-an-114-pflichtstandorten-a-54d867b1-dc54-416b-8b97-18e47f2eb474#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/wirtschaft/service/deutsche-post-filialen-fehlen-an-114-pflichtstandorten](https://www.spiegel.de/wirtschaft/service/deutsche-post-filialen-fehlen-an-114-pflichtstandorten-a-54d867b1-dc54-416b-8b97-18e47f2eb474#ref=rss)
-* [https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle](https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle-a-2c57aed2-9501-4120-92f3-2436264c2913#ref=rss)
-### markus
-
-* [https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz](https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz-a-067e65d2-c3a6-4ec7-bcdc-5ef5bf89ab3c#ref=rss)
-### streinz
-
-* [https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz](https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz-a-067e65d2-c3a6-4ec7-bcdc-5ef5bf89ab3c#ref=rss)
-### selbst
-
-* [https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz](https://www.spiegel.de/ausland/oesterreich-er-nennt-sich-gott-wer-ist-der-pruegelnde-guru-markus-streinz-a-067e65d2-c3a6-4ec7-bcdc-5ef5bf89ab3c#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-### wir
-
-* [https://www.spiegel.de/familie/weihnachten-wie-wir-beim-fest-mit-der-familie-grenzen-setzen-podcast](https://www.spiegel.de/familie/weihnachten-wie-wir-beim-fest-mit-der-familie-grenzen-setzen-podcast-a-ed720877-cfd8-4327-82d2-331e83509a15#ref=rss)
-### grenzen
-
-* [https://www.spiegel.de/familie/weihnachten-wie-wir-beim-fest-mit-der-familie-grenzen-setzen-podcast](https://www.spiegel.de/familie/weihnachten-wie-wir-beim-fest-mit-der-familie-grenzen-setzen-podcast-a-ed720877-cfd8-4327-82d2-331e83509a15#ref=rss)
-### prinzessin
-
-* [https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey](https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey-a-d433c5a7-ef05-4ccc-a27c-a0a1e55825ea#ref=rss)
-### kate
-
-* [https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey](https://www.spiegel.de/panorama/leute/prinzessin-kate-laedt-zum-weihnachtsgottesdienst-in-der-westminster-abbey-a-d433c5a7-ef05-4ccc-a27c-a0a1e55825ea#ref=rss)
-### deniz
-
-* [https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler](https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler-a-b0290785-d7c4-4af4-87e4-92933fb6c1ec#ref=rss)
-### undav
-
-* [https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler](https://www.spiegel.de/sport/fussball/deniz-undav-lothar-matthaeus-vfb-stuttgart-stuermer-kontert-rekordnationalspieler-a-b0290785-d7c4-4af4-87e4-92933fb6c1ec#ref=rss)
-### hamburg
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-### berlin
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-### zahlen
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss)
-* [https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle](https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle-a-2c57aed2-9501-4120-92f3-2436264c2913#ref=rss)
-### donald
-
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-* [https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf](https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf-a-afa3abae-678d-432a-b022-9ef27f1c1ba7#ref=rss)
-### trump
-
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-* [https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf](https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf-a-afa3abae-678d-432a-b022-9ef27f1c1ba7#ref=rss)
-### atomdeal
-
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-### saudiarabien
-
-* [https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig](https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss)
-### frank
-
-* [https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum](https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum-a-11381e02-2817-4961-ac6f-028726d97650#ref=rss)
-### eröffnet
-
-* [https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum](https://www.spiegel.de/kultur/in-abu-dhabi-steht-jetzt-auch-ein-guggenheim-museum-a-11381e02-2817-4961-ac6f-028726d97650#ref=rss)
-### che
-
-* [https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden](https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden-a-43f9bdca-ccde-421e-a9ec-593c172846f6#ref=rss)
-### guevara
-
-* [https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden](https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden-a-43f9bdca-ccde-421e-a9ec-593c172846f6#ref=rss)
-### milei
-
-* [https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden](https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden-a-43f9bdca-ccde-421e-a9ec-593c172846f6#ref=rss)
-### argentinien
-
-* [https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden](https://www.spiegel.de/ausland/argentinien-che-guevara-javier-milei-will-denkmaeler-des-revolutionaers-loswerden-a-43f9bdca-ccde-421e-a9ec-593c172846f6#ref=rss)
-### anthony
-
-* [https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain](https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain-a-562ba0e7-2484-43a7-a115-cbb44ba50d3b#ref=rss)
-### joshua
-
-* [https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain](https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain-a-562ba0e7-2484-43a7-a115-cbb44ba50d3b#ref=rss)
-### tyson
-
-* [https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain](https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain-a-562ba0e7-2484-43a7-a115-cbb44ba50d3b#ref=rss)
-### fury
-
-* [https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain](https://www.spiegel.de/sport/boxen/boxen-anthony-joshua-schlaegt-tyson-fury-im-battle-of-britain-a-562ba0e7-2484-43a7-a115-cbb44ba50d3b#ref=rss)
-### kanada
-
-* [https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf](https://www.spiegel.de/ausland/kanada-das-zweitgroesste-land-der-erde-baut-jetzt-einen-auslandsgeheimdienst-auf-a-afa3abae-678d-432a-b022-9ef27f1c1ba7#ref=rss)
-### türkei
-
-* [https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion](https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss)
-### afd
-
-* [https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne](https://www.spiegel.de/politik/deutschland/die-afd-gewinnt-weil-sie-klueger-agiert-als-ihre-gegner-kolumne-a-14c779a9-240e-4955-9c1a-6a157d655006#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte-a-72b04f04-656e-4d59-995d-f7b3a8c16fa0#ref=rss)
-### manuela
-
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte-a-72b04f04-656e-4d59-995d-f7b3a8c16fa0#ref=rss)
-### schwesig
-
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-die-spd-politikerin-gegen-die-afd-aufholte-a-72b04f04-656e-4d59-995d-f7b3a8c16fa0#ref=rss)
-### frauen
-
-* [https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle](https://www.spiegel.de/stil/pink-tax-fuer-strickmode-zahlen-frauen-mehr-fuer-wolle-a-2c57aed2-9501-4120-92f3-2436264c2913#ref=rss)
-* [https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt](https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss)
-### gertrud
-
-* [https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt](https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss)
-### scholtzklink
-
-* [https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt](https://www.spiegel.de/geschichte/gertrud-scholtz-klink-warum-kaum-jemand-heute-die-ranghoechste-nationalsozialistin-kennt-a-a9f0a988-c679-45db-ba25-ffb3b4f3eeba#ref=rss)
+* [https://www.spiegel.de/ausland/mark-kelly-us-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen](https://www.spiegel.de/ausland/mark-kelly-us-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss)
 
