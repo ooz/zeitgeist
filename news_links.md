@@ -4,290 +4,345 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### 6
+### neue
 
-* [https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement](https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement-a-d7155fb5-451b-4f73-ae4a-a2b80b88ee53#ref=rss)
-* [https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden](https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss)
-### viele
+* [https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor](https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f#ref=rss)
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+* [https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte](https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte-a-716a171d-36d8-4789-a139-8672c4cb5293#ref=rss)
+* [https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen](https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen-a-7415328c-df32-4e43-a850-992315c30b8c#ref=rss)
+### sachsenanhalt
 
-* [https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen](https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen-a-b32c55f4-0d55-47bd-a56a-0a8d1227e0f6#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/erkaeltung-erhoeht-heizungsluft-das-risiko-krank-zu-werden](https://www.spiegel.de/wissenschaft/mensch/erkaeltung-erhoeht-heizungsluft-das-risiko-krank-zu-werden-a-d287b5bf-27d3-4305-af1c-5eb474b8ba99#ref=rss)
-* [https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden](https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss)
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
-### verlieren
+* [https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus](https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus-a-d6796d23-0dd7-40c6-8c04-f1e9ff90b9b7#ref=rss)
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+* [https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen](https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen-a-7415328c-df32-4e43-a850-992315c30b8c#ref=rss)
+### mehr
 
-* [https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann](https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann-a-60a12643-d8ef-4404-ba61-590e937d3732#ref=rss)
-* [https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots](https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/umfrage-jeder-achte-befuerchtet-verlust-der-wohnung](https://www.spiegel.de/panorama/gesellschaft/umfrage-jeder-achte-befuerchtet-verlust-der-wohnung-a-ee2e11f3-ca02-4db5-b9df-eca5c3df71ae#ref=rss)
-### afd
+* [https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das](https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss)
+* [https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte](https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte-a-716a171d-36d8-4789-a139-8672c4cb5293#ref=rss)
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
+### kanzler
 
-* [https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen](https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen-a-56d8ff22-bd17-40d5-80b7-78f43cdd1d7a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd](https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd-a-a09231a2-aa8c-4764-822d-b12158ec2e06#ref=rss)
-### trump
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+### mehrere
 
-* [https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen](https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen-a-0b19304d-71e2-437c-95a4-a0fc801366de#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben](https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss)
-* [https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto](https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss)
-### unter
-
-* [https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden](https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss)
-* [https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht](https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht-a-22a91377-9ec1-4f56-a9bc-a504a5d47530#ref=rss)
-### gta
-
-* [https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement](https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement-a-d7155fb5-451b-4f73-ae4a-a2b80b88ee53#ref=rss)
-* [https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden](https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss)
-### europa
-
-* [https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung](https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung-a-c92856e8-9cb8-44b7-8e48-b2248a613aa5#ref=rss)
-* [https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots](https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato](https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato-a-866ac269-f63f-4ce1-a104-d1613bb13299#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden](https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden-a-3706b4f6-7120-4e3b-81af-47ec4c2d3e03#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato](https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato-a-866ac269-f63f-4ce1-a104-d1613bb13299#ref=rss)
-### uspräsident
-
-* [https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen](https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen-a-0b19304d-71e2-437c-95a4-a0fc801366de#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben](https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss)
-### laut
-
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/umfrage-jeder-achte-befuerchtet-verlust-der-wohnung](https://www.spiegel.de/panorama/gesellschaft/umfrage-jeder-achte-befuerchtet-verlust-der-wohnung-a-ee2e11f3-ca02-4db5-b9df-eca5c3df71ae#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen](https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen-a-8382cd79-fe15-4723-a504-4a2137e84c60#ref=rss)
-### el
-
-* [https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus](https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus-a-138ea77b-7f74-4b04-8b21-0e3be11d4562#ref=rss)
-### niño
-
-* [https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus](https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus-a-138ea77b-7f74-4b04-8b21-0e3be11d4562#ref=rss)
-### russland
-
-* [https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben](https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato](https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato-a-866ac269-f63f-4ce1-a104-d1613bb13299#ref=rss)
-### partei
-
-* [https://www.spiegel.de/politik/deutschland/spd-frauen-wuenschen-sich-erstmals-weibliche-doppelspitze-fuer-die-partei](https://www.spiegel.de/politik/deutschland/spd-frauen-wuenschen-sich-erstmals-weibliche-doppelspitze-fuer-die-partei-a-c82ccc6c-46c8-43a8-b0ba-448965278808#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd](https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd-a-a09231a2-aa8c-4764-822d-b12158ec2e06#ref=rss)
-### 390
-
-* [https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden](https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss)
-### schädel
-
-* [https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden](https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss)
-### junger
-
-* [https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden](https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss)
-### männer
-
-* [https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden](https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss)
-### amphitheater
-
-* [https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden](https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss)
-### gefunden
-
-* [https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden](https://www.spiegel.de/wissenschaft/spanien-390-schaedel-junger-maenner-unter-roemischem-amphitheater-gefunden-a-2aba4ad0-d854-472f-b904-b6f5afef59ca#ref=rss)
-### frédéric
-
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-teamchef-frederic-vasseur-tritt-zurueck](https://www.spiegel.de/sport/formel1/formel-1-ferrari-teamchef-frederic-vasseur-tritt-zurueck-a-a9516c52-d911-41ae-a348-545cae7ddf35#ref=rss)
-### vasseur
-
-* [https://www.spiegel.de/sport/formel1/formel-1-ferrari-teamchef-frederic-vasseur-tritt-zurueck](https://www.spiegel.de/sport/formel1/formel-1-ferrari-teamchef-frederic-vasseur-tritt-zurueck-a-a9516c52-d911-41ae-a348-545cae7ddf35#ref=rss)
-### freuen
-
-* [https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement](https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement-a-d7155fb5-451b-4f73-ae4a-a2b80b88ee53#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen](https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen-a-8382cd79-fe15-4723-a504-4a2137e84c60#ref=rss)
-### sogenannte
-
-* [https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement](https://www.spiegel.de/netzwelt/games/gta-6-microsoft-bestraft-xbox-spieler-wegen-t-s-ass-drug-money-achievement-a-d7155fb5-451b-4f73-ae4a-a2b80b88ee53#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann](https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann-a-60a12643-d8ef-4404-ba61-590e937d3732#ref=rss)
-### maximilian
-
-* [https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig](https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig-a-dbf37d69-b9c2-41b5-8af9-30ebc02e3ec9#ref=rss)
-### krah
-
-* [https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig](https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig-a-dbf37d69-b9c2-41b5-8af9-30ebc02e3ec9#ref=rss)
-### china
-
-* [https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig](https://www.spiegel.de/panorama/justiz/maximilian-krah-freiheitsstrafe-fuer-ex-mitarbeiter-von-afd-politiker-rechtskraeftig-a-dbf37d69-b9c2-41b5-8af9-30ebc02e3ec9#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben](https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss)
-### israel
-
-* [https://www.spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein](https://www.spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein-a-530b5fc3-f507-4aaa-9735-18cc69faf9fc#ref=rss)
-### setzt
-
-* [https://www.spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein](https://www.spiegel.de/ausland/israel-setzt-untersuchungskommission-zum-7-oktober-ein-a-530b5fc3-f507-4aaa-9735-18cc69faf9fc#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen](https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen-a-56d8ff22-bd17-40d5-80b7-78f43cdd1d7a#ref=rss)
-### pensionen
-
-* [https://www.spiegel.de/karriere/eu-beamte-eu-kommission-zahlte-pensionen-an-verstorbene-weiter](https://www.spiegel.de/karriere/eu-beamte-eu-kommission-zahlte-pensionen-an-verstorbene-weiter-a-e7b84ef6-5ded-4564-bd49-4e70823b9ee0#ref=rss)
-### gingen
-
-* [https://www.spiegel.de/karriere/eu-beamte-eu-kommission-zahlte-pensionen-an-verstorbene-weiter](https://www.spiegel.de/karriere/eu-beamte-eu-kommission-zahlte-pensionen-an-verstorbene-weiter-a-e7b84ef6-5ded-4564-bd49-4e70823b9ee0#ref=rss)
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
-### weihnachten
-
-* [https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen](https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen-a-b32c55f4-0d55-47bd-a56a-0a8d1227e0f6#ref=rss)
-* [https://www.spiegel.de/kultur/arnold-schwarzenegger-in-geklaute-weihnachten-ist-der-film-wirklich-so-schlecht](https://www.spiegel.de/kultur/arnold-schwarzenegger-in-geklaute-weihnachten-ist-der-film-wirklich-so-schlecht-a-c17fc567-dfd8-4a49-9b97-906a4fc8ddcd#ref=rss)
-### geschenke
-
-* [https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen](https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen-a-b32c55f4-0d55-47bd-a56a-0a8d1227e0f6#ref=rss)
-### rundfunk
-
-* [https://www.spiegel.de/kultur/boris-rhein-geht-gegen-gendern-im-hessischen-rundfunk-vor](https://www.spiegel.de/kultur/boris-rhein-geht-gegen-gendern-im-hessischen-rundfunk-vor-a-4ae6419f-50bf-4dcc-a291-bf2b2c4cd025#ref=rss)
-### lebron
-
-* [https://www.spiegel.de/sport/basketball/nba-lebron-james-gelingt-erstes-hole-in-one-auf-dem-golfplatz](https://www.spiegel.de/sport/basketball/nba-lebron-james-gelingt-erstes-hole-in-one-auf-dem-golfplatz-a-cf448063-3fbb-46df-ada8-f66737bd37e4#ref=rss)
-### james
-
-* [https://www.spiegel.de/sport/basketball/nba-lebron-james-gelingt-erstes-hole-in-one-auf-dem-golfplatz](https://www.spiegel.de/sport/basketball/nba-lebron-james-gelingt-erstes-hole-in-one-auf-dem-golfplatz-a-cf448063-3fbb-46df-ada8-f66737bd37e4#ref=rss)
-### rund
-
-* [https://www.spiegel.de/sport/basketball/nba-lebron-james-gelingt-erstes-hole-in-one-auf-dem-golfplatz](https://www.spiegel.de/sport/basketball/nba-lebron-james-gelingt-erstes-hole-in-one-auf-dem-golfplatz-a-cf448063-3fbb-46df-ada8-f66737bd37e4#ref=rss)
-* [https://www.spiegel.de/kultur/tv/tatort-wie-gefiel-ihnen-der-dortmund-krimi](https://www.spiegel.de/kultur/tv/tatort-wie-gefiel-ihnen-der-dortmund-krimi-a-d9bc0ea8-4e7a-4a38-9761-5dd5315c41e3#ref=rss)
-### heizungsluft
-
-* [https://www.spiegel.de/wissenschaft/mensch/erkaeltung-erhoeht-heizungsluft-das-risiko-krank-zu-werden](https://www.spiegel.de/wissenschaft/mensch/erkaeltung-erhoeht-heizungsluft-das-risiko-krank-zu-werden-a-d287b5bf-27d3-4305-af1c-5eb474b8ba99#ref=rss)
-### wolodymyr
-
-* [https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung](https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung-a-c92856e8-9cb8-44b7-8e48-b2248a613aa5#ref=rss)
-### selenskyj
-
-* [https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung](https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung-a-c92856e8-9cb8-44b7-8e48-b2248a613aa5#ref=rss)
-### ukrainer
-
-* [https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung](https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung-a-c92856e8-9cb8-44b7-8e48-b2248a613aa5#ref=rss)
-### gründe
-
-* [https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung](https://www.spiegel.de/ausland/wolodymyr-selenskyj-die-maer-vom-aufmuepfigen-ukrainer-meinung-a-c92856e8-9cb8-44b7-8e48-b2248a613aa5#ref=rss)
-* [https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden](https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden-a-3706b4f6-7120-4e3b-81af-47ec4c2d3e03#ref=rss)
-### rente
-
-* [https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann](https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann-a-60a12643-d8ef-4404-ba61-590e937d3732#ref=rss)
-### 63
-
-* [https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann](https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann-a-60a12643-d8ef-4404-ba61-590e937d3732#ref=rss)
-### davon
-
-* [https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann](https://www.spiegel.de/wirtschaft/soziales/rente-mit-63-sie-verlieren-270-euro-pro-jahr-damit-ihr-nachbar-frueher-in-den-ruhestand-kann-a-60a12643-d8ef-4404-ba61-590e937d3732#ref=rss)
-### krankschreibungen
-
-* [https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden](https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss)
-### genommen
-
-* [https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden](https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen](https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen-a-56d8ff22-bd17-40d5-80b7-78f43cdd1d7a#ref=rss)
-### carolin
-
-* [https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden](https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden-a-3706b4f6-7120-4e3b-81af-47ec4c2d3e03#ref=rss)
-### kebekus
-
-* [https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden](https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden-a-3706b4f6-7120-4e3b-81af-47ec4c2d3e03#ref=rss)
-### komikerin
-
-* [https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden](https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden-a-3706b4f6-7120-4e3b-81af-47ec4c2d3e03#ref=rss)
-### nennt
-
-* [https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden](https://www.spiegel.de/panorama/leute/carolin-kebekus-liebt-deutschland-aus-diesen-gruenden-a-3706b4f6-7120-4e3b-81af-47ec4c2d3e03#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato](https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato-a-866ac269-f63f-4ce1-a104-d1613bb13299#ref=rss)
-### linke
-
-* [https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen](https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen-a-56d8ff22-bd17-40d5-80b7-78f43cdd1d7a#ref=rss)
-### donald
-
-* [https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen](https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen-a-0b19304d-71e2-437c-95a4-a0fc801366de#ref=rss)
-* [https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto](https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss)
-### tochter
-
-* [https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen](https://www.spiegel.de/ausland/donald-trump-wollte-tochter-ivanka-zur-uno-botschafterin-machen-a-0b19304d-71e2-437c-95a4-a0fc801366de#ref=rss)
-### usa
-
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
-* [https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto](https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss)
-### miller
-
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
-### weißen
-
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
+* [https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen](https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen-a-268d5294-2435-430d-b30f-8f913d9bbb09#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten](https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten-a-557c978d-5c2a-4579-a6e0-859db32a477c#ref=rss)
 ### haus
 
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
-### wohl
+* [https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen](https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen-a-268d5294-2435-430d-b30f-8f913d9bbb09#ref=rss)
+* [https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter](https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter-a-ada259e0-be4b-4864-a086-9d90b04582a5#ref=rss)
+### rigaer
 
-* [https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen](https://www.spiegel.de/ausland/usa-stephen-miller-soll-entlassungsrunde-im-weissen-haus-planen-a-171cb27e-2fcc-4898-b618-27ef459b353e#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd](https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd-a-a09231a2-aa8c-4764-822d-b12158ec2e06#ref=rss)
-### ecuador
+* [https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen](https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen-a-268d5294-2435-430d-b30f-8f913d9bbb09#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten](https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten-a-557c978d-5c2a-4579-a6e0-859db32a477c#ref=rss)
+### trumps
 
-* [https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus](https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus-a-138ea77b-7f74-4b04-8b21-0e3be11d4562#ref=rss)
-### notstand
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+### euro
 
-* [https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus](https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus-a-138ea77b-7f74-4b04-8b21-0e3be11d4562#ref=rss)
-### ifochef
+* [https://www.spiegel.de/netzwelt/web/akira-ermittler-melden-erfolg-gegen-beruechtigte-cyber-erpresser](https://www.spiegel.de/netzwelt/web/akira-ermittler-melden-erfolg-gegen-beruechtigte-cyber-erpresser-a-65b826a9-851a-48d3-9b5b-0c6a7254e8b2#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten](https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten-a-df84d61c-d982-47c0-a5ba-4db5f421338d#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss)
+### zdf
 
-* [https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots](https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss)
-### fuest
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+* [https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte](https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte-a-ec01282f-ac4f-47b4-ba83-f3d489e4d662#ref=rss)
+### zwei
 
-* [https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots](https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss)
-### instagram
+* [https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer](https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer-a-39a5f9e8-d727-411e-b02c-061cd92fff72#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
+### ezb
 
-* [https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten](https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss)
-### whatsapp
+* [https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor](https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f#ref=rss)
+### neuen
 
-* [https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten](https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss)
-### facebook
+* [https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor](https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/microsoft-stoerung-microsoft-meldet-erneut-probleme-mit-onlinediensten](https://www.spiegel.de/netzwelt/web/microsoft-stoerung-microsoft-meldet-erneut-probleme-mit-onlinediensten-a-ab151c71-5713-4c7b-bfb9-9885f686d58d#ref=rss)
+### kommission
 
-* [https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten](https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss)
-### user
-
-* [https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten](https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss)
-### zahlreiche
-
-* [https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten](https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss)
-### störungen
-
-* [https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten](https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss)
-### merz
-
-* [https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben](https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss)
-### lädt
-
-* [https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben](https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss)
-* [https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto](https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss)
-### g20gipfel
-
-* [https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben](https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss)
-* [https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto](https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss)
-### wohnung
-
-* [https://www.spiegel.de/panorama/gesellschaft/umfrage-jeder-achte-befuerchtet-verlust-der-wohnung](https://www.spiegel.de/panorama/gesellschaft/umfrage-jeder-achte-befuerchtet-verlust-der-wohnung-a-ee2e11f3-ca02-4db5-b9df-eca5c3df71ae#ref=rss)
-### krankenkassen
-
-* [https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen](https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen-a-8382cd79-fe15-4723-a504-4a2137e84c60#ref=rss)
-### beiträge
-
-* [https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen](https://www.spiegel.de/wirtschaft/soziales/krankenkassen-4-6-millionen-versicherte-duerfen-sich-auf-niedrigere-beitraege-freuen-a-8382cd79-fe15-4723-a504-4a2137e84c60#ref=rss)
-### vleute
-
-* [https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd](https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd-a-a09231a2-aa8c-4764-822d-b12158ec2e06#ref=rss)
-### angriffe
-
-* [https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato](https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato-a-866ac269-f63f-4ce1-a104-d1613bb13299#ref=rss)
-### nato
-
-* [https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato](https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato-a-866ac269-f63f-4ce1-a104-d1613bb13299#ref=rss)
-### luxusresort
-
-* [https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto](https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss)
-### florida
-
-* [https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto](https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss)
-### kontakt
-
-* [https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht](https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht-a-22a91377-9ec1-4f56-a9bc-a504a5d47530#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission](https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission-a-986f70fb-d037-42b6-b218-3f759098face#ref=rss)
 ### ohne
 
-* [https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht](https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht-a-22a91377-9ec1-4f56-a9bc-a504a5d47530#ref=rss)
-### erklärung
+* [https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission](https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission-a-986f70fb-d037-42b6-b218-3f759098face#ref=rss)
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+### bekannt
 
-* [https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht](https://www.spiegel.de/familie/ghosting-unter-freunden-was-tun-wenn-der-kontakt-ohne-erklaerung-abbricht-a-22a91377-9ec1-4f56-a9bc-a504a5d47530#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission](https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission-a-986f70fb-d037-42b6-b218-3f759098face#ref=rss)
+* [https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das](https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss)
+### linke
+
+* [https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission](https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission-a-986f70fb-d037-42b6-b218-3f759098face#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten](https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten-a-557c978d-5c2a-4579-a6e0-859db32a477c#ref=rss)
+### g20gipfel
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+### miami
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+### merz
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+### kritisiert
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
+### wladimir
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+### putin
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+### sprechen
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+### russlands
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+### videoschalte
+
+* [https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin](https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+### berlin
+
+* [https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen](https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen-a-268d5294-2435-430d-b30f-8f913d9bbb09#ref=rss)
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+### straße
+
+* [https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen](https://www.spiegel.de/politik/berlin-mehrere-spd-bueros-angegriffen-a-268d5294-2435-430d-b30f-8f913d9bbb09#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten](https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten-a-557c978d-5c2a-4579-a6e0-859db32a477c#ref=rss)
+### 94
+
+* [https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten](https://www.spiegel.de/panorama/justiz/berlin-friedrichshain-grosseinsatz-der-polizei-soll-raeumung-der-rigaer-94-begleiten-a-557c978d-5c2a-4579-a6e0-859db32a477c#ref=rss)
+### nvidia
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus-a-2b3192d5-14cb-44ea-83da-b9d2ef210d1a#ref=rss)
+### wirtschaftsprüfer
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus-a-2b3192d5-14cb-44ea-83da-b9d2ef210d1a#ref=rss)
+### pwc
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus](https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus-a-2b3192d5-14cb-44ea-83da-b9d2ef210d1a#ref=rss)
+### donald
+
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fifa-streicht-umstrittenen-friedenspreis-immerhin-konsequent](https://www.spiegel.de/sport/fussball/fifa-streicht-umstrittenen-friedenspreis-immerhin-konsequent-a-80b7d8d4-0cc2-4079-8335-968ac78c51cd#ref=rss)
+### sagt
+
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten](https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss)
+### präsident
+
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+* [https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen](https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen-a-49c40b37-36dc-4abc-ab82-63c5ff213765#ref=rss)
+### bisher
+
+* [https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream](https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss)
+* [https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das](https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss)
+### tages
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### gipfelshow
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+### bundeswehr
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+### mustert
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+### vipjets
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets](https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb#ref=rss)
+### wahl
+
+* [https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus](https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus-a-d6796d23-0dd7-40c6-8c04-f1e9ff90b9b7#ref=rss)
+### ulrich
+
+* [https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus](https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus-a-d6796d23-0dd7-40c6-8c04-f1e9ff90b9b7#ref=rss)
+### siegmund
+
+* [https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus](https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus-a-d6796d23-0dd7-40c6-8c04-f1e9ff90b9b7#ref=rss)
+### französische
+
+* [https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus](https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus-a-d6796d23-0dd7-40c6-8c04-f1e9ff90b9b7#ref=rss)
+### partnerschaft
+
+* [https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus](https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus-a-d6796d23-0dd7-40c6-8c04-f1e9ff90b9b7#ref=rss)
+### legt
+
+* [https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus](https://www.spiegel.de/ausland/wahl-von-ulrich-siegmund-franzoesische-region-setzt-partnerschaft-mit-sachsen-anhalt-aus-a-d6796d23-0dd7-40c6-8c04-f1e9ff90b9b7#ref=rss)
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+### shamondavirus
+
+* [https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das](https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss)
+### studie
+
+* [https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das](https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das](https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss)
+### unter
+
+* [https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das](https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss)
+* [https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen](https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen-a-a25583d7-8f0f-49e9-a1bb-b58ecbec8e52#ref=rss)
+### afd
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+### konservative
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+### statt
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+### selbstkritik
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+### macht
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen](https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen-a-bc30ab5f-2655-4a7e-8e54-4c2eac781146#ref=rss)
+### dagegen
+
+* [https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik](https://www.spiegel.de/politik/afd-in-sachsen-anhalt-konservative-empoerung-statt-selbstkritik-a-9ecef875-a838-4591-957f-cfb9041dd5fd#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten](https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten-a-df84d61c-d982-47c0-a5ba-4db5f421338d#ref=rss)
+### serbiens
+
+* [https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte](https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte-a-716a171d-36d8-4789-a139-8672c4cb5293#ref=rss)
+### offenbar
+
+* [https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte](https://www.spiegel.de/ausland/belgrad-woher-kam-der-erste-funke-der-zu-serbiens-inferno-fuehrte-a-716a171d-36d8-4789-a139-8672c4cb5293#ref=rss)
+* [https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen](https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen-a-49c40b37-36dc-4abc-ab82-63c5ff213765#ref=rss)
+### akira
+
+* [https://www.spiegel.de/netzwelt/web/akira-ermittler-melden-erfolg-gegen-beruechtigte-cyber-erpresser](https://www.spiegel.de/netzwelt/web/akira-ermittler-melden-erfolg-gegen-beruechtigte-cyber-erpresser-a-65b826a9-851a-48d3-9b5b-0c6a7254e8b2#ref=rss)
+### münchen
+
+* [https://www.spiegel.de/panorama/gesellschaft/muenchen-vertraege-fuer-yad-vashem-bildungszentrum-sind-unterschrieben](https://www.spiegel.de/panorama/gesellschaft/muenchen-vertraege-fuer-yad-vashem-bildungszentrum-sind-unterschrieben-a-31b7fd4a-a78b-4af9-a8d5-6329c68f4fae#ref=rss)
+### wochen
+
+* [https://www.spiegel.de/netzwelt/web/microsoft-stoerung-microsoft-meldet-erneut-probleme-mit-onlinediensten](https://www.spiegel.de/netzwelt/web/microsoft-stoerung-microsoft-meldet-erneut-probleme-mit-onlinediensten-a-ab151c71-5713-4c7b-bfb9-9885f686d58d#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
+### kalifornien
+
+* [https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter](https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter-a-ada259e0-be4b-4864-a086-9d90b04582a5#ref=rss)
+### 609
+
+* [https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter](https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter-a-ada259e0-be4b-4864-a086-9d90b04582a5#ref=rss)
+### mohammed
+
+* [https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen](https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen-a-49c40b37-36dc-4abc-ab82-63c5ff213765#ref=rss)
+### chatami
+
+* [https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen](https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen-a-49c40b37-36dc-4abc-ab82-63c5ff213765#ref=rss)
+### anderen
+
+* [https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen](https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen-a-49c40b37-36dc-4abc-ab82-63c5ff213765#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss)
+### no
+
+* [https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen](https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen-a-a25583d7-8f0f-49e9-a1bb-b58ecbec8e52#ref=rss)
+### good
+
+* [https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen](https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen-a-a25583d7-8f0f-49e9-a1bb-b58ecbec8e52#ref=rss)
+### men
+
+* [https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen](https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen-a-a25583d7-8f0f-49e9-a1bb-b58ecbec8e52#ref=rss)
+### findet
+
+* [https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen](https://www.spiegel.de/kultur/kino/dramoedie-no-good-men-unter-welchen-umstaenden-kann-man-maennern-noch-trauen-a-a25583d7-8f0f-49e9-a1bb-b58ecbec8e52#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
+### corleone
+
+* [https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten](https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten-a-df84d61c-d982-47c0-a5ba-4db5f421338d#ref=rss)
+### friedhof
+
+* [https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten](https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten-a-df84d61c-d982-47c0-a5ba-4db5f421338d#ref=rss)
+### ziel
+
+* [https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten](https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten-a-df84d61c-d982-47c0-a5ba-4db5f421338d#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer](https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer-a-39a5f9e8-d727-411e-b02c-061cd92fff72#ref=rss)
+### christina
+
+* [https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten](https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss)
+### block
+
+* [https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten](https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss)
+### béla
+
+* [https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten](https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss)
+### anda
+
+* [https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten](https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss)
+### lange
+
+* [https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten](https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss)
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+### kinder
+
+* [https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten](https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen](https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen-a-bc30ab5f-2655-4a7e-8e54-4c2eac781146#ref=rss)
+### bsw
+
+* [https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen](https://www.spiegel.de/kultur/sachsen-anhalt-bsw-unterstuetzt-afd-antrag-zu-medienstaatsvertraegen-a-7415328c-df32-4e43-a850-992315c30b8c#ref=rss)
+### gewalt
+
+* [https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen](https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen-a-bc30ab5f-2655-4a7e-8e54-4c2eac781146#ref=rss)
+### schulen
+
+* [https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen](https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen-a-bc30ab5f-2655-4a7e-8e54-4c2eac781146#ref=rss)
+### brandenburger
+
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+### tor
+
+* [https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte](https://www.spiegel.de/kultur/musik/silvester-party-am-brandenburger-tor-ohne-das-zdf-aber-mit-dr-motte-a-712df185-1a2c-450a-961b-850d17183b79#ref=rss)
+### fragen
+
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### tag
+
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### pakistan
+
+* [https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer](https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer-a-39a5f9e8-d727-411e-b02c-061cd92fff72#ref=rss)
+### impfhelfer
+
+* [https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer](https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer-a-39a5f9e8-d727-411e-b02c-061cd92fff72#ref=rss)
+### omar
+
+* [https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss)
+### sy
+
+* [https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss)
+### paris
+
+* [https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss)
+### verurteilt
+
+* [https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss)
+### schauspieler
+
+* [https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec#ref=rss)
+* [https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte](https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte-a-ec01282f-ac4f-47b4-ba83-f3d489e4d662#ref=rss)
+### heilpraktiker
+
+* [https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte](https://www.spiegel.de/kultur/jonas-nay-wie-das-zdf-den-schauspieler-undercover-zum-heilpraktiker-fuer-psychotherapie-machte-a-ec01282f-ac4f-47b4-ba83-f3d489e4d662#ref=rss)
+### victoria
+
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
+### carl
+
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
+### dopingsperre
+
+* [https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert](https://www.spiegel.de/sport/wintersport/wintersport-victoria-carl-wird-bei-comeback-nach-dopingsperre-kritisiert-a-dec0a17f-8106-496d-9361-5411a725cefc#ref=rss)
 
