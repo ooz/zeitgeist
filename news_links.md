@@ -4,292 +4,282 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### jahren
-
-* [https://www.spiegel.de/panorama/braunschweig-anwohner-scheitern-mit-klage-gegen-betrieb-fuer-radioaktive-teile](https://www.spiegel.de/panorama/braunschweig-anwohner-scheitern-mit-klage-gegen-betrieb-fuer-radioaktive-teile-a-84623004-3603-4a21-ac07-a11c83ff5099#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms](https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms-a-f4c0a48b-e486-42aa-b4bc-eddb9714312e#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse](https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse-a-4faf7382-4b5e-4362-b327-6b1eef0d3070#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/ulfberht-schwerter-wer-schmiedete-vor-rund-1000-jahren-die-wunderwaffen](https://www.spiegel.de/wissenschaft/mensch/ulfberht-schwerter-wer-schmiedete-vor-rund-1000-jahren-die-wunderwaffen-a-9b5080a3-776b-4ff3-8da0-96e261995f98#ref=rss)
-* [https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia](https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia-a-93ec6b4c-e935-43da-9c77-40f396aeeb6b#ref=rss)
-### ich
-
-* [https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch](https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch-a-7d3ed7b9-2da0-4f54-ac30-77033ccf2efc#ref=rss)
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### manuela
-
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen](https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen-a-a71aa8f4-5978-4b4c-b561-9215a4212b0a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien](https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien-a-9ca697ec-f8fb-452f-971f-6ff0571fb431#ref=rss)
-### schwesig
-
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen](https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen-a-a71aa8f4-5978-4b4c-b561-9215a4212b0a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien](https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien-a-9ca697ec-f8fb-452f-971f-6ff0571fb431#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms](https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms-a-f4c0a48b-e486-42aa-b4bc-eddb9714312e#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere](https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere-a-ccb618de-524d-4b23-b1ad-f4f1488874d3#ref=rss)
-### bund
-
-* [https://www.spiegel.de/politik/deutschland/fregatte-f126-damen-werft-verklagt-bund-auf-knapp-2-3-milliarden-euro](https://www.spiegel.de/politik/deutschland/fregatte-f126-damen-werft-verklagt-bund-auf-knapp-2-3-milliarden-euro-a-a1b3deb0-1539-4918-bc3b-09acc96d623f#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/infrastruktur-ministerium-veroeffentlicht-liste-mit-projekten-aus-sondervermoegen](https://www.spiegel.de/wirtschaft/service/infrastruktur-ministerium-veroeffentlicht-liste-mit-projekten-aus-sondervermoegen-a-1b738b9d-ad85-4992-bafc-18d72748b81c#ref=rss)
-### frauen
-
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### zwei
-
-* [https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien](https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien-a-9ca697ec-f8fb-452f-971f-6ff0571fb431#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse](https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse-a-4faf7382-4b5e-4362-b327-6b1eef0d3070#ref=rss)
-* [https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia](https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia-a-93ec6b4c-e935-43da-9c77-40f396aeeb6b#ref=rss)
-### europa
-
-* [https://www.spiegel.de/wissenschaft/esa-mitglieder-treffen-sich-in-rom-europa-will-eigenstaendig-ins-all-fliegen](https://www.spiegel.de/wissenschaft/esa-mitglieder-treffen-sich-in-rom-europa-will-eigenstaendig-ins-all-fliegen-a-6bd7242a-b23c-48db-a843-c2b5d230a8c5#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/ulfberht-schwerter-wer-schmiedete-vor-rund-1000-jahren-die-wunderwaffen](https://www.spiegel.de/wissenschaft/mensch/ulfberht-schwerter-wer-schmiedete-vor-rund-1000-jahren-die-wunderwaffen-a-9b5080a3-776b-4ff3-8da0-96e261995f98#ref=rss)
-### all
-
-* [https://www.spiegel.de/wissenschaft/esa-mitglieder-treffen-sich-in-rom-europa-will-eigenstaendig-ins-all-fliegen](https://www.spiegel.de/wissenschaft/esa-mitglieder-treffen-sich-in-rom-europa-will-eigenstaendig-ins-all-fliegen-a-6bd7242a-b23c-48db-a843-c2b5d230a8c5#ref=rss)
-* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort-a-0995f0ee-38a3-4e99-ba00-0e0b459a8a74#ref=rss)
-### ende
-
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort-a-0995f0ee-38a3-4e99-ba00-0e0b459a8a74#ref=rss)
-### sehr
-
-* [https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms](https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms-a-f4c0a48b-e486-42aa-b4bc-eddb9714312e#ref=rss)
-* [https://www.spiegel.de/wissenschaft/mensch/ulfberht-schwerter-wer-schmiedete-vor-rund-1000-jahren-die-wunderwaffen](https://www.spiegel.de/wissenschaft/mensch/ulfberht-schwerter-wer-schmiedete-vor-rund-1000-jahren-die-wunderwaffen-a-9b5080a3-776b-4ff3-8da0-96e261995f98#ref=rss)
-* [https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia](https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia-a-93ec6b4c-e935-43da-9c77-40f396aeeb6b#ref=rss)
-### jerusalem
-
-* [https://www.spiegel.de/ausland/jerusalem-gadi-eisenkot-verurteilt-rassistische-gewalt-bei-protest-gegen-neue-regierung](https://www.spiegel.de/ausland/jerusalem-gadi-eisenkot-verurteilt-rassistische-gewalt-bei-protest-gegen-neue-regierung-a-6a57496e-9799-40c9-bcbd-643ca55f10db#ref=rss)
-### gadi
-
-* [https://www.spiegel.de/ausland/jerusalem-gadi-eisenkot-verurteilt-rassistische-gewalt-bei-protest-gegen-neue-regierung](https://www.spiegel.de/ausland/jerusalem-gadi-eisenkot-verurteilt-rassistische-gewalt-bei-protest-gegen-neue-regierung-a-6a57496e-9799-40c9-bcbd-643ca55f10db#ref=rss)
-### eisenkot
-
-* [https://www.spiegel.de/ausland/jerusalem-gadi-eisenkot-verurteilt-rassistische-gewalt-bei-protest-gegen-neue-regierung](https://www.spiegel.de/ausland/jerusalem-gadi-eisenkot-verurteilt-rassistische-gewalt-bei-protest-gegen-neue-regierung-a-6a57496e-9799-40c9-bcbd-643ca55f10db#ref=rss)
-### 2026
-
-* [https://www.spiegel.de/politik/weltverbesserung-acht-fortschritte-die-2026-im-medienrauschen-untergingen](https://www.spiegel.de/politik/weltverbesserung-acht-fortschritte-die-2026-im-medienrauschen-untergingen-a-7d42dbaa-a7d5-415e-aa73-f9a7eab6fdae#ref=rss)
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-### nikolaus
-
-* [https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich](https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich-a-cb74c71e-7315-4ab6-b0d2-6080441837ef#ref=rss)
-### regeln
-
-* [https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich](https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich-a-cb74c71e-7315-4ab6-b0d2-6080441837ef#ref=rss)
-### zahlen
-
-* [https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich](https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich-a-cb74c71e-7315-4ab6-b0d2-6080441837ef#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse](https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse-a-4faf7382-4b5e-4362-b327-6b1eef0d3070#ref=rss)
-### eigentlich
-
-* [https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich](https://www.spiegel.de/panorama/paderborn-geblitzter-nikolaus-stellt-sich-a-cb74c71e-7315-4ab6-b0d2-6080441837ef#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere](https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere-a-ccb618de-524d-4b23-b1ad-f4f1488874d3#ref=rss)
 ### menschen
 
-* [https://www.spiegel.de/panorama/braunschweig-anwohner-scheitern-mit-klage-gegen-betrieb-fuer-radioaktive-teile](https://www.spiegel.de/panorama/braunschweig-anwohner-scheitern-mit-klage-gegen-betrieb-fuer-radioaktive-teile-a-84623004-3603-4a21-ac07-a11c83ff5099#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse](https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse-a-4faf7382-4b5e-4362-b327-6b1eef0d3070#ref=rss)
-### unternehmen
+* [https://www.spiegel.de/wissenschaft/abnehmtabletten-eu-kommission-laesst-wirkstoff-orforglipron-zu](https://www.spiegel.de/wissenschaft/abnehmtabletten-eu-kommission-laesst-wirkstoff-orforglipron-zu-a-6b9d3671-7ceb-4435-8622-32e541e56281#ref=rss)
+* [https://www.spiegel.de/karriere/stimmung-am-arbeitsplatz-warum-viele-beschaeftigte-von-ihrem-arbeitgeber-enttaeuscht-sind](https://www.spiegel.de/karriere/stimmung-am-arbeitsplatz-warum-viele-beschaeftigte-von-ihrem-arbeitgeber-enttaeuscht-sind-a-60839ff5-578d-47de-826e-b13d5b1243a3#ref=rss)
+* [https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden](https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden-a-103be4fb-198e-4402-b1ef-d27370dc7dc7#ref=rss)
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+* [https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle](https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle-a-662a27e3-86bb-4ebf-8aad-bb3d180604a9#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt](https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt-a-28de4903-c875-4788-bf09-e0212e96c174#ref=rss)
+### afd
 
-* [https://www.spiegel.de/panorama/braunschweig-anwohner-scheitern-mit-klage-gegen-betrieb-fuer-radioaktive-teile](https://www.spiegel.de/panorama/braunschweig-anwohner-scheitern-mit-klage-gegen-betrieb-fuer-radioaktive-teile-a-84623004-3603-4a21-ac07-a11c83ff5099#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien](https://www.spiegel.de/politik/deutschland/spd-leitantrag-manuela-schwesig-will-unternehmen-zwei-jahre-von-berichtspflichten-befreien-a-9ca697ec-f8fb-452f-971f-6ff0571fb431#ref=rss)
-### milliarden
+* [https://www.spiegel.de/kultur/proteste-gegen-die-afd-ich-lasse-mir-von-denen-die-hoffnung-nicht-nehmen-kommentar](https://www.spiegel.de/kultur/proteste-gegen-die-afd-ich-lasse-mir-von-denen-die-hoffnung-nicht-nehmen-kommentar-a-1a07247f-464a-4e39-a24d-dd547d359428#ref=rss)
+* [https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot](https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot-a-518171e4-08a1-4ad3-ae89-4c599c5b6f0a#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen](https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen-a-a0b4785f-db02-49c6-bba6-009a2ad65cec#ref=rss)
+### usa
 
-* [https://www.spiegel.de/politik/deutschland/fregatte-f126-damen-werft-verklagt-bund-auf-knapp-2-3-milliarden-euro](https://www.spiegel.de/politik/deutschland/fregatte-f126-damen-werft-verklagt-bund-auf-knapp-2-3-milliarden-euro-a-a1b3deb0-1539-4918-bc3b-09acc96d623f#ref=rss)
-### künstliche
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+* [https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent](https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent-a-8c142975-f676-48e0-b79e-37b57a8b8ff1#ref=rss)
+* [https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte](https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte-a-67067265-4a6f-4580-9251-0b240e472ac2#ref=rss)
+### zwei
 
-* [https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch](https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch-a-7d3ed7b9-2da0-4f54-ac30-77033ccf2efc#ref=rss)
-### intelligenz
+* [https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-zwei-uno-soldaten](https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-zwei-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22#ref=rss)
+* [https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr](https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr-a-b5e2a005-194b-46c0-8a1d-898af29f4b55#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bundeswehr-haushaelter-stoppen-zwei-ruestungsprojekte-und-machen-pistorius-strengere-vorgaben](https://www.spiegel.de/politik/deutschland/bundeswehr-haushaelter-stoppen-zwei-ruestungsprojekte-und-machen-pistorius-strengere-vorgaben-a-d3a52cf9-d468-4bbe-8e5a-d802c9a751a3#ref=rss)
+### selbst
 
-* [https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch](https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch-a-7d3ed7b9-2da0-4f54-ac30-77033ccf2efc#ref=rss)
-### hansi
+* [https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln](https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/hammerhaie-sind-wohl-selbst-in-schutzgebieten-nicht-sicher](https://www.spiegel.de/wissenschaft/natur/hammerhaie-sind-wohl-selbst-in-schutzgebieten-nicht-sicher-a-aa457a14-125e-40a0-8dad-12367ca8ec86#ref=rss)
+* [https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent](https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent-a-8c142975-f676-48e0-b79e-37b57a8b8ff1#ref=rss)
+### söhnen
 
-* [https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch](https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch-a-7d3ed7b9-2da0-4f54-ac30-77033ccf2efc#ref=rss)
-### hinterseer
+* [https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne](https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne-a-94a05289-7829-4226-9e17-0d4166711942#ref=rss)
+### reiten
 
-* [https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch](https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch-a-7d3ed7b9-2da0-4f54-ac30-77033ccf2efc#ref=rss)
-### falsche
+* [https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch](https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch-a-e16fa89d-708c-40ef-bef2-c94b2a9ddf0c#ref=rss)
+* [https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun](https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun-a-25b69c72-2019-42b9-b202-5a2de4c46951#ref=rss)
+### hockey
 
-* [https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch](https://www.spiegel.de/panorama/leute/kuenstliche-intelligenz-hansi-hinterseer-klagt-ueber-falsche-ki-berichte-ich-kann-alle-beruhigen-ich-lebe-noch-a-7d3ed7b9-2da0-4f54-ac30-77033ccf2efc#ref=rss)
-### hubertus
-
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen](https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen-a-a71aa8f4-5978-4b4c-b561-9215a4212b0a#ref=rss)
-### heil
-
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen](https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen-a-a71aa8f4-5978-4b4c-b561-9215a4212b0a#ref=rss)
-### partner
-
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen](https://www.spiegel.de/politik/deutschland/manuela-schwesig-will-hubertus-heil-als-spd-co-vorsitzenden-vorschlagen-a-a71aa8f4-5978-4b4c-b561-9215a4212b0a#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere](https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere-a-ccb618de-524d-4b23-b1ad-f4f1488874d3#ref=rss)
-### viersen
-
-* [https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber](https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber-a-4dc44e94-b515-4d1f-a4ad-2490700c3928#ref=rss)
-### unbekannte
-
-* [https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber](https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber-a-4dc44e94-b515-4d1f-a4ad-2490700c3928#ref=rss)
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### beamten
-
-* [https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber](https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber-a-4dc44e94-b515-4d1f-a4ad-2490700c3928#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/waiblingen-bei-stuttgart-polizei-gibt-toedliche-schuesse-auf-autofahrer-ab](https://www.spiegel.de/panorama/justiz/waiblingen-bei-stuttgart-polizei-gibt-toedliche-schuesse-auf-autofahrer-ab-a-dbcc8a62-9485-44ac-811b-11001b74ca4d#ref=rss)
+* [https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch](https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch-a-e16fa89d-708c-40ef-bef2-c94b2a9ddf0c#ref=rss)
+* [https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun](https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun-a-25b69c72-2019-42b9-b202-5a2de4c46951#ref=rss)
 ### offenbar
 
-* [https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber](https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber-a-4dc44e94-b515-4d1f-a4ad-2490700c3928#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby](https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby-a-4279d542-51e6-4cee-9364-6c15ce09973e#ref=rss)
-### getötet
+* [https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-zwei-uno-soldaten](https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-zwei-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22#ref=rss)
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+* [https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle](https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle-a-662a27e3-86bb-4ebf-8aad-bb3d180604a9#ref=rss)
+### gericht
 
-* [https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber](https://www.spiegel.de/panorama/justiz/viersen-unbekannte-toeten-69-jaehrigen-firmeninhaber-a-4dc44e94-b515-4d1f-a4ad-2490700c3928#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/waiblingen-bei-stuttgart-polizei-gibt-toedliche-schuesse-auf-autofahrer-ab](https://www.spiegel.de/panorama/justiz/waiblingen-bei-stuttgart-polizei-gibt-toedliche-schuesse-auf-autofahrer-ab-a-dbcc8a62-9485-44ac-811b-11001b74ca4d#ref=rss)
-### verdienen
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter](https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter-a-e95008bc-b1eb-4bce-a3fe-61e6be9f54c9#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt](https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt-a-28de4903-c875-4788-bf09-e0212e96c174#ref=rss)
+### mehrere
 
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-### weniger
-
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-### männer
-
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-### deutlich
-
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere](https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere-a-ccb618de-524d-4b23-b1ad-f4f1488874d3#ref=rss)
-### leicht
-
-* [https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner](https://www.spiegel.de/wirtschaft/gender-pay-gap-frauen-verdienen-15-prozent-weniger-als-maenner-a-afd82d78-e40f-4e48-92d7-98f2f7fb5520#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere](https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere-a-ccb618de-524d-4b23-b1ad-f4f1488874d3#ref=rss)
-### everytime
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-### sandra
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-### hüller
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-### valeska
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-### grisebach
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-### besser
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-* [https://www.spiegel.de/effilee/guenstig-kochen-3-beilagen-die-besser-sind-als-jedes-hauptgericht](https://www.spiegel.de/effilee/guenstig-kochen-3-beilagen-die-besser-sind-als-jedes-hauptgericht-a-a1e52f89-75ed-4e2e-969a-815b98281c9f#ref=rss)
-### sieht
-
-* [https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen](https://www.spiegel.de/kultur/kino/oscar-shortlists-deutscher-beitrag-everytime-ist-raus-sandra-hueller-und-valeska-grisebach-duerfen-weiter-hoffen-a-87e53eb6-a1d0-4b5f-8784-151c72798b54#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/bundeswehr-generalinspekteur-carsten-breuer-fuerchtet-weitere-eskalationen-durch-russland](https://www.spiegel.de/politik/deutschland/bundeswehr-generalinspekteur-carsten-breuer-fuerchtet-weitere-eskalationen-durch-russland-a-af9d9412-5d63-4457-8fed-aca1242583de#ref=rss)
-### harry
-
-* [https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort](https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort-a-6ff1b371-c849-46d4-b80f-cc18ea255c7f#ref=rss)
-### meghan
-
-* [https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort](https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort-a-6ff1b371-c849-46d4-b80f-cc18ea255c7f#ref=rss)
-### veröffentlichen
-
-* [https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort](https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort-a-6ff1b371-c849-46d4-b80f-cc18ea255c7f#ref=rss)
-### familienfoto
-
-* [https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort](https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort-a-6ff1b371-c849-46d4-b80f-cc18ea255c7f#ref=rss)
-### sagen
-
-* [https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort](https://www.spiegel.de/panorama/leute/harry-und-meghan-veroeffentlichen-neues-familenfoto-was-sehen-prinz-archie-und-prinzessin-lilibet-denn-dort-a-6ff1b371-c849-46d4-b80f-cc18ea255c7f#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse](https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse-a-4faf7382-4b5e-4362-b327-6b1eef0d3070#ref=rss)
-### alicia
-
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### pointner
-
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### mannheim
-
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### werde
-
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### leiser
-
-* [https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser](https://www.spiegel.de/panorama/bedrohte-anwaeltin-alicia-pointner-in-mannheim-ich-werde-nicht-leiser-a-d8fa52b8-53e1-43d6-9165-fa6bfb502208#ref=rss)
-### malu
-
-* [https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms](https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms-a-f4c0a48b-e486-42aa-b4bc-eddb9714312e#ref=rss)
-### dreyer
-
-* [https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms](https://www.spiegel.de/politik/deutschland/malu-dreyer-spricht-ueber-ihr-leben-mit-ms-a-f4c0a48b-e486-42aa-b4bc-eddb9714312e#ref=rss)
-### sondervermögen
-
-* [https://www.spiegel.de/wirtschaft/service/infrastruktur-ministerium-veroeffentlicht-liste-mit-projekten-aus-sondervermoegen](https://www.spiegel.de/wirtschaft/service/infrastruktur-ministerium-veroeffentlicht-liste-mit-projekten-aus-sondervermoegen-a-1b738b9d-ad85-4992-bafc-18d72748b81c#ref=rss)
-### geld
-
-* [https://www.spiegel.de/wirtschaft/service/infrastruktur-ministerium-veroeffentlicht-liste-mit-projekten-aus-sondervermoegen](https://www.spiegel.de/wirtschaft/service/infrastruktur-ministerium-veroeffentlicht-liste-mit-projekten-aus-sondervermoegen-a-1b738b9d-ad85-4992-bafc-18d72748b81c#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere](https://www.spiegel.de/wirtschaft/service/gehalt-und-partnerschaft-wenn-ein-partner-deutlich-mehr-verdient-als-der-andere-a-ccb618de-524d-4b23-b1ad-f4f1488874d3#ref=rss)
+* [https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte](https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte-a-67067265-4a6f-4580-9251-0b240e472ac2#ref=rss)
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt](https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt-a-28de4903-c875-4788-bf09-e0212e96c174#ref=rss)
 ### sachsenanhalt
 
-* [https://www.spiegel.de/panorama/bildung/afd-regierung-in-sachsen-anhalt-der-allerletzte-weckruf-fuer-deutschlands-bildungspolitik](https://www.spiegel.de/panorama/bildung/afd-regierung-in-sachsen-anhalt-der-allerletzte-weckruf-fuer-deutschlands-bildungspolitik-a-ed7dc2c9-d4a8-470f-96e0-46f228253981#ref=rss)
-### deutschlands
+* [https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot](https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot-a-518171e4-08a1-4ad3-ae89-4c599c5b6f0a#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen](https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen-a-a0b4785f-db02-49c6-bba6-009a2ad65cec#ref=rss)
+### medikamente
 
-* [https://www.spiegel.de/panorama/bildung/afd-regierung-in-sachsen-anhalt-der-allerletzte-weckruf-fuer-deutschlands-bildungspolitik](https://www.spiegel.de/panorama/bildung/afd-regierung-in-sachsen-anhalt-der-allerletzte-weckruf-fuer-deutschlands-bildungspolitik-a-ed7dc2c9-d4a8-470f-96e0-46f228253981#ref=rss)
-### a24
+* [https://www.spiegel.de/wirtschaft/medikamente-eu-kommission-geht-gegen-deutsches-rabattverbot-vor](https://www.spiegel.de/wirtschaft/medikamente-eu-kommission-geht-gegen-deutsches-rabattverbot-vor-a-e811ae44-902d-4fc0-8daa-19f6a916f5a3#ref=rss)
+* [https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle](https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle-a-662a27e3-86bb-4ebf-8aad-bb3d180604a9#ref=rss)
+### norwegen
 
-* [https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse](https://www.spiegel.de/mobilitaet/bus-bahn/flixbus-unfall-auf-a24-so-sicher-sind-fernbusse-a-4faf7382-4b5e-4362-b327-6b1eef0d3070#ref=rss)
-### mann
+* [https://www.spiegel.de/panorama/bildung/norwegen-geschlechterquote-fuer-bestimmte-studiengaenge-kommt](https://www.spiegel.de/panorama/bildung/norwegen-geschlechterquote-fuer-bestimmte-studiengaenge-kommt-a-adb93caa-7b67-41a3-a947-5759eb6a53a3#ref=rss)
+### bestimmte
 
-* [https://www.spiegel.de/panorama/justiz/waiblingen-bei-stuttgart-polizei-gibt-toedliche-schuesse-auf-autofahrer-ab](https://www.spiegel.de/panorama/justiz/waiblingen-bei-stuttgart-polizei-gibt-toedliche-schuesse-auf-autofahrer-ab-a-dbcc8a62-9485-44ac-811b-11001b74ca4d#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby](https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby-a-4279d542-51e6-4cee-9364-6c15ce09973e#ref=rss)
-### julia
+* [https://www.spiegel.de/panorama/bildung/norwegen-geschlechterquote-fuer-bestimmte-studiengaenge-kommt](https://www.spiegel.de/panorama/bildung/norwegen-geschlechterquote-fuer-bestimmte-studiengaenge-kommt-a-adb93caa-7b67-41a3-a947-5759eb6a53a3#ref=rss)
+### formel
 
-* [https://www.spiegel.de/sport/handball/handball-julia-maidhof-macht-kuendigung-wegen-schwangerschaft-oeffentlich](https://www.spiegel.de/sport/handball/handball-julia-maidhof-macht-kuendigung-wegen-schwangerschaft-oeffentlich-a-6dd04af3-8ed0-4633-b1a0-ea9f7ceedb31#ref=rss)
-### maidhof
+* [https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten](https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten-a-ea927094-7f92-4431-8ab8-56c6cc33c0f3#ref=rss)
+### 1
 
-* [https://www.spiegel.de/sport/handball/handball-julia-maidhof-macht-kuendigung-wegen-schwangerschaft-oeffentlich](https://www.spiegel.de/sport/handball/handball-julia-maidhof-macht-kuendigung-wegen-schwangerschaft-oeffentlich-a-6dd04af3-8ed0-4633-b1a0-ea9f7ceedb31#ref=rss)
-### robert
+* [https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten](https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten-a-ea927094-7f92-4431-8ab8-56c6cc33c0f3#ref=rss)
+### rtl
 
-* [https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen](https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen-a-5cf92af5-d8e0-4357-bd96-88d25925a1e7#ref=rss)
-### downey
+* [https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten](https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten-a-ea927094-7f92-4431-8ab8-56c6cc33c0f3#ref=rss)
+### mehr
 
-* [https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen](https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen-a-5cf92af5-d8e0-4357-bd96-88d25925a1e7#ref=rss)
-### jr
+* [https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten](https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten-a-ea927094-7f92-4431-8ab8-56c6cc33c0f3#ref=rss)
+* [https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle](https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle-a-662a27e3-86bb-4ebf-8aad-bb3d180604a9#ref=rss)
+### russland
 
-* [https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen](https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen-a-5cf92af5-d8e0-4357-bd96-88d25925a1e7#ref=rss)
-### stern
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus](https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus-a-159bd86d-4820-43ff-8b4a-cf82eaa0ef4c#ref=rss)
+### ukraine
 
-* [https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen](https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen-a-5cf92af5-d8e0-4357-bd96-88d25925a1e7#ref=rss)
-### walk
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus](https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus-a-159bd86d-4820-43ff-8b4a-cf82eaa0ef4c#ref=rss)
+### tausende
 
-* [https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen](https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen-a-5cf92af5-d8e0-4357-bd96-88d25925a1e7#ref=rss)
-### of
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus](https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus-a-159bd86d-4820-43ff-8b4a-cf82eaa0ef4c#ref=rss)
+### spiegelkorrespondent
 
-* [https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen](https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen-a-5cf92af5-d8e0-4357-bd96-88d25925a1e7#ref=rss)
-### fame
+* [https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus](https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus-a-159bd86d-4820-43ff-8b4a-cf82eaa0ef4c#ref=rss)
+* [https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot](https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot-a-518171e4-08a1-4ad3-ae89-4c599c5b6f0a#ref=rss)
+### großstadtrevier
 
-* [https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen](https://www.spiegel.de/panorama/leute/robert-downey-jr-weiht-stern-auf-dem-walk-of-fame-ein-mit-liegestuetzen-a-5cf92af5-d8e0-4357-bd96-88d25925a1e7#ref=rss)
+* [https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie](https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie-a-e30e6d9c-3452-4a2d-a59d-ed05c6693c1f#ref=rss)
+### maria
+
+* [https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie](https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie-a-e30e6d9c-3452-4a2d-a59d-ed05c6693c1f#ref=rss)
+### ketikidou
+
+* [https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie](https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie-a-e30e6d9c-3452-4a2d-a59d-ed05c6693c1f#ref=rss)
+### zukunft
+
+* [https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie](https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie-a-e30e6d9c-3452-4a2d-a59d-ed05c6693c1f#ref=rss)
+* [https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch](https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch-a-e16fa89d-708c-40ef-bef2-c94b2a9ddf0c#ref=rss)
+### konrad
+
+* [https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln](https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss)
+### adenauer
+
+* [https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln](https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss)
+### krippenfigur
+
+* [https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln](https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss)
+### basilika
+
+* [https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln](https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss)
+### sankt
+
+* [https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln](https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss)
+### aposteln
+
+* [https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln](https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss)
+### ich
+
+* [https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne](https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne-a-94a05289-7829-4226-9e17-0d4166711942#ref=rss)
+* [https://www.spiegel.de/kultur/proteste-gegen-die-afd-ich-lasse-mir-von-denen-die-hoffnung-nicht-nehmen-kommentar](https://www.spiegel.de/kultur/proteste-gegen-die-afd-ich-lasse-mir-von-denen-die-hoffnung-nicht-nehmen-kommentar-a-1a07247f-464a-4e39-a24d-dd547d359428#ref=rss)
+### positives
+
+* [https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne](https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne-a-94a05289-7829-4226-9e17-0d4166711942#ref=rss)
+### bild
+
+* [https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne](https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne-a-94a05289-7829-4226-9e17-0d4166711942#ref=rss)
 ### donald
 
-* [https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort](https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort-a-0995f0ee-38a3-4e99-ba00-0e0b459a8a74#ref=rss)
-### florida
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+### trump
 
-* [https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby](https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby-a-4279d542-51e6-4cee-9364-6c15ce09973e#ref=rss)
-### waschbär
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+### xi
 
-* [https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby](https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby-a-4279d542-51e6-4cee-9364-6c15ce09973e#ref=rss)
-### separatisten
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+### jinping
 
-* [https://www.spiegel.de/ausland/pakistan-elf-tote-bei-angriff-von-separatisten-in-belutschistan](https://www.spiegel.de/ausland/pakistan-elf-tote-bei-angriff-von-separatisten-in-belutschistan-a-2b6fbde6-b463-4d16-b52a-43176c047267#ref=rss)
-### belutschistan
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+### versteht
 
-* [https://www.spiegel.de/ausland/pakistan-elf-tote-bei-angriff-von-separatisten-in-belutschistan](https://www.spiegel.de/ausland/pakistan-elf-tote-bei-angriff-von-separatisten-in-belutschistan-a-2b6fbde6-b463-4d16-b52a-43176c047267#ref=rss)
-### imane
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+### oft
 
-* [https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia](https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia-a-93ec6b4c-e935-43da-9c77-40f396aeeb6b#ref=rss)
-### khelif
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+* [https://www.spiegel.de/karriere/stimmung-am-arbeitsplatz-warum-viele-beschaeftigte-von-ihrem-arbeitgeber-enttaeuscht-sind](https://www.spiegel.de/karriere/stimmung-am-arbeitsplatz-warum-viele-beschaeftigte-von-ihrem-arbeitgeber-enttaeuscht-sind-a-60839ff5-578d-47de-826e-b13d5b1243a3#ref=rss)
+### getroffen
 
-* [https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia](https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia-a-93ec6b4c-e935-43da-9c77-40f396aeeb6b#ref=rss)
-### olympia
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+* [https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-zwei-uno-soldaten](https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-zwei-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22#ref=rss)
+### andere
 
-* [https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia](https://www.spiegel.de/sport/boxen/boxen-imane-khelif-feiert-comeback-nach-geschlechterdebatte-bei-olympia-a-93ec6b4c-e935-43da-9c77-40f396aeeb6b#ref=rss)
+* [https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht](https://www.spiegel.de/ausland/usa-und-china-was-donald-trump-an-xi-jinping-nicht-versteht-a-9835352d-c36a-4e7a-bad5-2c25050d5404#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bundeswehr-haushaelter-stoppen-zwei-ruestungsprojekte-und-machen-pistorius-strengere-vorgaben](https://www.spiegel.de/politik/deutschland/bundeswehr-haushaelter-stoppen-zwei-ruestungsprojekte-und-machen-pistorius-strengere-vorgaben-a-d3a52cf9-d468-4bbe-8e5a-d802c9a751a3#ref=rss)
+### immunität
+
+* [https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler](https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler-a-715e8f8a-d866-4dde-a2d1-f678531c48f8#ref=rss)
+### angelika
+
+* [https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler](https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler-a-715e8f8a-d866-4dde-a2d1-f678531c48f8#ref=rss)
+### niebler
+
+* [https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler](https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler-a-715e8f8a-d866-4dde-a2d1-f678531c48f8#ref=rss)
+### erste
+
+* [https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler](https://www.spiegel.de/politik/deutschland/eu-ermittler-beantragen-erneut-aufhebung-der-immunitaet-von-csu-vize-angelika-niebler-a-715e8f8a-d866-4dde-a2d1-f678531c48f8#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen](https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen-a-a0b4785f-db02-49c6-bba6-009a2ad65cec#ref=rss)
+### banksyfälschungen
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-hubertus-heil-banksy-faelschungen](https://www.spiegel.de/politik/deutschland/news-des-tages-hubertus-heil-banksy-faelschungen-a-89392767-baab-4edd-ab81-7163cb2c0ba5#ref=rss)
+### digital
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-hubertus-heil-banksy-faelschungen](https://www.spiegel.de/politik/deutschland/news-des-tages-hubertus-heil-banksy-faelschungen-a-89392767-baab-4edd-ab81-7163cb2c0ba5#ref=rss)
+* [https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr](https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr-a-b5e2a005-194b-46c0-8a1d-898af29f4b55#ref=rss)
+### viele
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-hubertus-heil-banksy-faelschungen](https://www.spiegel.de/politik/deutschland/news-des-tages-hubertus-heil-banksy-faelschungen-a-89392767-baab-4edd-ab81-7163cb2c0ba5#ref=rss)
+* [https://www.spiegel.de/karriere/stimmung-am-arbeitsplatz-warum-viele-beschaeftigte-von-ihrem-arbeitgeber-enttaeuscht-sind](https://www.spiegel.de/karriere/stimmung-am-arbeitsplatz-warum-viele-beschaeftigte-von-ihrem-arbeitgeber-enttaeuscht-sind-a-60839ff5-578d-47de-826e-b13d5b1243a3#ref=rss)
+### schlecht
+
+* [https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch](https://www.spiegel.de/sport/olympia/drohendes-olympia-aus-fuer-reiten-und-hockey-die-sommerspiele-machen-sich-frisch-sich-frisch-a-e16fa89d-708c-40ef-bef2-c94b2a9ddf0c#ref=rss)
+### jan
+
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter](https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter-a-e95008bc-b1eb-4bce-a3fe-61e6be9f54c9#ref=rss)
+### böhmermann
+
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter](https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter-a-e95008bc-b1eb-4bce-a3fe-61e6be9f54c9#ref=rss)
+### zdf
+
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter](https://www.spiegel.de/kultur/tv/jan-boehmermann-und-zdf-gewinnen-vor-gericht-gegen-polizeigewerkschafter-a-e95008bc-b1eb-4bce-a3fe-61e6be9f54c9#ref=rss)
+### eukommission
+
+* [https://www.spiegel.de/wissenschaft/abnehmtabletten-eu-kommission-laesst-wirkstoff-orforglipron-zu](https://www.spiegel.de/wissenschaft/abnehmtabletten-eu-kommission-laesst-wirkstoff-orforglipron-zu-a-6b9d3671-7ceb-4435-8622-32e541e56281#ref=rss)
+* [https://www.spiegel.de/wirtschaft/medikamente-eu-kommission-geht-gegen-deutsches-rabattverbot-vor](https://www.spiegel.de/wirtschaft/medikamente-eu-kommission-geht-gegen-deutsches-rabattverbot-vor-a-e811ae44-902d-4fc0-8daa-19f6a916f5a3#ref=rss)
+### indien
+
+* [https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone](https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42#ref=rss)
+### pauline
+
+* [https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm](https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm-a-933e30c5-6102-4548-ac21-c14161911dcf#ref=rss)
+### hanson
+
+* [https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm](https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm-a-933e30c5-6102-4548-ac21-c14161911dcf#ref=rss)
+### rentier
+
+* [https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm](https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm-a-933e30c5-6102-4548-ac21-c14161911dcf#ref=rss)
+### trinken
+
+* [https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm](https://www.spiegel.de/panorama/australien-rechtspopulistin-pauline-hanson-laesst-rentier-guinness-trinken-und-erntet-shitstorm-a-933e30c5-6102-4548-ac21-c14161911dcf#ref=rss)
+### studium
+
+* [https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent](https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent-a-8c142975-f676-48e0-b79e-37b57a8b8ff1#ref=rss)
+### antworten
+
+* [https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent](https://www.spiegel.de/start/usa-programmierer-schafft-studium-die-arbeit-machte-ein-ki-agent-a-8c142975-f676-48e0-b79e-37b57a8b8ff1#ref=rss)
+* [https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun](https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun-a-25b69c72-2019-42b9-b202-5a2de4c46951#ref=rss)
+### marcuwe
+
+* [https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr](https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr-a-b5e2a005-194b-46c0-8a1d-898af29f4b55#ref=rss)
+### kling
+
+* [https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr](https://www.spiegel.de/panorama/leute/marc-uwe-kling-autor-sperrt-sein-handy-in-tresor-mit-zeitschaltuhr-a-b5e2a005-194b-46c0-8a1d-898af29f4b55#ref=rss)
+### deutschen
+
+* [https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun](https://www.spiegel.de/sport/olympia/olympia-den-deutschen-medaillengaranten-reiten-und-hockey-droht-das-aus-und-nun-a-25b69c72-2019-42b9-b202-5a2de4c46951#ref=rss)
+### haushaltssperre
+
+* [https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot](https://www.spiegel.de/politik/sachsen-anhalt-haushaltssperre-bringt-frauenhaeuser-in-existenznot-a-518171e4-08a1-4ad3-ae89-4c599c5b6f0a#ref=rss)
+### medienstaatsverträge
+
+* [https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen](https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen-a-a0b4785f-db02-49c6-bba6-009a2ad65cec#ref=rss)
+### mdr
+
+* [https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen](https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen-a-a0b4785f-db02-49c6-bba6-009a2ad65cec#ref=rss)
+### zerschlagen
+
+* [https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen](https://www.spiegel.de/politik/deutschland/medienstaatsvertraege-in-sachsen-anhalt-kann-die-afd-den-mdr-zerschlagen-a-a0b4785f-db02-49c6-bba6-009a2ad65cec#ref=rss)
+### schwarzwald
+
+* [https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden](https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden-a-103be4fb-198e-4402-b1ef-d27370dc7dc7#ref=rss)
+### hornisgrindewolf
+
+* [https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden](https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden-a-103be4fb-198e-4402-b1ef-d27370dc7dc7#ref=rss)
+### tier
+
+* [https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden](https://www.spiegel.de/panorama/schwarzwald-hornisgrinde-wolf-soll-abgeschossen-werden-a-103be4fb-198e-4402-b1ef-d27370dc7dc7#ref=rss)
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+### kenia
+
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+### verzehr
+
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+### flusspferdfleisch
+
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+### gestorben
+
+* [https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben](https://www.spiegel.de/panorama/kenia-fuenf-menschen-nach-verzehr-von-infiziertem-flusspferdfleisch-gestorben-a-edc222eb-d256-420d-bf14-edff7b44accc#ref=rss)
+### verlangen
+
+* [https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle](https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle-a-662a27e3-86bb-4ebf-8aad-bb3d180604a9#ref=rss)
+### alkohol
+
+* [https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle](https://www.spiegel.de/gesundheit/ein-weg-aus-der-falle-a-662a27e3-86bb-4ebf-8aad-bb3d180604a9#ref=rss)
+### 20jähriger
+
+* [https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt](https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt-a-28de4903-c875-4788-bf09-e0212e96c174#ref=rss)
+### verurteilt
+
+* [https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt](https://www.spiegel.de/panorama/justiz/aachen-angriff-in-ice-bei-siegburg-20-jaehriger-zu-acht-jahren-jugendhaft-verurteilt-a-28de4903-c875-4788-bf09-e0212e96c174#ref=rss)
 
