@@ -4,302 +4,352 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### fc
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech](https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss)
-* [https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2](https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2-a-7aef7a5e-be80-46b8-b8b8-ac23468e8e68#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen](https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/pflege-zahl-der-pflegebeduerftigen-in-deutschland-deutlich-gestiegen](https://www.spiegel.de/wirtschaft/soziales/pflege-zahl-der-pflegebeduerftigen-in-deutschland-deutlich-gestiegen-a-f9dab764-b114-4a70-9446-718763263542#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss)
-* [https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich](https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss)
-### polizei
-
-* [https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz](https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz-a-11e74b0b-98ba-4ed0-afac-64fba5ad5b65#ref=rss)
-* [https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen](https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen-a-c16cf44a-6888-4db7-9203-239410c7633c#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen](https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen-a-68fc8b47-d86f-4ba2-a35a-234f8197b96b#ref=rss)
-### selbst
-
-* [https://www.spiegel.de/panorama/justiz/karlsfeld-feuerwehr-befreit-schueler-nachts-aus-geschlossenem-hallenbad](https://www.spiegel.de/panorama/justiz/karlsfeld-feuerwehr-befreit-schueler-nachts-aus-geschlossenem-hallenbad-a-d6274f09-84ae-4fe5-a1b6-305dbf480529#ref=rss)
-* [https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben](https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc#ref=rss)
-* [https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier](https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier-a-82216e8f-a422-4e8a-b405-4a0d059209c7#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss)
-### bayern
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech](https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss)
-* [https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2](https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2-a-7aef7a5e-be80-46b8-b8b8-ac23468e8e68#ref=rss)
-### ukraine
-
-* [https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen](https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen-a-f9517751-8922-4993-a908-c1ba46101d4d#ref=rss)
-* [https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt](https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss)
-### zehnjährigen
-
-* [https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz](https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz-a-11e74b0b-98ba-4ed0-afac-64fba5ad5b65#ref=rss)
-* [https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen](https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen-a-c16cf44a-6888-4db7-9203-239410c7633c#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise](https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise-a-5a47db99-a0ed-428a-b078-4fff85967b75#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/pflege-zahl-der-pflegebeduerftigen-in-deutschland-deutlich-gestiegen](https://www.spiegel.de/wirtschaft/soziales/pflege-zahl-der-pflegebeduerftigen-in-deutschland-deutlich-gestiegen-a-f9dab764-b114-4a70-9446-718763263542#ref=rss)
-### jahre
-
-* [https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes](https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes-a-6963ebbd-08c5-4677-9019-72fe61e5bd1b#ref=rss)
-* [https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren](https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss)
-* [https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich](https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss)
-### haft
-
-* [https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes](https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes-a-6963ebbd-08c5-4677-9019-72fe61e5bd1b#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a#ref=rss)
-### gesetz
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos](https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein](https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss)
-### pro
-
-* [https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent](https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent-a-7788c5a8-e4cc-4bdc-ae7f-064fbb545055#ref=rss)
-### markus
-
-* [https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war](https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war-a-20e4da22-be86-4534-966a-00bb916b6f37#ref=rss)
-### lanz
-
-* [https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war](https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war-a-20e4da22-be86-4534-966a-00bb916b6f37#ref=rss)
-### häufigsten
-
-* [https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war](https://www.spiegel.de/kultur/tv/zdf-talkshow-markus-lanz-wer-2026-am-haeufigsten-zu-gast-war-a-20e4da22-be86-4534-966a-00bb916b6f37#ref=rss)
-### feuerwehr
-
-* [https://www.spiegel.de/panorama/justiz/karlsfeld-feuerwehr-befreit-schueler-nachts-aus-geschlossenem-hallenbad](https://www.spiegel.de/panorama/justiz/karlsfeld-feuerwehr-befreit-schueler-nachts-aus-geschlossenem-hallenbad-a-d6274f09-84ae-4fe5-a1b6-305dbf480529#ref=rss)
-### hallenbad
-
-* [https://www.spiegel.de/panorama/justiz/karlsfeld-feuerwehr-befreit-schueler-nachts-aus-geschlossenem-hallenbad](https://www.spiegel.de/panorama/justiz/karlsfeld-feuerwehr-befreit-schueler-nachts-aus-geschlossenem-hallenbad-a-d6274f09-84ae-4fe5-a1b6-305dbf480529#ref=rss)
-### andere
-
-* [https://www.spiegel.de/wissenschaft/medizin/spinal-tap-phaenomen-forscher-widerlegen-fluch-auf-heavy-metal-schlagzeugern](https://www.spiegel.de/wissenschaft/medizin/spinal-tap-phaenomen-forscher-widerlegen-fluch-auf-heavy-metal-schlagzeugern-a-b6375d47-788e-42db-8048-b0b58e7fef8d#ref=rss)
-### robert
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech](https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss)
-### lewandowski
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech](https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss)
-### bringt
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech](https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss)
-* [https://www.spiegel.de/ausland/antonio-guterres-uno-generalsekretaer-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel](https://www.spiegel.de/ausland/antonio-guterres-uno-generalsekretaer-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel-a-b3c51e9a-6b91-45d9-a109-2992386fd3be#ref=rss)
-### münchen
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech](https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss)
-* [https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2](https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2-a-7aef7a5e-be80-46b8-b8b8-ac23468e8e68#ref=rss)
-### gut
-
-* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech](https://www.spiegel.de/sport/fussball/fussball-bundesliga-robert-lewandowski-bringt-sich-als-kane-vertreter-beim-fc-bayern-muenchen-ins-gespraech-a-c14d8b88-7ef4-46d6-ade1-115c73664ab9#ref=rss)
-* [https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent](https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent-a-7788c5a8-e4cc-4bdc-ae7f-064fbb545055#ref=rss)
-### philippinen
-
-* [https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben](https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc#ref=rss)
-### vizepräsidentin
-
-* [https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben](https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc#ref=rss)
-### duterte
-
-* [https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben](https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc#ref=rss)
-### senat
-
-* [https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben](https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos](https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss)
-### 2028
-
-* [https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben](https://www.spiegel.de/ausland/philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben-a-f8ee2568-e54d-492e-9fca-1d1ccec3dddc#ref=rss)
-* [https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen](https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen-a-f9517751-8922-4993-a908-c1ba46101d4d#ref=rss)
-### dune
-
-* [https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen](https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen-a-1772338c-dff9-45ff-a315-a97a44c6fb00#ref=rss)
-### 3
-
-* [https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen](https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen-a-1772338c-dff9-45ff-a315-a97a44c6fb00#ref=rss)
-### timothée
-
-* [https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen](https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen-a-1772338c-dff9-45ff-a315-a97a44c6fb00#ref=rss)
-### chalamet
-
-* [https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen](https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen-a-1772338c-dff9-45ff-a315-a97a44c6fb00#ref=rss)
-### abschluss
-
-* [https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen](https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen-a-1772338c-dff9-45ff-a315-a97a44c6fb00#ref=rss)
-* [https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen](https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen-a-f9517751-8922-4993-a908-c1ba46101d4d#ref=rss)
-### großen
-
-* [https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen](https://www.spiegel.de/kultur/dune-3-mit-timothee-chalamet-naeher-ist-das-actionkino-den-graeueln-echter-kriege-noch-nicht-gekommen-a-1772338c-dff9-45ff-a315-a97a44c6fb00#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen](https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen-a-68fc8b47-d86f-4ba2-a35a-234f8197b96b#ref=rss)
-### mieter
-
-* [https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen](https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss)
-### schützen
-
-* [https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen](https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss)
-* [https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier](https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier-a-82216e8f-a422-4e8a-b405-4a0d059209c7#ref=rss)
-### koalition
-
-* [https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen](https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss)
-### eu
-
-* [https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen](https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen-a-f9517751-8922-4993-a908-c1ba46101d4d#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos](https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss)
-### beitrittsverhandlungen
-
-* [https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen](https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen-a-f9517751-8922-4993-a908-c1ba46101d4d#ref=rss)
-### vermisst
-
-* [https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz](https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz-a-11e74b0b-98ba-4ed0-afac-64fba5ad5b65#ref=rss)
-* [https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen](https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen-a-c16cf44a-6888-4db7-9203-239410c7633c#ref=rss)
-### hubschrauber
-
-* [https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz](https://www.spiegel.de/panorama/polizei-findet-verschwundenen-zehnjaehrigen-nach-grosseinsatz-a-11e74b0b-98ba-4ed0-afac-64fba5ad5b65#ref=rss)
-* [https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen](https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen-a-c16cf44a-6888-4db7-9203-239410c7633c#ref=rss)
-### fentanyl
-
-* [https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise](https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise-a-5a47db99-a0ed-428a-b078-4fff85967b75#ref=rss)
-### warnt
-
-* [https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise](https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise-a-5a47db99-a0ed-428a-b078-4fff85967b75#ref=rss)
-* [https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt](https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss)
-### drogen
-
-* [https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise](https://www.spiegel.de/politik/deutschland/fentanyl-carsten-linnemann-warnt-vor-krise-a-5a47db99-a0ed-428a-b078-4fff85967b75#ref=rss)
-* [https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes](https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes-a-6963ebbd-08c5-4677-9019-72fe61e5bd1b#ref=rss)
-### betreiber
-
-* [https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes](https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes-a-6963ebbd-08c5-4677-9019-72fe61e5bd1b#ref=rss)
-### fast
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar](https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804#ref=rss)
-* [https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren](https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss)
-### legt
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar](https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein](https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss)
 ### andreas
 
-* [https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a#ref=rss)
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung](https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung-a-b1257715-2645-44ec-bd34-529ad4e0b807#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch](https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399#ref=rss)
 ### scheuer
 
-* [https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a#ref=rss)
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung](https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung-a-b1257715-2645-44ec-bd34-529ad4e0b807#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch](https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+* [https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen](https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen-a-2c26407f-414a-49db-b4b3-e4aa6fa4bb9b#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen](https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen-a-f16dd1aa-1eec-4736-9854-237d5fdfdd4c#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher](https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher-a-ac9d8abc-ac39-4a90-aa06-77c5f4ccc771#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal](https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0#ref=rss)
+### falschaussage
+
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+### deutschland
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal](https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0#ref=rss)
+### fünf
+
+* [https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen](https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen-a-f16dd1aa-1eec-4736-9854-237d5fdfdd4c#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin](https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin-a-e35f3c3e-5191-4035-b983-c367264f3cbc#ref=rss)
+* [https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg](https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg-a-a950d2c2-fa13-4ebb-a402-62ce3a3bb1e6#ref=rss)
+### mehr
+
+* [https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos](https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos-a-26f92ca2-8e85-4dda-8951-a03dd3aaf97b#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin](https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin-a-e35f3c3e-5191-4035-b983-c367264f3cbc#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken](https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced#ref=rss)
+### repräsentantenhaus
+
+* [https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos](https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos-a-26f92ca2-8e85-4dda-8951-a03dd3aaf97b#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto](https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss)
+### gericht
+
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin](https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin-a-e35f3c3e-5191-4035-b983-c367264f3cbc#ref=rss)
+* [https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg](https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg-a-a950d2c2-fa13-4ebb-a402-62ce3a3bb1e6#ref=rss)
 ### verurteilt
 
-* [https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a#ref=rss)
-### union
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung](https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung-a-b1257715-2645-44ec-bd34-529ad4e0b807#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt-a-10fb4776-0e0a-4fd9-b521-c4fa97c87ed7#ref=rss)
+### monate
 
-* [https://www.spiegel.de/politik/union-fordert-kuenftige-spd-fuehrung-zur-kompromissbereitschaft-auf](https://www.spiegel.de/politik/union-fordert-kuenftige-spd-fuehrung-zur-kompromissbereitschaft-auf-a-be8525ca-d73e-4490-a56d-66f25ad28079#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss)
-### remscheid
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher](https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher-a-ac9d8abc-ac39-4a90-aa06-77c5f4ccc771#ref=rss)
+### offenbar
 
-* [https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen](https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen-a-c16cf44a-6888-4db7-9203-239410c7633c#ref=rss)
-### zuletzt
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty-a-0c2b61dd-b717-4051-a711-348ccf4e7f77#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-ex-geliebte-soll-offenbar-angeklagt-werden](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-ex-geliebte-soll-offenbar-angeklagt-werden-a-1fe8bdc1-e3c6-412f-814f-78b69be240ce#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training-a-5c6e4e0f-5e9d-494d-b846-5e638f7eef9d#ref=rss)
+### mautprozess
 
-* [https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen](https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen-a-c16cf44a-6888-4db7-9203-239410c7633c#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/argentinien-rutscht-in-die-rezession](https://www.spiegel.de/wirtschaft/unternehmen/argentinien-rutscht-in-die-rezession-a-0ef2b70b-6fcb-4b08-b4dd-bdad27cc08ce#ref=rss)
-### suche
+* [https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung](https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung-a-b1257715-2645-44ec-bd34-529ad4e0b807#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch](https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399#ref=rss)
+### jahren
 
-* [https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen](https://www.spiegel.de/panorama/remscheid-polizei-sucht-mit-hubschrauber-nach-verschwundenem-zehnjaehrigen-a-c16cf44a-6888-4db7-9203-239410c7633c#ref=rss)
-* [https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier](https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier-a-82216e8f-a422-4e8a-b405-4a0d059209c7#ref=rss)
-### frauenhaus
+* [https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa](https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa-a-2a4c2fb0-7578-4f62-b58c-4a464667223d#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin](https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin-a-e35f3c3e-5191-4035-b983-c367264f3cbc#ref=rss)
+* [https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg](https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg-a-a950d2c2-fa13-4ebb-a402-62ce3a3bb1e6#ref=rss)
+### mann
 
-* [https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier](https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier-a-82216e8f-a422-4e8a-b405-4a0d059209c7#ref=rss)
-### frauen
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt-a-10fb4776-0e0a-4fd9-b521-c4fa97c87ed7#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training-a-5c6e4e0f-5e9d-494d-b846-5e638f7eef9d#ref=rss)
+### euro
 
-* [https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier](https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier-a-82216e8f-a422-4e8a-b405-4a0d059209c7#ref=rss)
-### sophia
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen](https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen-a-f16dd1aa-1eec-4736-9854-237d5fdfdd4c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal](https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0#ref=rss)
+### bundesregierung
 
-* [https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier](https://www.spiegel.de/start/arbeit-im-frauenhaus-einige-gefaehrder-nehmen-auf-der-suche-nach-den-frauen-gezielt-sozialarbeiterinnen-ins-visier-a-82216e8f-a422-4e8a-b405-4a0d059209c7#ref=rss)
-### kokain
+* [https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen](https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen-a-2c26407f-414a-49db-b4b3-e4aa6fa4bb9b#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/vergesellschaftung-spd-jugend-will-gesetz-der-bundesregierung-stoppen](https://www.spiegel.de/politik/deutschland/vergesellschaftung-spd-jugend-will-gesetz-der-bundesregierung-stoppen-a-cfca8a29-8ddf-4ba8-bd0d-ce0372566850#ref=rss)
+### china
 
-* [https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen](https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen-a-68fc8b47-d86f-4ba2-a35a-234f8197b96b#ref=rss)
-### hatten
+* [https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos](https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos-a-26f92ca2-8e85-4dda-8951-a03dd3aaf97b#ref=rss)
+### autos
 
-* [https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen](https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen-a-68fc8b47-d86f-4ba2-a35a-234f8197b96b#ref=rss)
-* [https://www.spiegel.de/panorama/florida-absturz-von-privatjet-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen](https://www.spiegel.de/panorama/florida-absturz-von-privatjet-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen-a-6442e888-65fa-4abf-9b7d-a1c283074b5e#ref=rss)
-### versucht
+* [https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos](https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos-a-26f92ca2-8e85-4dda-8951-a03dd3aaf97b#ref=rss)
+### jahrzehnten
 
-* [https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen](https://www.spiegel.de/panorama/justiz/spanien-kokain-in-fake-zwiebeln-versteckt-drogenring-in-provinz-valencia-aufgeflogen-a-68fc8b47-d86f-4ba2-a35a-234f8197b96b#ref=rss)
-* [https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt](https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss)
-### tesla
+* [https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos](https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos-a-26f92ca2-8e85-4dda-8951-a03dd3aaf97b#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken](https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced#ref=rss)
+### verurteilung
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/tesla-robotaxi-verirrt-sich-in-fussgaengerpromenade-in-miami-beach](https://www.spiegel.de/wirtschaft/unternehmen/tesla-robotaxi-verirrt-sich-in-fussgaengerpromenade-in-miami-beach-a-a265db2c-168b-41bb-bf2c-b21e4984954b#ref=rss)
-### miami
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung](https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung-a-b1257715-2645-44ec-bd34-529ad4e0b807#ref=rss)
+### exverkehrsminister
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/tesla-robotaxi-verirrt-sich-in-fussgaengerpromenade-in-miami-beach](https://www.spiegel.de/wirtschaft/unternehmen/tesla-robotaxi-verirrt-sich-in-fussgaengerpromenade-in-miami-beach-a-a265db2c-168b-41bb-bf2c-b21e4984954b#ref=rss)
-### beach
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch](https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399#ref=rss)
+### urteil
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/tesla-robotaxi-verirrt-sich-in-fussgaengerpromenade-in-miami-beach](https://www.spiegel.de/wirtschaft/unternehmen/tesla-robotaxi-verirrt-sich-in-fussgaengerpromenade-in-miami-beach-a-a265db2c-168b-41bb-bf2c-b21e4984954b#ref=rss)
-### champions
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+### sieht
 
-* [https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2](https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2-a-7aef7a5e-be80-46b8-b8b8-ac23468e8e68#ref=rss)
-### league
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+### warnung
 
-* [https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2](https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2-a-7aef7a5e-be80-46b8-b8b8-ac23468e8e68#ref=rss)
-### manuela
+* [https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie](https://www.spiegel.de/politik/andreas-scheuer-verurteilung-wegen-falschaussage-ist-gut-fuer-die-demokratie-a-277d5ace-309a-444a-a56f-69c07788fe03#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+### sechs
 
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss)
-### schwesig
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+### bewährung
 
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+### parlament
+
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken](https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced#ref=rss)
+### berlin
+
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken](https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced#ref=rss)
+### sollte
+
+* [https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament](https://www.spiegel.de/politik/deutschland/andreas-scheuer-sechs-monate-bewaehrung-wegen-falschaussage-vor-parlament-a-b9acf70b-25fd-4748-91f2-7513b04725d0#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto](https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss)
+### sachsenanhalt
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty-a-0c2b61dd-b717-4051-a711-348ccf4e7f77#ref=rss)
+### hells
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty-a-0c2b61dd-b717-4051-a711-348ccf4e7f77#ref=rss)
+### demnach
+
+* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-lokaler-hells-angels-chef-besuchte-afd-wahlparty-a-0c2b61dd-b717-4051-a711-348ccf4e7f77#ref=rss)
+* [https://www.spiegel.de/ausland/russland-soll-jugendliche-fuer-giftmorde-an-ukrainischen-soldaten-anwerben-medienbericht](https://www.spiegel.de/ausland/russland-soll-jugendliche-fuer-giftmorde-an-ukrainischen-soldaten-anwerben-medienbericht-a-4d6696f3-6701-4fa5-961f-2f199f2120e6#ref=rss)
+### früheren
+
+* [https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung](https://www.spiegel.de/panorama/justiz/maut-prozess-andreas-scheuer-gerhard-schulz-und-die-gruende-fuer-die-verurteilung-a-b1257715-2645-44ec-bd34-529ad4e0b807#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+### europa
+
+* [https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa](https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa-a-2a4c2fb0-7578-4f62-b58c-4a464667223d#ref=rss)
+### bringen
+
+* [https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa](https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa-a-2a4c2fb0-7578-4f62-b58c-4a464667223d#ref=rss)
+* [https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen](https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen-a-2c26407f-414a-49db-b4b3-e4aa6fa4bb9b#ref=rss)
+### doomsday
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-ueberladener-film-aber-herrlich-boese-verrisse](https://www.spiegel.de/kultur/kino/avengers-doomsday-ueberladener-film-aber-herrlich-boese-verrisse-a-0cbf48f8-14d4-4658-8274-06d9ad1c51f8#ref=rss)
+### verrisse
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-ueberladener-film-aber-herrlich-boese-verrisse](https://www.spiegel.de/kultur/kino/avengers-doomsday-ueberladener-film-aber-herrlich-boese-verrisse-a-0cbf48f8-14d4-4658-8274-06d9ad1c51f8#ref=rss)
 ### neue
 
-* [https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist](https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein](https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss)
-### chinesischer
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-ueberladener-film-aber-herrlich-boese-verrisse](https://www.spiegel.de/kultur/kino/avengers-doomsday-ueberladener-film-aber-herrlich-boese-verrisse-a-0cbf48f8-14d4-4658-8274-06d9ad1c51f8#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen](https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen-a-f16dd1aa-1eec-4736-9854-237d5fdfdd4c#ref=rss)
+### remscheid
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos](https://www.spiegel.de/wirtschaft/unternehmen/usa-senat-stimmt-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss)
-### florida
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+### ermittler
 
-* [https://www.spiegel.de/panorama/florida-absturz-von-privatjet-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen](https://www.spiegel.de/panorama/florida-absturz-von-privatjet-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen-a-6442e888-65fa-4abf-9b7d-a1c283074b5e#ref=rss)
-### privatjet
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt-a-10fb4776-0e0a-4fd9-b521-c4fa97c87ed7#ref=rss)
+### gehen
 
-* [https://www.spiegel.de/panorama/florida-absturz-von-privatjet-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen](https://www.spiegel.de/panorama/florida-absturz-von-privatjet-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen-a-6442e888-65fa-4abf-9b7d-a1c283074b5e#ref=rss)
-### guterres
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+* [https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher](https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher-a-ac9d8abc-ac39-4a90-aa06-77c5f4ccc771#ref=rss)
+### vermissten
 
-* [https://www.spiegel.de/ausland/antonio-guterres-uno-generalsekretaer-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel](https://www.spiegel.de/ausland/antonio-guterres-uno-generalsekretaer-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel-a-b3c51e9a-6b91-45d9-a109-2992386fd3be#ref=rss)
-### unogeneralsekretär
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+### missbrauch
 
-* [https://www.spiegel.de/ausland/antonio-guterres-uno-generalsekretaer-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel](https://www.spiegel.de/ausland/antonio-guterres-uno-generalsekretaer-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel-a-b3c51e9a-6b91-45d9-a109-2992386fd3be#ref=rss)
-### thomas
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt-a-10fb4776-0e0a-4fd9-b521-c4fa97c87ed7#ref=rss)
+### polizei
 
-* [https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren](https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss)
-### rabe
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training-a-5c6e4e0f-5e9d-494d-b846-5e638f7eef9d#ref=rss)
+### sexualstraftäter
 
-* [https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren](https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss)
-### zeit
+* [https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus](https://www.spiegel.de/panorama/justiz/remscheid-ermittler-gehen-im-fall-des-vermissten-zehnjaehrigen-von-sexuellem-missbrauch-aus-a-efbf66f6-a3ee-49e3-8d79-03849748c6f4#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto](https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss)
+### florian
 
-* [https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren](https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss)
-### ich
+* [https://www.spiegel.de/sport/darts-wm-florian-hempel-darts-profi-zu-sein-ist-ungesund](https://www.spiegel.de/sport/darts-wm-florian-hempel-darts-profi-zu-sein-ist-ungesund-a-8e580abb-29b4-44c8-ab91-7bbe9410b0be#ref=rss)
+### hempel
 
-* [https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren](https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss)
-* [https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich](https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss)
-### donald
+* [https://www.spiegel.de/sport/darts-wm-florian-hempel-darts-profi-zu-sein-ist-ungesund](https://www.spiegel.de/sport/darts-wm-florian-hempel-darts-profi-zu-sein-ist-ungesund-a-8e580abb-29b4-44c8-ab91-7bbe9410b0be#ref=rss)
+### tiktok
 
-* [https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein](https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch](https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399#ref=rss)
+### gesprochen
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch](https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399#ref=rss)
+* [https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen](https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen-a-515b3851-a139-4bd9-adfe-9c84a57e80be#ref=rss)
+### verhängt
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch](https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin](https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin-a-e35f3c3e-5191-4035-b983-c367264f3cbc#ref=rss)
+### verteidigerin
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+### markus
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+### braun
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+### fordert
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+* [https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen](https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen-a-2c26407f-414a-49db-b4b3-e4aa6fa4bb9b#ref=rss)
+### jahre
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken](https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced#ref=rss)
+### gefängnis
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks](https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt-a-10fb4776-0e0a-4fd9-b521-c4fa97c87ed7#ref=rss)
+### jensen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-ex-geliebte-soll-offenbar-angeklagt-werden](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-ex-geliebte-soll-offenbar-angeklagt-werden-a-1fe8bdc1-e3c6-412f-814f-78b69be240ce#ref=rss)
+### huang
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-ex-geliebte-soll-offenbar-angeklagt-werden](https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-ex-geliebte-soll-offenbar-angeklagt-werden-a-1fe8bdc1-e3c6-412f-814f-78b69be240ce#ref=rss)
+### nationalspielerinnen
+
+* [https://www.spiegel.de/sport/handball-wm-franzoesische-nationalspielerinnen-fordern-verzicht-auf-weisse-shorts](https://www.spiegel.de/sport/handball-wm-franzoesische-nationalspielerinnen-fordern-verzicht-auf-weisse-shorts-a-9038ba6a-aa8c-4df6-aad8-5c0751b46ebe#ref=rss)
+### mehrere
+
+* [https://www.spiegel.de/sport/handball-wm-franzoesische-nationalspielerinnen-fordern-verzicht-auf-weisse-shorts](https://www.spiegel.de/sport/handball-wm-franzoesische-nationalspielerinnen-fordern-verzicht-auf-weisse-shorts-a-9038ba6a-aa8c-4df6-aad8-5c0751b46ebe#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/vergesellschaftung-spd-jugend-will-gesetz-der-bundesregierung-stoppen](https://www.spiegel.de/politik/deutschland/vergesellschaftung-spd-jugend-will-gesetz-der-bundesregierung-stoppen-a-cfca8a29-8ddf-4ba8-bd0d-ce0372566850#ref=rss)
+### kita
+
+* [https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt-a-10fb4776-0e0a-4fd9-b521-c4fa97c87ed7#ref=rss)
+### missbrauchs
+
+* [https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt](https://www.spiegel.de/panorama/justiz/giessen-missbrauch-in-kita-34-jaehriger-zu-langer-haftstrafe-verurteilt-a-10fb4776-0e0a-4fd9-b521-c4fa97c87ed7#ref=rss)
+* [https://www.spiegel.de/ausland/spanien-ermittlungen-gegen-rechtsradikale-vox-partei-wegen-missbrauchs-von-eu-geldern](https://www.spiegel.de/ausland/spanien-ermittlungen-gegen-rechtsradikale-vox-partei-wegen-missbrauchs-von-eu-geldern-a-758e6b15-c728-4639-981c-12040c4d0852#ref=rss)
+### schattenflotte
+
+* [https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen](https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen-a-2c26407f-414a-49db-b4b3-e4aa6fa4bb9b#ref=rss)
+### spd
+
+* [https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen](https://www.spiegel.de/politik/russlands-schattenflotte-koalition-fordert-strengere-kontrollen-a-2c26407f-414a-49db-b4b3-e4aa6fa4bb9b#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/vergesellschaftung-spd-jugend-will-gesetz-der-bundesregierung-stoppen](https://www.spiegel.de/politik/deutschland/vergesellschaftung-spd-jugend-will-gesetz-der-bundesregierung-stoppen-a-cfca8a29-8ddf-4ba8-bd0d-ce0372566850#ref=rss)
+### renault
+
+* [https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen](https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen-a-f16dd1aa-1eec-4736-9854-237d5fdfdd4c#ref=rss)
+### sternen
+
+* [https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen](https://www.spiegel.de/mobilitaet/auto/renault-twingo-euro-ncap-gibt-nur-zwei-von-fuenf-sternen-a-f16dd1aa-1eec-4736-9854-237d5fdfdd4c#ref=rss)
+### mannheim
+
+* [https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin](https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin-a-e35f3c3e-5191-4035-b983-c367264f3cbc#ref=rss)
+### freundin
+
+* [https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin](https://www.spiegel.de/panorama/justiz/mannheim-gericht-verhaengt-jugendstrafe-von-fuenf-jahren-gegen-17-jaehrigen-wegen-mordes-an-freundin-a-e35f3c3e-5191-4035-b983-c367264f3cbc#ref=rss)
+### fc
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training-a-5c6e4e0f-5e9d-494d-b846-5e638f7eef9d#ref=rss)
+### bayern
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training-a-5c6e4e0f-5e9d-494d-b846-5e638f7eef9d#ref=rss)
+### münchen
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training-a-5c6e4e0f-5e9d-494d-b846-5e638f7eef9d#ref=rss)
+### flutlichtmast
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-vermummter-klettert-auf-flutlichtmast-polizeieinsatz-beim-training-a-5c6e4e0f-5e9d-494d-b846-5e638f7eef9d#ref=rss)
+### geflüchtete
+
+* [https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher](https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher-a-ac9d8abc-ac39-4a90-aa06-77c5f4ccc771#ref=rss)
+### kinder
+
+* [https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher](https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher-a-ac9d8abc-ac39-4a90-aa06-77c5f4ccc771#ref=rss)
+### zahlreiche
+
+* [https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher](https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher-a-ac9d8abc-ac39-4a90-aa06-77c5f4ccc771#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen](https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen-a-e33ce8bf-17ff-41b7-bb5a-04876c22484b#ref=rss)
+### bundesländer
+
+* [https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher](https://www.spiegel.de/panorama/bildung/schulzugang-fuer-gefluechtete-kinder-zahlreiche-bundeslaender-hinken-eu-vorgaben-hinterher-a-ac9d8abc-ac39-4a90-aa06-77c5f4ccc771#ref=rss)
+### moses
+
+* [https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg](https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg-a-a950d2c2-fa13-4ebb-a402-62ce3a3bb1e6#ref=rss)
+### pelham
+
+* [https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg](https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg-a-a950d2c2-fa13-4ebb-a402-62ce3a3bb1e6#ref=rss)
+### 27
+
+* [https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg](https://www.spiegel.de/kultur/musik/kraftwerk-rekordprozess-moses-pelham-zieht-vor-das-naechste-gericht-nach-strassburg-a-a950d2c2-fa13-4ebb-a402-62ce3a3bb1e6#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken](https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced#ref=rss)
+### russland
+
+* [https://www.spiegel.de/ausland/russland-soll-jugendliche-fuer-giftmorde-an-ukrainischen-soldaten-anwerben-medienbericht](https://www.spiegel.de/ausland/russland-soll-jugendliche-fuer-giftmorde-an-ukrainischen-soldaten-anwerben-medienbericht-a-4d6696f3-6701-4fa5-961f-2f199f2120e6#ref=rss)
+### laut
+
+* [https://www.spiegel.de/ausland/russland-soll-jugendliche-fuer-giftmorde-an-ukrainischen-soldaten-anwerben-medienbericht](https://www.spiegel.de/ausland/russland-soll-jugendliche-fuer-giftmorde-an-ukrainischen-soldaten-anwerben-medienbericht-a-4d6696f3-6701-4fa5-961f-2f199f2120e6#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken](https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced#ref=rss)
 ### trump
 
-* [https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein](https://www.spiegel.de/ausland/donald-trump-legt-veto-gegen-gesetz-zur-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss)
-### norwegen
+* [https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto](https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss)
+### jeffrey
 
-* [https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt](https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss)
-### geheimdienst
+* [https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto](https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss)
+### epstein
 
-* [https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt](https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss)
-### wladimir
+* [https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto](https://www.spiegel.de/ausland/donald-trump-und-jeffrey-epstein-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss)
+### teilkrankschreibung
 
-* [https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich](https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss)
-### klitschko
+* [https://www.spiegel.de/wirtschaft/service/teilkrankschreibung-richtlinien-fuer-arbeitsunfaehigkeit-beschlossen](https://www.spiegel.de/wirtschaft/service/teilkrankschreibung-richtlinien-fuer-arbeitsunfaehigkeit-beschlossen-a-ff18ebf8-3d38-436b-b266-a3f80efea7e8#ref=rss)
+### israel
 
-* [https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich](https://www.spiegel.de/deinspiegel/wladimir-klitschko-je-mehr-druck-herrscht-desto-gelassener-bin-ich-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss)
-### alexa
+* [https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal](https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0#ref=rss)
+### rund
 
-* [https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent](https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent-a-7788c5a8-e4cc-4bdc-ae7f-064fbb545055#ref=rss)
-### tablet
+* [https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal](https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen](https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen-a-e33ce8bf-17ff-41b7-bb5a-04876c22484b#ref=rss)
+### teilen
 
-* [https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent](https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent-a-7788c5a8-e4cc-4bdc-ae7f-064fbb545055#ref=rss)
-### 12
+* [https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal](https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0#ref=rss)
+* [https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen](https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen-a-515b3851-a139-4bd9-adfe-9c84a57e80be#ref=rss)
+### staus
 
-* [https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent](https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent-a-7788c5a8-e4cc-4bdc-ae7f-064fbb545055#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen](https://www.spiegel.de/mobilitaet/auto/adac-und-ace-wo-rund-um-weihnachten-staus-drohen-a-e33ce8bf-17ff-41b7-bb5a-04876c22484b#ref=rss)
+### justin
+
+* [https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen](https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen-a-515b3851-a139-4bd9-adfe-9c84a57e80be#ref=rss)
+### trudeau
+
+* [https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen](https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen-a-515b3851-a139-4bd9-adfe-9c84a57e80be#ref=rss)
+### kanadas
+
+* [https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen](https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen-a-515b3851-a139-4bd9-adfe-9c84a57e80be#ref=rss)
+### katy
+
+* [https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen](https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen-a-515b3851-a139-4bd9-adfe-9c84a57e80be#ref=rss)
+### perry
+
+* [https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen](https://www.spiegel.de/panorama/leute/justin-trudeau-so-lernte-kanadas-ex-premierminister-katy-perry-kennen-a-515b3851-a139-4bd9-adfe-9c84a57e80be#ref=rss)
 
