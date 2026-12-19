@@ -4,297 +4,341 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### bundesrat
+### jahr
 
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise](https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-* [https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht](https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss)
-### lugner
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen](https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen-a-35d1dfa6-8b46-4a2b-954c-7a56ccbefecb#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+* [https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro](https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea](https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss)
+### wir
 
-* [https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen](https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen-a-cf101ec9-f7aa-493c-87f2-8dff8471664c#ref=rss)
-### offenbar
+* [https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint](https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint-a-1df352f2-21d0-46b6-8f76-e81742bbbfd4#ref=rss)
+* [https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze](https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze-a-e333f91c-bd6f-4d87-816f-617220381dfc#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-stellen-wir-einen-baum-auf](https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-stellen-wir-einen-baum-auf-a-3bc93c4f-2872-432c-a7c2-f2a5bf5a2af3#ref=rss)
+* [https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro](https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss)
+* [https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee](https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss)
+### frankreich
 
-* [https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen](https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen-a-cf101ec9-f7aa-493c-87f2-8dff8471664c#ref=rss)
-* [https://www.spiegel.de/kultur/mehr-als-5500-mutmasslich-gefaelschte-kunstwerke-in-belgien-beschlagnahmt-darunter-auch-banksy-bilder](https://www.spiegel.de/kultur/mehr-als-5500-mutmasslich-gefaelschte-kunstwerke-in-belgien-beschlagnahmt-darunter-auch-banksy-bilder-a-01a77fe4-ac2b-4f4e-8aa3-5fab82f60798#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/angela-merkel-schokoladenpaket-bei-wohnung-der-ex-kanzlerin-loest-polizeieinsatz-aus](https://www.spiegel.de/panorama/justiz/angela-merkel-schokoladenpaket-bei-wohnung-der-ex-kanzlerin-loest-polizeieinsatz-aus-a-cbe93d17-7a98-4b95-9b50-354a9afb9b1d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete-a-73ac8b9c-f247-4cda-ad10-69c6032fc7f4#ref=rss)
-### neue
+* [https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex](https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
+### regierung
 
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-* [https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz](https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz-a-89e7ed63-9ab3-442b-b262-9a87602d68c7#ref=rss)
-### kinder
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+* [https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten](https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
+### zdf
 
-* [https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt](https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt-a-4c3a3dbd-c500-42aa-8308-e3c8fde8e105#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern](https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern-a-31a469d4-65ab-4026-92c5-1cd27c66fd83#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht](https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht-a-32210fa4-b194-4d86-bf50-58a2f0e0be5c#ref=rss)
-### belgien
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale](https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale-a-319a91df-9fc5-4d1f-b3cb-faf23f14cd89#ref=rss)
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+### magazin
 
-* [https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons](https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons-a-49e82090-85c9-496d-99e7-45cddd66bcd4#ref=rss)
-* [https://www.spiegel.de/kultur/mehr-als-5500-mutmasslich-gefaelschte-kunstwerke-in-belgien-beschlagnahmt-darunter-auch-banksy-bilder](https://www.spiegel.de/kultur/mehr-als-5500-mutmasslich-gefaelschte-kunstwerke-in-belgien-beschlagnahmt-darunter-auch-banksy-bilder-a-01a77fe4-ac2b-4f4e-8aa3-5fab82f60798#ref=rss)
-### welt
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale](https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale-a-319a91df-9fc5-4d1f-b3cb-faf23f14cd89#ref=rss)
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+### royale
 
-* [https://www.spiegel.de/kultur/derek-jarman-moderne-natur-vom-paradies-am-ende-der-welt](https://www.spiegel.de/kultur/derek-jarman-moderne-natur-vom-paradies-am-ende-der-welt-a-91a680da-7674-44c9-a6b5-4b7588045013#ref=rss)
-* [https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt](https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt-a-4c3a3dbd-c500-42aa-8308-e3c8fde8e105#ref=rss)
-### siegmund
-
-* [https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf](https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-### länder
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise](https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-* [https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht](https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss)
-### zwei
-
-* [https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons](https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons-a-49e82090-85c9-496d-99e7-45cddd66bcd4#ref=rss)
-* [https://www.spiegel.de/panorama/anschlag-am-bondi-beach-bericht-warnt-vor-anhaltender-bedrohung-fuer-juden-in-australien](https://www.spiegel.de/panorama/anschlag-am-bondi-beach-bericht-warnt-vor-anhaltender-bedrohung-fuer-juden-in-australien-a-fee87316-67dc-4964-8cfe-2d34e43ed741#ref=rss)
-### männer
-
-* [https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons](https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons-a-49e82090-85c9-496d-99e7-45cddd66bcd4#ref=rss)
-* [https://www.spiegel.de/panorama/anschlag-am-bondi-beach-bericht-warnt-vor-anhaltender-bedrohung-fuer-juden-in-australien](https://www.spiegel.de/panorama/anschlag-am-bondi-beach-bericht-warnt-vor-anhaltender-bedrohung-fuer-juden-in-australien-a-fee87316-67dc-4964-8cfe-2d34e43ed741#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht](https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht-a-32210fa4-b194-4d86-bf50-58a2f0e0be5c#ref=rss)
-### donald
-
-* [https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben](https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss)
-* [https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz](https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz-a-89e7ed63-9ab3-442b-b262-9a87602d68c7#ref=rss)
-### trump
-
-* [https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben](https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss)
-* [https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz](https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz-a-89e7ed63-9ab3-442b-b262-9a87602d68c7#ref=rss)
-### derek
-
-* [https://www.spiegel.de/kultur/derek-jarman-moderne-natur-vom-paradies-am-ende-der-welt](https://www.spiegel.de/kultur/derek-jarman-moderne-natur-vom-paradies-am-ende-der-welt-a-91a680da-7674-44c9-a6b5-4b7588045013#ref=rss)
-### britischen
-
-* [https://www.spiegel.de/kultur/derek-jarman-moderne-natur-vom-paradies-am-ende-der-welt](https://www.spiegel.de/kultur/derek-jarman-moderne-natur-vom-paradies-am-ende-der-welt-a-91a680da-7674-44c9-a6b5-4b7588045013#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern](https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern-a-31a469d4-65ab-4026-92c5-1cd27c66fd83#ref=rss)
-### heizen
-
-* [https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann](https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss)
-### holz
-
-* [https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann](https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss)
-### teuer
-
-* [https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann](https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann](https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss)
-* [https://www.spiegel.de/wirtschaft/new-york-city-neues-gesetz-soll-paketzusteller-besser-schuetzen](https://www.spiegel.de/wirtschaft/new-york-city-neues-gesetz-soll-paketzusteller-besser-schuetzen-a-bbefc84e-70d7-4dee-9d8b-6b2c5b9165dd#ref=rss)
-### menschen
-
-* [https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann](https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss)
-* [https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du](https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du-a-4852eeff-a708-4c2a-bfaf-85f61199d8ca#ref=rss)
-### weniger
-
-* [https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann](https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons](https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons-a-49e82090-85c9-496d-99e7-45cddd66bcd4#ref=rss)
-### lage
-
-* [https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann](https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise](https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss)
-### richard
-
-* [https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen](https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen-a-cf101ec9-f7aa-493c-87f2-8dff8471664c#ref=rss)
-### mörtel
-
-* [https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen](https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen-a-cf101ec9-f7aa-493c-87f2-8dff8471664c#ref=rss)
-### simone
-
-* [https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen](https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen-a-cf101ec9-f7aa-493c-87f2-8dff8471664c#ref=rss)
-### emily
-
-* [https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat](https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat-a-4115e1ca-5388-4d47-a0cb-046d4fbbdc13#ref=rss)
-### jd
-
-* [https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat](https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat-a-4115e1ca-5388-4d47-a0cb-046d4fbbdc13#ref=rss)
-### vance
-
-* [https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat](https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat-a-4115e1ca-5388-4d47-a0cb-046d4fbbdc13#ref=rss)
-### washington
-
-* [https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat](https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat-a-4115e1ca-5388-4d47-a0cb-046d4fbbdc13#ref=rss)
-* [https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben](https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss)
-### zurück
-
-* [https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat](https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat-a-4115e1ca-5388-4d47-a0cb-046d4fbbdc13#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/karlsberg-brauerei-ruft-falsch-etikettiertes-bier-zurueck](https://www.spiegel.de/wirtschaft/service/karlsberg-brauerei-ruft-falsch-etikettiertes-bier-zurueck-a-08843073-7c7c-484b-80ef-c6179fdd1625#ref=rss)
-### afd
-
-* [https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf](https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss)
-### klage
-
-* [https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf](https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss)
-### bundeshaushalt
-
-* [https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf](https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss)
-### ministerpräsident
-
-* [https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf](https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-### ulrich
-
-* [https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf](https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-### tages
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise](https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### designierte
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise](https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu](https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss)
-### spddoppelspitze
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise](https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss)
-### prüfen
-
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise](https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-### aigner
-
-* [https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin](https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d#ref=rss)
-### amt
-
-* [https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin](https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d#ref=rss)
-### staat
-
-* [https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin](https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern](https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern-a-31a469d4-65ab-4026-92c5-1cd27c66fd83#ref=rss)
-### stimmt
-
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-### große
-
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-* [https://www.spiegel.de/kultur/mehr-als-5500-mutmasslich-gefaelschte-kunstwerke-in-belgien-beschlagnahmt-darunter-auch-banksy-bilder](https://www.spiegel.de/kultur/mehr-als-5500-mutmasslich-gefaelschte-kunstwerke-in-belgien-beschlagnahmt-darunter-auch-banksy-bilder-a-01a77fe4-ac2b-4f4e-8aa3-5fab82f60798#ref=rss)
-### mehrheit
-
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-* [https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz](https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz-a-89e7ed63-9ab3-442b-b262-9a87602d68c7#ref=rss)
-### arbeitsgruppe
-
-* [https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund](https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss)
-* [https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht](https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss)
-### wiener
-
-* [https://www.spiegel.de/ausland/oesterreich-wiener-klatschpresse-schuert-islamfeindlichkeit](https://www.spiegel.de/ausland/oesterreich-wiener-klatschpresse-schuert-islamfeindlichkeit-a-d3998f00-6d49-47f4-ae6b-96180ee02a82#ref=rss)
-### sechs
-
-* [https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt](https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt-a-4c3a3dbd-c500-42aa-8308-e3c8fde8e105#ref=rss)
-### sachbüchern
-
-* [https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt](https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt-a-4c3a3dbd-c500-42aa-8308-e3c8fde8e105#ref=rss)
-### spiegel
-
-* [https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt](https://www.spiegel.de/deinspiegel/geschenke-fuer-kinder-in-sechs-sachbuechern-um-die-welt-a-4c3a3dbd-c500-42aa-8308-e3c8fde8e105#ref=rss)
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### paul
-
-* [https://www.spiegel.de/panorama/leute/paul-rudds-nummer-haengt-auf-timothee-chalamets-toilette](https://www.spiegel.de/panorama/leute/paul-rudds-nummer-haengt-auf-timothee-chalamets-toilette-a-751327b6-6fb6-4f20-8a4d-7465a677b184#ref=rss)
-### timothée
-
-* [https://www.spiegel.de/panorama/leute/paul-rudds-nummer-haengt-auf-timothee-chalamets-toilette](https://www.spiegel.de/panorama/leute/paul-rudds-nummer-haengt-auf-timothee-chalamets-toilette-a-751327b6-6fb6-4f20-8a4d-7465a677b184#ref=rss)
-### bettlaken
-
-* [https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons](https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons-a-49e82090-85c9-496d-99e7-45cddd66bcd4#ref=rss)
-### elf
-
-* [https://www.spiegel.de/wissenschaft/lego-daenischer-mathematiker-berechnet-zahl-moeglicher-kombinationen-von-elf-bausteinen](https://www.spiegel.de/wissenschaft/lego-daenischer-mathematiker-berechnet-zahl-moeglicher-kombinationen-von-elf-bausteinen-a-8bc83985-ae99-4bac-999e-5f9866a8b751#ref=rss)
-### mathias
-
-* [https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak](https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak-a-8aa87e18-4fea-48e4-817a-6f80bb97e630#ref=rss)
-### döpfner
-
-* [https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak](https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak-a-8aa87e18-4fea-48e4-817a-6f80bb97e630#ref=rss)
-### felix
-
-* [https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak](https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak-a-8aa87e18-4fea-48e4-817a-6f80bb97e630#ref=rss)
-### banaszak
-
-* [https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak](https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak-a-8aa87e18-4fea-48e4-817a-6f80bb97e630#ref=rss)
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale](https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale-a-319a91df-9fc5-4d1f-b3cb-faf23f14cd89#ref=rss)
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
 ### usa
 
-* [https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben](https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss)
-### china
+* [https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado](https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado-a-895c212f-b409-4339-a175-ad7c52964d42#ref=rss)
+* [https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen](https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen-a-1756f1ae-9095-4192-9c1c-70f844bbaa1d#ref=rss)
+### sachsenanhalt
 
-* [https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben](https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss)
-### taiwan
+* [https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel](https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss)
+* [https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast](https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast-a-af16a604-1fae-46a4-a3fd-750d6963ee8d#ref=rss)
+### afd
 
-* [https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben](https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss)
-### falsch
+* [https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel](https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss)
+* [https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast](https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast-a-af16a604-1fae-46a4-a3fd-750d6963ee8d#ref=rss)
+### macht
 
-* [https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben](https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/karlsberg-brauerei-ruft-falsch-etikettiertes-bier-zurueck](https://www.spiegel.de/wirtschaft/service/karlsberg-brauerei-ruft-falsch-etikettiertes-bier-zurueck-a-08843073-7c7c-484b-80ef-c6179fdd1625#ref=rss)
-### manuela
+* [https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze](https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze-a-e333f91c-bd6f-4d87-816f-617220381dfc#ref=rss)
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+* [https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen](https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss)
+### hoch
 
-* [https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu](https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss)
-### schwesig
+* [https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash](https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash-a-b474bdea-6a08-4e61-a95d-03f5e6585718#ref=rss)
+* [https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt](https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt-a-e572460c-8da1-4bf0-b598-de3c59d4e09b#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
+### deutschland
 
-* [https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu](https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss)
-### großbritannien
+* [https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash](https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash-a-b474bdea-6a08-4e61-a95d-03f5e6585718#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss)
+### auto
 
-* [https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern](https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern-a-31a469d4-65ab-4026-92c5-1cd27c66fd83#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-premier-andy-burnham-beschwichtigt-geruechte-um-royale-sorgen-vor-einem-aus-des-house-of-lords](https://www.spiegel.de/ausland/grossbritannien-premier-andy-burnham-beschwichtigt-geruechte-um-royale-sorgen-vor-einem-aus-des-house-of-lords-a-a9552b7e-17f7-44ea-adbd-688b3f1a409e#ref=rss)
-### untersuchungskommission
+* [https://www.spiegel.de/panorama/stuttgart-charlottenplatz-auto-faehrt-durch-stadtbahntunnel-bleibt-stecken](https://www.spiegel.de/panorama/stuttgart-charlottenplatz-auto-faehrt-durch-stadtbahntunnel-bleibt-stecken-a-5d554447-eaa1-4f36-9236-8652074100aa#ref=rss)
+* [https://www.spiegel.de/panorama/potsdam-zwei-tote-bei-ice-unfall-in-brandenburg](https://www.spiegel.de/panorama/potsdam-zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss)
+### jan
 
-* [https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern](https://www.spiegel.de/ausland/grossbritannien-untersuchungskommission-beleuchtet-umgang-mit-grooming-opfern-a-31a469d4-65ab-4026-92c5-1cd27c66fd83#ref=rss)
-### legt
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale](https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale-a-319a91df-9fc5-4d1f-b3cb-faf23f14cd89#ref=rss)
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+### böhmermann
 
-* [https://www.spiegel.de/panorama/anschlag-am-bondi-beach-bericht-warnt-vor-anhaltender-bedrohung-fuer-juden-in-australien](https://www.spiegel.de/panorama/anschlag-am-bondi-beach-bericht-warnt-vor-anhaltender-bedrohung-fuer-juden-in-australien-a-fee87316-67dc-4964-8cfe-2d34e43ed741#ref=rss)
-* [https://www.spiegel.de/ausland/grossbritannien-premier-andy-burnham-beschwichtigt-geruechte-um-royale-sorgen-vor-einem-aus-des-house-of-lords](https://www.spiegel.de/ausland/grossbritannien-premier-andy-burnham-beschwichtigt-geruechte-um-royale-sorgen-vor-einem-aus-des-house-of-lords-a-a9552b7e-17f7-44ea-adbd-688b3f1a409e#ref=rss)
-### christina
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale](https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale-a-319a91df-9fc5-4d1f-b3cb-faf23f14cd89#ref=rss)
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+### breitscheidplatz
 
-* [https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht](https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht-a-32210fa4-b194-4d86-bf50-58a2f0e0be5c#ref=rss)
-### block
+* [https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern](https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### colorado
 
-* [https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht](https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht-a-32210fa4-b194-4d86-bf50-58a2f0e0be5c#ref=rss)
-### gericht
+* [https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado](https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado-a-895c212f-b409-4339-a175-ad7c52964d42#ref=rss)
+### neue
 
-* [https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht](https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht-a-32210fa4-b194-4d86-bf50-58a2f0e0be5c#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich](https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich-a-cb766373-ee49-4ebe-bc6b-367d52a45a4a#ref=rss)
-### nie
+* [https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado](https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado-a-895c212f-b409-4339-a175-ad7c52964d42#ref=rss)
+* [https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen](https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss)
+### fc
 
-* [https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht](https://www.spiegel.de/panorama/justiz/christina-block-traf-sie-sich-mit-den-entfuehrern-ihrer-kinder-ja-sagt-das-gericht-a-32210fa4-b194-4d86-bf50-58a2f0e0be5c#ref=rss)
-* [https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du](https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du-a-4852eeff-a708-4c2a-bfaf-85f61199d8ca#ref=rss)
-### wohnung
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen](https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen-a-35d1dfa6-8b46-4a2b-954c-7a56ccbefecb#ref=rss)
+### bayern
 
-* [https://www.spiegel.de/panorama/justiz/angela-merkel-schokoladenpaket-bei-wohnung-der-ex-kanzlerin-loest-polizeieinsatz-aus](https://www.spiegel.de/panorama/justiz/angela-merkel-schokoladenpaket-bei-wohnung-der-ex-kanzlerin-loest-polizeieinsatz-aus-a-cbe93d17-7a98-4b95-9b50-354a9afb9b1d#ref=rss)
-### verfassungstreueprüfung
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen](https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen-a-35d1dfa6-8b46-4a2b-954c-7a56ccbefecb#ref=rss)
+### selbst
 
-* [https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete](https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete-a-73ac8b9c-f247-4cda-ad10-69c6032fc7f4#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen](https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen-a-35d1dfa6-8b46-4a2b-954c-7a56ccbefecb#ref=rss)
+### aussagen
+
+* [https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel](https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss)
+### sven
+
+* [https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel](https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss)
+### schulze
+
+* [https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel](https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss)
+### spiegel
+
+* [https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel](https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss)
+### cdu
+
+* [https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel](https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+### alkohol
+
+* [https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint](https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint-a-1df352f2-21d0-46b6-8f76-e81742bbbfd4#ref=rss)
+### ohne
+
+* [https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint](https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint-a-1df352f2-21d0-46b6-8f76-e81742bbbfd4#ref=rss)
+### bier
+
+* [https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint](https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint-a-1df352f2-21d0-46b6-8f76-e81742bbbfd4#ref=rss)
+### trinken
+
+* [https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint](https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint-a-1df352f2-21d0-46b6-8f76-e81742bbbfd4#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### womöglich
+
+* [https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint](https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint-a-1df352f2-21d0-46b6-8f76-e81742bbbfd4#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-stellen-wir-einen-baum-auf](https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-stellen-wir-einen-baum-auf-a-3bc93c4f-2872-432c-a7c2-f2a5bf5a2af3#ref=rss)
 ### gesetz
 
-* [https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz](https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz-a-89e7ed63-9ab3-442b-b262-9a87602d68c7#ref=rss)
-### überblick
+* [https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex](https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81#ref=rss)
+### klar
 
-* [https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz](https://www.spiegel.de/ausland/jeffrey-epstein-das-bedeutet-das-neue-gesetz-a-89e7ed63-9ab3-442b-b262-9a87602d68c7#ref=rss)
-* [https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht](https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss)
-### fragen
+* [https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex](https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss)
+### ehe
 
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### tag
+* [https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex](https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81#ref=rss)
+### sex
 
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### jp
+* [https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex](https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81#ref=rss)
+### verabschiedet
 
-* [https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich](https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich-a-cb766373-ee49-4ebe-bc6b-367d52a45a4a#ref=rss)
-### kraemer
+* [https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex](https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
+### günther
 
-* [https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich](https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich-a-cb766373-ee49-4ebe-bc6b-367d52a45a4a#ref=rss)
-### halbiert
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+### bundesregierung
 
-* [https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich](https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich-a-cb766373-ee49-4ebe-bc6b-367d52a45a4a#ref=rss)
-### geldstrafe
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+### unter
 
-* [https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich](https://www.spiegel.de/panorama/justiz/jp-kraemer-gericht-in-dortmund-senkt-geldstrafe-fuer-auto-influencer-deutlich-a-cb766373-ee49-4ebe-bc6b-367d52a45a4a#ref=rss)
-### moskau
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+* [https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro](https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss)
+### eigenen
 
-* [https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du](https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du-a-4852eeff-a708-4c2a-bfaf-85f61199d8ca#ref=rss)
-### plastikhimbeeren
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+* [https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten](https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss)
+### partei
 
-* [https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du](https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du-a-4852eeff-a708-4c2a-bfaf-85f61199d8ca#ref=rss)
-### drohnen
+* [https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust](https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss)
+* [https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten](https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss)
+### podcast
 
-* [https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du](https://www.spiegel.de/ausland/schmuck-in-moskau-vor-neujahr-und-wie-viele-schneeflocken-wiegst-du-a-4852eeff-a708-4c2a-bfaf-85f61199d8ca#ref=rss)
+* [https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze](https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze-a-e333f91c-bd6f-4d87-816f-617220381dfc#ref=rss)
+* [https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast](https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast-a-af16a604-1fae-46a4-a3fd-750d6963ee8d#ref=rss)
+### ingo
+
+* [https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze](https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze-a-e333f91c-bd6f-4d87-816f-617220381dfc#ref=rss)
+### fietze
+
+* [https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze](https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze-a-e333f91c-bd6f-4d87-816f-617220381dfc#ref=rss)
+### 2026
+
+* [https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze](https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze-a-e333f91c-bd6f-4d87-816f-617220381dfc#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss)
+### griechenland
+
+* [https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash](https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash-a-b474bdea-6a08-4e61-a95d-03f5e6585718#ref=rss)
+### verschuldete
+
+* [https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash](https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash-a-b474bdea-6a08-4e61-a95d-03f5e6585718#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
+### fährt
+
+* [https://www.spiegel.de/panorama/stuttgart-charlottenplatz-auto-faehrt-durch-stadtbahntunnel-bleibt-stecken](https://www.spiegel.de/panorama/stuttgart-charlottenplatz-auto-faehrt-durch-stadtbahntunnel-bleibt-stecken-a-5d554447-eaa1-4f36-9236-8652074100aa#ref=rss)
+### öffentlichrechtlichen
+
+* [https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast](https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast-a-af16a604-1fae-46a4-a3fd-750d6963ee8d#ref=rss)
+### reform
+
+* [https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast](https://www.spiegel.de/politik/der-mdr-und-die-afd-zerschlagung-der-oeffentlich-rechtlichen-oder-noetige-reform-podcast-a-af16a604-1fae-46a4-a3fd-750d6963ee8d#ref=rss)
+### arbeitsagentur
+
+* [https://www.spiegel.de/karriere/fragwuerdige-weiterbildungen-warum-die-arbeitsagentur-milliarden-versenkt](https://www.spiegel.de/karriere/fragwuerdige-weiterbildungen-warum-die-arbeitsagentur-milliarden-versenkt-a-a7c03b7d-5f40-467d-86d8-fb5a1682635b#ref=rss)
+### milliarden
+
+* [https://www.spiegel.de/karriere/fragwuerdige-weiterbildungen-warum-die-arbeitsagentur-milliarden-versenkt](https://www.spiegel.de/karriere/fragwuerdige-weiterbildungen-warum-die-arbeitsagentur-milliarden-versenkt-a-a7c03b7d-5f40-467d-86d8-fb5a1682635b#ref=rss)
+### geld
+
+* [https://www.spiegel.de/karriere/fragwuerdige-weiterbildungen-warum-die-arbeitsagentur-milliarden-versenkt](https://www.spiegel.de/karriere/fragwuerdige-weiterbildungen-warum-die-arbeitsagentur-milliarden-versenkt-a-a7c03b7d-5f40-467d-86d8-fb5a1682635b#ref=rss)
+* [https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt](https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d#ref=rss)
+### thomas
+
+* [https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada](https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada-a-f0621e0a-3fae-4f02-b14d-555d83c0a69d#ref=rss)
+### müller
+
+* [https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada](https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada-a-f0621e0a-3fae-4f02-b14d-555d83c0a69d#ref=rss)
+### titel
+
+* [https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada](https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada-a-f0621e0a-3fae-4f02-b14d-555d83c0a69d#ref=rss)
+### kanada
+
+* [https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada](https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada-a-f0621e0a-3fae-4f02-b14d-555d83c0a69d#ref=rss)
+### neuen
+
+* [https://www.spiegel.de/ausland/uno-generalsekretaer-verwaltungsexpertin-aus-guyana-koennte-vorlaeufig-uno-fuehren](https://www.spiegel.de/ausland/uno-generalsekretaer-verwaltungsexpertin-aus-guyana-koennte-vorlaeufig-uno-fuehren-a-1ef9fce5-5041-4f67-bbb3-24011d4305a0#ref=rss)
+* [https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro](https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss)
+### sechs
+
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale](https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale-a-319a91df-9fc5-4d1f-b3cb-faf23f14cd89#ref=rss)
+### jahren
+
+* [https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale](https://www.spiegel.de/kultur/tv/jan-boehmermann-best-of-aus-sechs-jahren-zdf-magazin-royale-a-319a91df-9fc5-4d1f-b3cb-faf23f14cd89#ref=rss)
+### fluglotsen
+
+* [https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen](https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen-a-1756f1ae-9095-4192-9c1c-70f844bbaa1d#ref=rss)
+### ki
+
+* [https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen](https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen-a-1756f1ae-9095-4192-9c1c-70f844bbaa1d#ref=rss)
+### großen
+
+* [https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen](https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen-a-1756f1ae-9095-4192-9c1c-70f844bbaa1d#ref=rss)
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+### oklahoma
+
+* [https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten](https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss)
+### uspräsident
+
+* [https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten](https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea](https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss)
+### trump
+
+* [https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten](https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea](https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss)
+### trinkgeld
+
+* [https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt](https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt-a-e572460c-8da1-4bf0-b598-de3c59d4e09b#ref=rss)
+### kunden
+
+* [https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt](https://www.spiegel.de/wirtschaft/gastronomie-trinkgeld-vorschlaege-bei-kartenzahlungen-unbeliebt-a-e572460c-8da1-4bf0-b598-de3c59d4e09b#ref=rss)
+### entschuldigung
+
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+### finale
+
+* [https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe](https://www.spiegel.de/kultur/tv/zdf-magazin-royale-jan-boehmermann-trollt-kritiker-in-letzter-ausgabe-a-268bd1d5-b8b5-420a-97d0-aa6215a21572#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss)
+### berlin
+
+* [https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern](https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss)
+* [https://www.spiegel.de/panorama/potsdam-zwei-tote-bei-ice-unfall-in-brandenburg](https://www.spiegel.de/panorama/potsdam-zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss)
+### zehn
+
+* [https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern](https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### jahre
+
+* [https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern](https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### terroranschlag
+
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### aiwangernachfolge
+
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### freien
+
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### wählern
+
+* [https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig](https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss)
+### verurteilt
+
+* [https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt](https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d#ref=rss)
+### acht
+
+* [https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro](https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss)
+### zeigen
+
+* [https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro](https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss)
+* [https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee](https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss)
+### routen
+
+* [https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee](https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss)
+### verlängertes
+
+* [https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee](https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss)
+### wochenende
+
+* [https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee](https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss)
+### schnee
+
+* [https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee](https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss)
+### regeln
+
+* [https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern](https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss)
+### teilkrankschreibung
+
+* [https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern](https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss)
+### südkorea
+
+* [https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea](https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss)
+### truppenabzug
+
+* [https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea](https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss)
+### potsdam
+
+* [https://www.spiegel.de/panorama/potsdam-zwei-tote-bei-ice-unfall-in-brandenburg](https://www.spiegel.de/panorama/potsdam-zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss)
+### rumänien
+
+* [https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen](https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss)
+### handelsschiffe
+
+* [https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen](https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss)
+### russland
+
+* [https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen](https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss)
+### letzten
+
+* [https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich](https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
+### sébastien
+
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
+### lecornu
+
+* [https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch](https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss)
 
