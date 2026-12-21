@@ -4,338 +4,327 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### weihnachten
+### lindt
 
-* [https://www.spiegel.de/kultur/weihnachten-diese-buecher-platten-und-zeitschriften-empfiehlt-die-kulturredaktion](https://www.spiegel.de/kultur/weihnachten-diese-buecher-platten-und-zeitschriften-empfiehlt-die-kulturredaktion-a-dee58729-7db2-417e-8e94-fad4cc7da83f#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee](https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee-a-d796981c-ca4c-4880-9665-9c3f797b8280#ref=rss)
-* [https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt](https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt-a-155d2d4e-386e-4495-9692-ac17938082ad#ref=rss)
-* [https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war](https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war-a-b8c6f154-e602-48b9-b491-c3d970e070e7#ref=rss)
-### menschen
-
-* [https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert](https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert-a-aa105f0d-ac67-4fea-8c49-fee14067a07c#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut](https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss)
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-* [https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem](https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem-a-b276c3c9-017c-40d1-8099-e88b03209d6c#ref=rss)
-* [https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war](https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war-a-b8c6f154-e602-48b9-b491-c3d970e070e7#ref=rss)
-### israel
-
-* [https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel](https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel-a-88fd6c8d-a757-4506-8944-dc8b333e0c7e#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten](https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten-a-b9152141-0b8f-45f3-a642-64c2d4ce66ba#ref=rss)
-* [https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung](https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss)
-### millionen
-
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### stuttgart
-
-* [https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten](https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten-a-b9152141-0b8f-45f3-a642-64c2d4ce66ba#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott](https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott-a-75f64109-c311-4be0-975d-287d40568c8c#ref=rss)
-### diesem
-
-* [https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert](https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert-a-aa105f0d-ac67-4fea-8c49-fee14067a07c#ref=rss)
-* [https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball](https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball-a-4904f1b5-43e3-4aad-acdf-59f4ffc8ca58#ref=rss)
-* [https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream](https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream-a-d45f2e12-21f6-43f8-bbd1-b78d11bbfaf7#ref=rss)
-### fast
-
-* [https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert](https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert-a-aa105f0d-ac67-4fea-8c49-fee14067a07c#ref=rss)
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-### macht
-
-* [https://www.spiegel.de/stil/coloring-books-warum-ausmalbuecher-erwachsene-beruhigen](https://www.spiegel.de/stil/coloring-books-warum-ausmalbuecher-erwachsene-beruhigen-a-5133e4e6-c208-40f5-93a3-ae8cb0fad50f#ref=rss)
-* [https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball](https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball-a-4904f1b5-43e3-4aad-acdf-59f4ffc8ca58#ref=rss)
-### mann
-
-* [https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst](https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott](https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott-a-75f64109-c311-4be0-975d-287d40568c8c#ref=rss)
-### frankreich
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### david
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-* [https://www.spiegel.de/kultur/jana-magdanz-ueber-der-wanderer-ueber-dem-nebelmeer-wir-sagen-nicht-dass-es-nicht-von-caspar-david-friedrich-stammt-wir-weisen-auf-massive-begruendete-zweifel-hin](https://www.spiegel.de/kultur/jana-magdanz-ueber-der-wanderer-ueber-dem-nebelmeer-wir-sagen-nicht-dass-es-nicht-von-caspar-david-friedrich-stammt-wir-weisen-auf-massive-begruendete-zweifel-hin-a-b5a23f03-38ac-4cf3-b12a-4c665d25d2d3#ref=rss)
-### chancen
-
-* [https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl](https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl-a-0488a841-b6bb-4190-97d1-77785bf558e1#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee](https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee-a-d796981c-ca4c-4880-9665-9c3f797b8280#ref=rss)
-### sorgt
-
-* [https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern](https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern-a-6f7badf6-2d7d-417b-b23c-8aafdbbe30b4#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott](https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott-a-75f64109-c311-4be0-975d-287d40568c8c#ref=rss)
-### frauen
-
-* [https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball](https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball-a-4904f1b5-43e3-4aad-acdf-59f4ffc8ca58#ref=rss)
-### polizei
-
-* [https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet](https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet-a-9721141b-ea21-4994-b98e-995b4ea2ecb9#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott](https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott-a-75f64109-c311-4be0-975d-287d40568c8c#ref=rss)
-### zineb
-
-* [https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel](https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel-a-88fd6c8d-a757-4506-8944-dc8b333e0c7e#ref=rss)
-### bentahila
-
-* [https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel](https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel-a-88fd6c8d-a757-4506-8944-dc8b333e0c7e#ref=rss)
-### neue
-
-* [https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel](https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel-a-88fd6c8d-a757-4506-8944-dc8b333e0c7e#ref=rss)
-* [https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung](https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss)
-### geschäft
-
-* [https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten](https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten-a-b9152141-0b8f-45f3-a642-64c2d4ce66ba#ref=rss)
-### alles
-
-* [https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert](https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert-a-aa105f0d-ac67-4fea-8c49-fee14067a07c#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee](https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee-a-d796981c-ca4c-4880-9665-9c3f797b8280#ref=rss)
-### hilft
-
-* [https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert](https://www.spiegel.de/wirtschaft/service/konsum-hype-dopamin-shopping-in-diesem-onlineshop-gibt-es-fast-alles-und-nichts-wird-geliefert-a-aa105f0d-ac67-4fea-8c49-fee14067a07c#ref=rss)
-* [https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war](https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war-a-b8c6f154-e602-48b9-b491-c3d970e070e7#ref=rss)
-### geschenke
-
-* [https://www.spiegel.de/kultur/weihnachten-diese-buecher-platten-und-zeitschriften-empfiehlt-die-kulturredaktion](https://www.spiegel.de/kultur/weihnachten-diese-buecher-platten-und-zeitschriften-empfiehlt-die-kulturredaktion-a-dee58729-7db2-417e-8e94-fad4cc7da83f#ref=rss)
-### wenigen
-
-* [https://www.spiegel.de/kultur/weihnachten-diese-buecher-platten-und-zeitschriften-empfiehlt-die-kulturredaktion](https://www.spiegel.de/kultur/weihnachten-diese-buecher-platten-und-zeitschriften-empfiehlt-die-kulturredaktion-a-dee58729-7db2-417e-8e94-fad4cc7da83f#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee](https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee-a-d796981c-ca4c-4880-9665-9c3f797b8280#ref=rss)
-### bilder
-
-* [https://www.spiegel.de/stil/coloring-books-warum-ausmalbuecher-erwachsene-beruhigen](https://www.spiegel.de/stil/coloring-books-warum-ausmalbuecher-erwachsene-beruhigen-a-5133e4e6-c208-40f5-93a3-ae8cb0fad50f#ref=rss)
-* [https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war](https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war-a-b8c6f154-e602-48b9-b491-c3d970e070e7#ref=rss)
-### leider
-
-* [https://www.spiegel.de/stil/coloring-books-warum-ausmalbuecher-erwachsene-beruhigen](https://www.spiegel.de/stil/coloring-books-warum-ausmalbuecher-erwachsene-beruhigen-a-5133e4e6-c208-40f5-93a3-ae8cb0fad50f#ref=rss)
-* [https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck](https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a#ref=rss)
-### kind
-
-* [https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht](https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht-a-837c477e-3e19-456f-8577-55058975d6fa#ref=rss)
-### ich
-
-* [https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht](https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht-a-837c477e-3e19-456f-8577-55058975d6fa#ref=rss)
-### angst
-
-* [https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht](https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht-a-837c477e-3e19-456f-8577-55058975d6fa#ref=rss)
-### jahren
-
-* [https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht](https://www.spiegel.de/panorama/ein-bild-und-seine-geschichte-skifahren-als-kind-auch-wenn-ich-geuebt-aussehe-war-ich-das-nicht-a-837c477e-3e19-456f-8577-55058975d6fa#ref=rss)
-* [https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren](https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren-a-de926e09-e1cc-4844-ac5a-1862dcc69562#ref=rss)
-### spanien
-
-* [https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst](https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss)
-### sturm
-
-* [https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst](https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss)
-### diane
-
-* [https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst](https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss)
-### baskenland
-
-* [https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst](https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss)
-### zehntausende
-
-* [https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut](https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss)
-### protestieren
-
-* [https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut](https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss)
-* [https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball](https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball-a-4904f1b5-43e3-4aad-acdf-59f4ffc8ca58#ref=rss)
-### lisnard
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-### jeanluc
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-### mélenchon
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-### laut
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-* [https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee](https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee-a-d796981c-ca4c-4880-9665-9c3f797b8280#ref=rss)
-### gleichauf
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-### liegt
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-### bürgermeister
-
-* [https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf](https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/mecklenburg-vorpommern-ehrennadel-fuer-rechtsextremen-lokalpolitiker-umstritten](https://www.spiegel.de/politik/deutschland/mecklenburg-vorpommern-ehrennadel-fuer-rechtsextremen-lokalpolitiker-umstritten-a-dad60385-d933-45b7-b301-a4e38b2300de#ref=rss)
-### mecklenburgvorpommern
-
-* [https://www.spiegel.de/politik/deutschland/mecklenburg-vorpommern-ehrennadel-fuer-rechtsextremen-lokalpolitiker-umstritten](https://www.spiegel.de/politik/deutschland/mecklenburg-vorpommern-ehrennadel-fuer-rechtsextremen-lokalpolitiker-umstritten-a-dad60385-d933-45b7-b301-a4e38b2300de#ref=rss)
-### linke
-
-* [https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl](https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl-a-0488a841-b6bb-4190-97d1-77785bf558e1#ref=rss)
-### seda
-
-* [https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl](https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl-a-0488a841-b6bb-4190-97d1-77785bf558e1#ref=rss)
-### başayyıldız
-
-* [https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl](https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl-a-0488a841-b6bb-4190-97d1-77785bf558e1#ref=rss)
-### arthur
-
-* [https://www.spiegel.de/sport/fussball/fussball-mamelodi-sundowns-profi-arthur-sales-nach-trainingsunfall-in-lebensgefahr](https://www.spiegel.de/sport/fussball/fussball-mamelodi-sundowns-profi-arthur-sales-nach-trainingsunfall-in-lebensgefahr-a-db2b2e96-c934-4006-af56-2d9a243def62#ref=rss)
-### sales
-
-* [https://www.spiegel.de/sport/fussball/fussball-mamelodi-sundowns-profi-arthur-sales-nach-trainingsunfall-in-lebensgefahr](https://www.spiegel.de/sport/fussball/fussball-mamelodi-sundowns-profi-arthur-sales-nach-trainingsunfall-in-lebensgefahr-a-db2b2e96-c934-4006-af56-2d9a243def62#ref=rss)
-### unter
-
-* [https://www.spiegel.de/sport/fussball/fussball-mamelodi-sundowns-profi-arthur-sales-nach-trainingsunfall-in-lebensgefahr](https://www.spiegel.de/sport/fussball/fussball-mamelodi-sundowns-profi-arthur-sales-nach-trainingsunfall-in-lebensgefahr-a-db2b2e96-c934-4006-af56-2d9a243def62#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/schweiz-hacker-erbeuten-personaldaten-von-tausenden-staatsbediensteten](https://www.spiegel.de/panorama/justiz/schweiz-hacker-erbeuten-personaldaten-von-tausenden-staatsbediensteten-a-cf7f5501-2e37-4044-aa52-ed08bc1d826c#ref=rss)
-### anderem
-
-* [https://www.spiegel.de/kultur/jana-magdanz-ueber-der-wanderer-ueber-dem-nebelmeer-wir-sagen-nicht-dass-es-nicht-von-caspar-david-friedrich-stammt-wir-weisen-auf-massive-begruendete-zweifel-hin](https://www.spiegel.de/kultur/jana-magdanz-ueber-der-wanderer-ueber-dem-nebelmeer-wir-sagen-nicht-dass-es-nicht-von-caspar-david-friedrich-stammt-wir-weisen-auf-massive-begruendete-zweifel-hin-a-b5a23f03-38ac-4cf3-b12a-4c665d25d2d3#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/schweiz-hacker-erbeuten-personaldaten-von-tausenden-staatsbediensteten](https://www.spiegel.de/panorama/justiz/schweiz-hacker-erbeuten-personaldaten-von-tausenden-staatsbediensteten-a-cf7f5501-2e37-4044-aa52-ed08bc1d826c#ref=rss)
-### risiken
-
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-### unterschätzen
-
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-### regelmäßig
-
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-* [https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem](https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem-a-b276c3c9-017c-40d1-8099-e88b03209d6c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt](https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt-a-ca4dd1ec-1de5-4b30-a4b9-e0623ca38423#ref=rss)
 ### offenbar
 
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### viele
+* [https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt](https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss)
+* [https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben](https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3#ref=rss)
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+### macht
 
-* [https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
-* [https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war](https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war-a-b8c6f154-e602-48b9-b491-c3d970e070e7#ref=rss)
-### antti
+* [https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor](https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar](https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar-a-ce1bc01a-bca4-4706-a8ac-7ec550cf296c#ref=rss)
+* [https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden](https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden-a-ea6dd6f9-cb20-4074-876a-d2c8624706cd#ref=rss)
+### deutschland
 
-* [https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren](https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren-a-de926e09-e1cc-4844-ac5a-1862dcc69562#ref=rss)
-### niemi
-
-* [https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren](https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren-a-de926e09-e1cc-4844-ac5a-1862dcc69562#ref=rss)
-### besten
-
-* [https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren](https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren-a-de926e09-e1cc-4844-ac5a-1862dcc69562#ref=rss)
-* [https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt](https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt-a-155d2d4e-386e-4495-9692-ac17938082ad#ref=rss)
-### welt
-
-* [https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren](https://www.spiegel.de/sport/eishockey/nhl-eishockeytorwart-antti-niemi-stirbt-mit-43-jahren-a-de926e09-e1cc-4844-ac5a-1862dcc69562#ref=rss)
-* [https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream](https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream-a-d45f2e12-21f6-43f8-bbd1-b78d11bbfaf7#ref=rss)
-### ulrich
-
-* [https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck](https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a#ref=rss)
-### tukur
-
-* [https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck](https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a#ref=rss)
-### murot
-
-* [https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck](https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a#ref=rss)
-### hannover
-
-* [https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern](https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern-a-6f7badf6-2d7d-417b-b23c-8aafdbbe30b4#ref=rss)
-### geben
-
-* [https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern](https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-videobeweis-panne-bei-hannover-96-gegen-1-fc-kaiserslautern-a-6f7badf6-2d7d-417b-b23c-8aafdbbe30b4#ref=rss)
-* [https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt](https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt-a-155d2d4e-386e-4495-9692-ac17938082ad#ref=rss)
-### staatsbediensteten
-
-* [https://www.spiegel.de/panorama/justiz/schweiz-hacker-erbeuten-personaldaten-von-tausenden-staatsbediensteten](https://www.spiegel.de/panorama/justiz/schweiz-hacker-erbeuten-personaldaten-von-tausenden-staatsbediensteten-a-cf7f5501-2e37-4044-aa52-ed08bc1d826c#ref=rss)
-### sport1
-
-* [https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball](https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball-a-4904f1b5-43e3-4aad-acdf-59f4ffc8ca58#ref=rss)
+* [https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor](https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss)
+* [https://www.spiegel.de/sport/handball/handball-em-tv-quote-5-5-millionen-sehen-finale-zwischen-frankreich-und-deutschland](https://www.spiegel.de/sport/handball/handball-em-tv-quote-5-5-millionen-sehen-finale-zwischen-frankreich-und-deutschland-a-1413d87f-7884-45da-be66-0e67abb20f6c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze](https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b#ref=rss)
 ### zwei
 
-* [https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball](https://www.spiegel.de/sport/fussball/doppelpass-zwei-frauen-stoeren-sendung-und-protestieren-gegen-gewalt-im-fussball-a-4904f1b5-43e3-4aad-acdf-59f4ffc8ca58#ref=rss)
-### wetter
+* [https://www.spiegel.de/panorama/zugspitze-polizeihubschrauber-rettet-bergsteiger-mit-seil-aus-2900-meter-hoehe](https://www.spiegel.de/panorama/zugspitze-polizeihubschrauber-rettet-bergsteiger-mit-seil-aus-2900-meter-hoehe-a-5a4e0e26-dac4-4ba4-b43e-838ffe03ba30#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor](https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft](https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft-a-d7188574-d03c-4320-9c8b-1b3947e45736#ref=rss)
+### besonders
 
-* [https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee](https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee-a-d796981c-ca4c-4880-9665-9c3f797b8280#ref=rss)
-### mild
+* [https://www.spiegel.de/wirtschaft/soziales/wsi-wer-ueber-die-feiertage-arbeiten-muss](https://www.spiegel.de/wirtschaft/soziales/wsi-wer-ueber-die-feiertage-arbeiten-muss-a-4622e6f8-43ca-428c-9259-6de40e741e8f#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet](https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet-a-c7cf0911-1022-4418-b21f-cfcdc0318a31#ref=rss)
+* [https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen](https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen-a-50623902-e462-4287-bf6d-f30924bb0760#ref=rss)
+### teil
 
-* [https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee](https://www.spiegel.de/panorama/wetter-an-weihnachten-so-schlecht-stehen-die-chancen-auf-schnee-a-d796981c-ca4c-4880-9665-9c3f797b8280#ref=rss)
-### schweden
-
-* [https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem](https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem-a-b276c3c9-017c-40d1-8099-e88b03209d6c#ref=rss)
-### offiziell
-
-* [https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem](https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem-a-b276c3c9-017c-40d1-8099-e88b03209d6c#ref=rss)
-### rauchfrei
-
-* [https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem](https://www.spiegel.de/ausland/schweden-ist-jetzt-offiziell-rauchfrei-die-tabakindustrie-freut-sich-trotzdem-a-b276c3c9-017c-40d1-8099-e88b03209d6c#ref=rss)
-### tipps
-
-* [https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt](https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt-a-155d2d4e-386e-4495-9692-ac17938082ad#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott](https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott-a-75f64109-c311-4be0-975d-287d40568c8c#ref=rss)
-### eltern
-
-* [https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war](https://www.spiegel.de/familie/alkoholkranke-eltern-es-war-normal-dass-meine-mutter-an-weihnachten-irgendwann-betrunken-war-a-b8c6f154-e602-48b9-b491-c3d970e070e7#ref=rss)
-### brauneck
-
-* [https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet](https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet-a-9721141b-ea21-4994-b98e-995b4ea2ecb9#ref=rss)
-### sucht
-
-* [https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet](https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet-a-9721141b-ea21-4994-b98e-995b4ea2ecb9#ref=rss)
-### zeugen
-
-* [https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet](https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet-a-9721141b-ea21-4994-b98e-995b4ea2ecb9#ref=rss)
-### vorfall
-
-* [https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet](https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet-a-9721141b-ea21-4994-b98e-995b4ea2ecb9#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott](https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott-a-75f64109-c311-4be0-975d-287d40568c8c#ref=rss)
-### skigebiet
-
-* [https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet](https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet-a-9721141b-ea21-4994-b98e-995b4ea2ecb9#ref=rss)
-### samstag
-
-* [https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet](https://www.spiegel.de/panorama/brauneck-polizei-sucht-zeugen-nach-toedlichem-vorfall-im-skigebiet-a-9721141b-ea21-4994-b98e-995b4ea2ecb9#ref=rss)
-* [https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung](https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss)
-### ausschreitungen
-
-* [https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung](https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss)
-### tel
-
-* [https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung](https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss)
-### aviv
-
-* [https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung](https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss)
-### sollten
-
-* [https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream](https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream-a-d45f2e12-21f6-43f8-bbd1-b78d11bbfaf7#ref=rss)
-* [https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz](https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz-a-b8caac43-426d-4d38-a157-b42323558511#ref=rss)
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada](https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss)
+* [https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig](https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig-a-804f2e80-0549-49b5-87ad-092ed20f3aae#ref=rss)
 ### mehr
 
-* [https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream](https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream-a-d45f2e12-21f6-43f8-bbd1-b78d11bbfaf7#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### jahr
+* [https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen](https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen-a-976b97f4-287a-4446-a9f3-c63f5ee66f68#ref=rss)
+* [https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig](https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig-a-e92ace17-24f5-46ff-90ec-4e35f79c9749#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+### bewerbungen
 
-* [https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream](https://www.spiegel.de/wissenschaft/helgoland-kegelrobben-begeistern-millionenpublikum-im-stream-a-d45f2e12-21f6-43f8-bbd1-b78d11bbfaf7#ref=rss)
-* [https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz](https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz-a-b8caac43-426d-4d38-a157-b42323558511#ref=rss)
-### cyberangriff
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### bayern
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### crédit
+* [https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt](https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss)
+### telekom
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### mutuel
+* [https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt](https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss)
+### plant
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### arkéa
+* [https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt](https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss)
+### rechenzentrum
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### 220
+* [https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt](https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag](https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss)
+### fragen
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### tag
+
+* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
+### northvoltreste
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag](https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss)
+### heide
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag](https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss)
+### lyten
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag](https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss)
+### kaufvertrag
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag](https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss)
+### statt
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag](https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss)
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+### deutlich
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag](https://www.spiegel.de/wirtschaft/unternehmen/northvolt-reste-bei-heide-in-schleswig-holstein-lyten-unterzeichnet-kaufvertrag-a-f1adba21-3e60-481b-a43c-0c1588c4cdb2#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft](https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft-a-d7188574-d03c-4320-9c8b-1b3947e45736#ref=rss)
+### openai
+
+* [https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-hochzeit-schon-wieder-ein-sicherheitsvorfall](https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss)
+### kiagenten
+
+* [https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-hochzeit-schon-wieder-ein-sicherheitsvorfall](https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss)
+### sollten
+
+* [https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-hochzeit-schon-wieder-ein-sicherheitsvorfall](https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss)
+* [https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen](https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen-a-50623902-e462-4287-bf6d-f30924bb0760#ref=rss)
+### weihnachtsbaum
+
+* [https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor](https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/wsi-wer-ueber-die-feiertage-arbeiten-muss](https://www.spiegel.de/wirtschaft/soziales/wsi-wer-ueber-die-feiertage-arbeiten-muss-a-4622e6f8-43ca-428c-9259-6de40e741e8f#ref=rss)
+### nordmanntanne
+
+* [https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor](https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss)
+### 80
+
+* [https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor](https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss)
+* [https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag](https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag-a-0b56be00-fda2-411e-ab69-3b8708411991#ref=rss)
+### erklärt
+
+* [https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor](https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss)
+* [https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen](https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen-a-50623902-e462-4287-bf6d-f30924bb0760#ref=rss)
+### wäre
+
+* [https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor](https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen](https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen-a-976b97f4-287a-4446-a9f3-c63f5ee66f68#ref=rss)
+### bergsteiger
+
+* [https://www.spiegel.de/panorama/zugspitze-polizeihubschrauber-rettet-bergsteiger-mit-seil-aus-2900-meter-hoehe](https://www.spiegel.de/panorama/zugspitze-polizeihubschrauber-rettet-bergsteiger-mit-seil-aus-2900-meter-hoehe-a-5a4e0e26-dac4-4ba4-b43e-838ffe03ba30#ref=rss)
+### höhe
+
+* [https://www.spiegel.de/panorama/zugspitze-polizeihubschrauber-rettet-bergsteiger-mit-seil-aus-2900-meter-hoehe](https://www.spiegel.de/panorama/zugspitze-polizeihubschrauber-rettet-bergsteiger-mit-seil-aus-2900-meter-hoehe-a-5a4e0e26-dac4-4ba4-b43e-838ffe03ba30#ref=rss)
+### polen
+
+* [https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben](https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3#ref=rss)
+### zufolge
+
+* [https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben](https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet](https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet-a-c7cf0911-1022-4418-b21f-cfcdc0318a31#ref=rss)
+### sprüngli
+
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+### schokoladenhersteller
+
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt](https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt-a-ca4dd1ec-1de5-4b30-a4b9-e0623ca38423#ref=rss)
 ### euro
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute](https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss)
-### 115
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+* [https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig](https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig-a-e92ace17-24f5-46ff-90ec-4e35f79c9749#ref=rss)
+### schweizer
 
-* [https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz](https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz-a-b8caac43-426d-4d38-a157-b42323558511#ref=rss)
-### billionen
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt](https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt-a-ca4dd1ec-1de5-4b30-a4b9-e0623ca38423#ref=rss)
+### weihnachtszeit
 
-* [https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz](https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz-a-b8caac43-426d-4d38-a157-b42323558511#ref=rss)
-### dollar
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen](https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen-a-43ff7471-749c-4178-bd29-6dc30080154b#ref=rss)
+### andere
 
-* [https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz](https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz-a-b8caac43-426d-4d38-a157-b42323558511#ref=rss)
-### spott
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet](https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet-a-c7cf0911-1022-4418-b21f-cfcdc0318a31#ref=rss)
+### wahl
 
-* [https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott](https://www.spiegel.de/panorama/justiz/stuttgart-vw-fahrer-rumpelt-durch-stadtbahntunnel-und-sorgt-fuer-spott-a-75f64109-c311-4be0-975d-287d40568c8c#ref=rss)
+* [https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt](https://www.spiegel.de/wirtschaft/lindt-und-spruengli-hat-sich-der-schokoladenhersteller-bei-preisen-verzockt-a-f891dfb4-50a0-4543-acbf-dd7f4ae3686c#ref=rss)
+* [https://www.spiegel.de/kultur/literatur/buecher-schenken-dieses-tool-hilft-ihnen-bei-der-wahl-des-richtigen-geschenks](https://www.spiegel.de/kultur/literatur/buecher-schenken-dieses-tool-hilft-ihnen-bei-der-wahl-des-richtigen-geschenks-a-fca50585-845b-4344-a04f-a97ecc05b223#ref=rss)
+### arbeiten
+
+* [https://www.spiegel.de/wirtschaft/soziales/wsi-wer-ueber-die-feiertage-arbeiten-muss](https://www.spiegel.de/wirtschaft/soziales/wsi-wer-ueber-die-feiertage-arbeiten-muss-a-4622e6f8-43ca-428c-9259-6de40e741e8f#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### david
+
+* [https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag](https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag-a-0b56be00-fda2-411e-ab69-3b8708411991#ref=rss)
+### letterman
+
+* [https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag](https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag-a-0b56be00-fda2-411e-ab69-3b8708411991#ref=rss)
+### geburtstag
+
+* [https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag](https://www.spiegel.de/kultur/tv/david-letterman-hat-hoellische-angst-vor-seinem-80-geburtstag-a-0b56be00-fda2-411e-ab69-3b8708411991#ref=rss)
+### katherina
+
+* [https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar](https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar-a-ce1bc01a-bca4-4706-a8ac-7ec550cf296c#ref=rss)
+### reiche
+
+* [https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar](https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar-a-ce1bc01a-bca4-4706-a8ac-7ec550cf296c#ref=rss)
+### wirtschaftsministerin
+
+* [https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar](https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar-a-ce1bc01a-bca4-4706-a8ac-7ec550cf296c#ref=rss)
+### avengers
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada](https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss)
+### doomsday
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada](https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss)
+### dune
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada](https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss)
+### 3
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada](https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss)
+### usa
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada](https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss)
+* [https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden](https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden-a-ea6dd6f9-cb20-4074-876a-d2c8624706cd#ref=rss)
+### allem
+
+* [https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada](https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss)
+* [https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot](https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7#ref=rss)
+### wo
+
+* [https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet](https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet-a-c7cf0911-1022-4418-b21f-cfcdc0318a31#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+### kostet
+
+* [https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet](https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet-a-c7cf0911-1022-4418-b21f-cfcdc0318a31#ref=rss)
+* [https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig](https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig-a-804f2e80-0549-49b5-87ad-092ed20f3aae#ref=rss)
+### carsten
+
+* [https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen](https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen-a-43ff7471-749c-4178-bd29-6dc30080154b#ref=rss)
+### linnemann
+
+* [https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen](https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen-a-43ff7471-749c-4178-bd29-6dc30080154b#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen](https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen-a-43ff7471-749c-4178-bd29-6dc30080154b#ref=rss)
+### alle
+
+* [https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen](https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen-a-43ff7471-749c-4178-bd29-6dc30080154b#ref=rss)
+### ausbau
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze](https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b#ref=rss)
+### neuen
+
+* [https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor](https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02#ref=rss)
+* [https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig](https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig-a-804f2e80-0549-49b5-87ad-092ed20f3aae#ref=rss)
+### diskutiert
+
+* [https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor](https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02#ref=rss)
+* [https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig](https://www.spiegel.de/geschichte/monarchien-in-europa-was-kostet-ein-koenig-a-804f2e80-0549-49b5-87ad-092ed20f3aae#ref=rss)
+### burkhard
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+### garweg
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+### ernstvolker
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+### staub
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+### hinweise
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+### mutmaßlichen
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+### exrafterroristen
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+### neue
+
+* [https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen](https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen](https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen-a-976b97f4-287a-4446-a9f3-c63f5ee66f68#ref=rss)
+### frankie
+
+* [https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot](https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7#ref=rss)
+### valli
+
+* [https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot](https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7#ref=rss)
+### four
+
+* [https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot](https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7#ref=rss)
+### seasons
+
+* [https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot](https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7#ref=rss)
+### linke
+
+* [https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden](https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden-a-ea6dd6f9-cb20-4074-876a-d2c8624706cd#ref=rss)
+### ro
+
+* [https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden](https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden-a-ea6dd6f9-cb20-4074-876a-d2c8624706cd#ref=rss)
+### khanna
+
+* [https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden](https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden-a-ea6dd6f9-cb20-4074-876a-d2c8624706cd#ref=rss)
+### opel
+
+* [https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen](https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen-a-976b97f4-287a-4446-a9f3-c63f5ee66f68#ref=rss)
+### combo
+
+* [https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen](https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen-a-976b97f4-287a-4446-a9f3-c63f5ee66f68#ref=rss)
+### euermittler
+
+* [https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt](https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt-a-ca4dd1ec-1de5-4b30-a4b9-e0623ca38423#ref=rss)
+### munitionsfabrik
+
+* [https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt](https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt-a-ca4dd1ec-1de5-4b30-a4b9-e0623ca38423#ref=rss)
+### krise
+
+* [https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt](https://www.spiegel.de/politik/deutschland/news-gewalt-in-israel-eu-ermittler-in-serbischer-munitionsfabrik-krise-beim-schokohersteller-lindt-a-ca4dd1ec-1de5-4b30-a4b9-e0623ca38423#ref=rss)
+### bricht
+
+* [https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen](https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen-a-50623902-e462-4287-bf6d-f30924bb0760#ref=rss)
+### absprachen
+
+* [https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen](https://www.spiegel.de/karriere/karriere-coaching-geschaeftspartner-bricht-absprachen-so-ziehen-sie-grenzen-a-50623902-e462-4287-bf6d-f30924bb0760#ref=rss)
+### arbeitslosigkeit
+
+* [https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig](https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig-a-e92ace17-24f5-46ff-90ec-4e35f79c9749#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### zeit
+
+* [https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig](https://www.spiegel.de/karriere/arbeitslosigkeit-am-monatsende-blieben-vielleicht-40-euro-uebrig-a-e92ace17-24f5-46ff-90ec-4e35f79c9749#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### arbeitslose
+
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### akademiker
+
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### kämpft
+
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### 400
+
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+### stattdessen
+
+* [https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen](https://www.spiegel.de/start/arbeitslose-akademiker-duale-bwl-absolventin-kaempft-mit-400-bewerbungen-a-60c29572-926b-40ea-b0b0-94586934bfe7#ref=rss)
+* [https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob](https://www.spiegel.de/start/arbeitslose-akademiker-biologin-kaempft-mit-100-bewerbungen-um-naturschutzjob-a-2eed9545-fb4a-4c4b-a33f-bcad0ff0da65#ref=rss)
+### eisbären
+
+* [https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft](https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft-a-d7188574-d03c-4320-9c8b-1b3947e45736#ref=rss)
+### mutter
+
+* [https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft](https://www.spiegel.de/wissenschaft/natur/island-eisbaeren-gesichtet-jungtier-erschossen-suche-nach-mutter-laeuft-a-d7188574-d03c-4320-9c8b-1b3947e45736#ref=rss)
 
