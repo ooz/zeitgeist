@@ -4,306 +4,325 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
+### gericht
+
+* [https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall](https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22#ref=rss)
+* [https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten](https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten-a-d624a477-41c8-4633-b66f-4a5902d54141#ref=rss)
+* [https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal](https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal-a-3b6de4ba-34f0-4156-b6a4-c4022dab7837#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
 ### jahren
 
-* [https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse](https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse-a-b4019e98-944f-48f6-97fa-d215c2d89a7d#ref=rss)
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise](https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise-a-0359c3af-b90a-4df4-8395-5d22a11eabac#ref=rss)
-* [https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben](https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben-a-52612fbb-ef0e-4112-9293-05ecd8d88a60#ref=rss)
-### washington
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab](https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030#ref=rss)
-### usa
-
-* [https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab](https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander](https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss)
-* [https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege](https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss)
-* [https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden](https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150#ref=rss)
-### new
-
-* [https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll](https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll-a-cbc71723-40ad-46ac-9b74-cf1b9bb674dc#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
-### york
-
-* [https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll](https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll-a-cbc71723-40ad-46ac-9b74-cf1b9bb674dc#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
-### city
-
-* [https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll](https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll-a-cbc71723-40ad-46ac-9b74-cf1b9bb674dc#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
-### donald
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander](https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss)
-* [https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege](https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss)
-### trump
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander](https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss)
-* [https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege](https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-* [https://www.spiegel.de/karriere/rente-laenger-arbeiten-gegen-die-krise-der-wichtigste-punkt-wird-vergessen](https://www.spiegel.de/karriere/rente-laenger-arbeiten-gegen-die-krise-der-wichtigste-punkt-wird-vergessen-a-59c83e8e-8bfd-4818-9415-e89f397ec58c#ref=rss)
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-### rente
-
-* [https://www.spiegel.de/karriere/rente-laenger-arbeiten-gegen-die-krise-der-wichtigste-punkt-wird-vergessen](https://www.spiegel.de/karriere/rente-laenger-arbeiten-gegen-die-krise-der-wichtigste-punkt-wird-vergessen-a-59c83e8e-8bfd-4818-9415-e89f397ec58c#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63](https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63-a-00248018-1f79-404d-abda-81f095a28804#ref=rss)
-### martin
-
-* [https://www.spiegel.de/karriere/rente-laenger-arbeiten-gegen-die-krise-der-wichtigste-punkt-wird-vergessen](https://www.spiegel.de/karriere/rente-laenger-arbeiten-gegen-die-krise-der-wichtigste-punkt-wird-vergessen-a-59c83e8e-8bfd-4818-9415-e89f397ec58c#ref=rss)
-* [https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab](https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab-a-9a021d42-4e66-449f-968c-fe4e37bc718f#ref=rss)
-### zwei
-
-* [https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben](https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben-a-29f0859d-95d2-40dd-b724-e1d79282cbbd#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen](https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce#ref=rss)
-* [https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen](https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen-a-c65c655c-cd7a-4941-933b-843f8e35f72d#ref=rss)
-### männer
-
-* [https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen](https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce#ref=rss)
-* [https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner](https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner-a-f32463cc-4d86-47d7-89c6-27e28b164741#ref=rss)
-### ägypten
-
-* [https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt](https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss)
-* [https://www.spiegel.de/ausland/aegypten-in-kairo-blinken-die-nikolausmuetzen-ganz-ohne-kulturkampf](https://www.spiegel.de/ausland/aegypten-in-kairo-blinken-die-nikolausmuetzen-ganz-ohne-kulturkampf-a-bddd4c22-d641-459a-854f-60a7556f8411#ref=rss)
-### euro
-
-* [https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze](https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7#ref=rss)
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-### löhne
-
-* [https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse](https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse-a-b4019e98-944f-48f6-97fa-d215c2d89a7d#ref=rss)
-### gehälter
-
-* [https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse](https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse-a-b4019e98-944f-48f6-97fa-d215c2d89a7d#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse](https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse-a-b4019e98-944f-48f6-97fa-d215c2d89a7d#ref=rss)
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-### preise
-
-* [https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse](https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse-a-b4019e98-944f-48f6-97fa-d215c2d89a7d#ref=rss)
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-### kreuz
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-### stiftung
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-### unter
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-* [https://www.spiegel.de/ausland/aegypten-in-kairo-blinken-die-nikolausmuetzen-ganz-ohne-kulturkampf](https://www.spiegel.de/ausland/aegypten-in-kairo-blinken-die-nikolausmuetzen-ganz-ohne-kulturkampf-a-bddd4c22-d641-459a-854f-60a7556f8411#ref=rss)
-### empört
-
-* [https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft](https://www.spiegel.de/ausland/rotes-kreuz-hauptsitz-in-washington-wird-wohl-fuer-spottpreis-an-stiftung-von-donald-trump-verkauft-a-0f2e16a9-19b1-460f-9ab4-9a6387b1c3ba#ref=rss)
-* [https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden](https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150#ref=rss)
-### geplant
-
-* [https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben](https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben-a-29f0859d-95d2-40dd-b724-e1d79282cbbd#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen](https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce#ref=rss)
-### versucht
-
-* [https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben](https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben-a-29f0859d-95d2-40dd-b724-e1d79282cbbd#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein](https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27#ref=rss)
-### mögliche
-
-* [https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben](https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben-a-29f0859d-95d2-40dd-b724-e1d79282cbbd#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll](https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll-a-cbc71723-40ad-46ac-9b74-cf1b9bb674dc#ref=rss)
-### badenwürttemberg
-
-* [https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen](https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce#ref=rss)
-### italien
-
-* [https://www.spiegel.de/ausland/italien-mitte-links-parteien-einigen-sich-auf-gemeinsames-programm-gegen-meloni](https://www.spiegel.de/ausland/italien-mitte-links-parteien-einigen-sich-auf-gemeinsames-programm-gegen-meloni-a-ad0ebfe2-543c-436d-b7ab-de955d5b0ff6#ref=rss)
-### gemeinsames
-
-* [https://www.spiegel.de/ausland/italien-mitte-links-parteien-einigen-sich-auf-gemeinsames-programm-gegen-meloni](https://www.spiegel.de/ausland/italien-mitte-links-parteien-einigen-sich-auf-gemeinsames-programm-gegen-meloni-a-ad0ebfe2-543c-436d-b7ab-de955d5b0ff6#ref=rss)
-### offenbar
-
-* [https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt](https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab](https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030#ref=rss)
-### ramses
-
-* [https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt](https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss)
-### ii
-
-* [https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt](https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss)
-### liegt
-
-* [https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt](https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss)
-* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
-### harry
-
-* [https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen](https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen-a-c65c655c-cd7a-4941-933b-843f8e35f72d#ref=rss)
-### potter
-
-* [https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen](https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen-a-c65c655c-cd7a-4941-933b-843f8e35f72d#ref=rss)
-### daniel
-
-* [https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen](https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen-a-c65c655c-cd7a-4941-933b-843f8e35f72d#ref=rss)
-### radcliffe
-
-* [https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen](https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen-a-c65c655c-cd7a-4941-933b-843f8e35f72d#ref=rss)
-### rolle
-
-* [https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen](https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen-a-c65c655c-cd7a-4941-933b-843f8e35f72d#ref=rss)
-* [https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben](https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben-a-52612fbb-ef0e-4112-9293-05ecd8d88a60#ref=rss)
-### klage
-
-* [https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze](https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7#ref=rss)
-### kommunen
-
-* [https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze](https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7#ref=rss)
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-### kinder
-
-* [https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze](https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7#ref=rss)
-* [https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet](https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet-a-405706ba-023e-4be1-bb5a-c46328bc0f84#ref=rss)
-### weiterhin
-
-* [https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze](https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7#ref=rss)
-* [https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege](https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss)
-### ohne
-
-* [https://www.spiegel.de/ausland/aegypten-in-kairo-blinken-die-nikolausmuetzen-ganz-ohne-kulturkampf](https://www.spiegel.de/ausland/aegypten-in-kairo-blinken-die-nikolausmuetzen-ganz-ohne-kulturkampf-a-bddd4c22-d641-459a-854f-60a7556f8411#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll](https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll-a-cbc71723-40ad-46ac-9b74-cf1b9bb674dc#ref=rss)
-### florian
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen](https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen-a-1456b2a0-300a-4e17-8e4d-85b8c0ba0f7d#ref=rss)
-### fritsch
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen](https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen-a-1456b2a0-300a-4e17-8e4d-85b8c0ba0f7d#ref=rss)
-### internationale
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen](https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen-a-1456b2a0-300a-4e17-8e4d-85b8c0ba0f7d#ref=rss)
-### deutschen
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen](https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen-a-1456b2a0-300a-4e17-8e4d-85b8c0ba0f7d#ref=rss)
-### ukraine
-
-* [https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein](https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27#ref=rss)
-### allerdings
-
-* [https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein](https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise](https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise-a-0359c3af-b90a-4df4-8395-5d22a11eabac#ref=rss)
-### auto
-
-* [https://www.spiegel.de/panorama/stuttgart-zeuge-zu-stadtbahntunnel-irrfahrt-seelenruhig-runtergefahren](https://www.spiegel.de/panorama/stuttgart-zeuge-zu-stadtbahntunnel-irrfahrt-seelenruhig-runtergefahren-a-ccd8fa4f-7c56-49e5-aba0-dbca0400a242#ref=rss)
-* [https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden](https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150#ref=rss)
-### kuba
-
-* [https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab](https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030#ref=rss)
-### insel
-
-* [https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab](https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030#ref=rss)
-### lage
-
-* [https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab](https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander](https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss)
-### umwelthilfe
-
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-### stunde
-
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-### großen
-
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-* [https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab](https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca#ref=rss)
-### kostet
-
-* [https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren](https://www.spiegel.de/mobilitaet/auto/umwelthilfe-wirft-staedten-ramsch-vor-und-fordert-deutlich-hoehere-parkgebuehren-a-e2d6678c-ab3e-4345-a3d0-124501cf1dfd#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/renten-system-was-die-abweichung-vom-konzept-der-rentenkommission-kostet](https://www.spiegel.de/wirtschaft/soziales/renten-system-was-die-abweichung-vom-konzept-der-rentenkommission-kostet-a-82755b99-9d5c-46c9-8174-972ea83c680c#ref=rss)
-### arzt
-
-* [https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll](https://www.spiegel.de/panorama/justiz/us-klinik-feuert-arzt-weil-er-schwangeren-riskante-medikamente-verabreicht-haben-soll-a-cbc71723-40ad-46ac-9b74-cf1b9bb674dc#ref=rss)
-### hoch
-
-* [https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise](https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise-a-0359c3af-b90a-4df4-8395-5d22a11eabac#ref=rss)
-* [https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet](https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet-a-405706ba-023e-4be1-bb5a-c46328bc0f84#ref=rss)
-### studie
-
-* [https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise](https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise-a-0359c3af-b90a-4df4-8395-5d22a11eabac#ref=rss)
-### ich
-
-* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
-* [https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab](https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab-a-9a021d42-4e66-449f-968c-fe4e37bc718f#ref=rss)
-### thorsten
-
-* [https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63](https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63-a-00248018-1f79-404d-abda-81f095a28804#ref=rss)
-### frei
-
-* [https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63](https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63-a-00248018-1f79-404d-abda-81f095a28804#ref=rss)
-### zustimmung
-
-* [https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63](https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63-a-00248018-1f79-404d-abda-81f095a28804#ref=rss)
-### christina
-
-* [https://www.spiegel.de/start/ein-blick-in-den-kalender-von-top-beraterin-christina-ellringmann](https://www.spiegel.de/start/ein-blick-in-den-kalender-von-top-beraterin-christina-ellringmann-a-81427be9-1ae7-4f5f-a989-56fe3a822323#ref=rss)
-### ellringmann
-
-* [https://www.spiegel.de/start/ein-blick-in-den-kalender-von-top-beraterin-christina-ellringmann](https://www.spiegel.de/start/ein-blick-in-den-kalender-von-top-beraterin-christina-ellringmann-a-81427be9-1ae7-4f5f-a989-56fe3a822323#ref=rss)
-### konzept
-
-* [https://www.spiegel.de/wirtschaft/soziales/renten-system-was-die-abweichung-vom-konzept-der-rentenkommission-kostet](https://www.spiegel.de/wirtschaft/soziales/renten-system-was-die-abweichung-vom-konzept-der-rentenkommission-kostet-a-82755b99-9d5c-46c9-8174-972ea83c680c#ref=rss)
-### rentenkommission
-
-* [https://www.spiegel.de/wirtschaft/soziales/renten-system-was-die-abweichung-vom-konzept-der-rentenkommission-kostet](https://www.spiegel.de/wirtschaft/soziales/renten-system-was-die-abweichung-vom-konzept-der-rentenkommission-kostet-a-82755b99-9d5c-46c9-8174-972ea83c680c#ref=rss)
-### friedrich
-
-* [https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab](https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca#ref=rss)
+* [https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall](https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22#ref=rss)
+* [https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer](https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer-a-3608e48e-7fef-48dd-8afa-a640a73e1b70#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+* [https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt](https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt-a-7f5a54e9-0f6d-4303-9d50-155944e6339e#ref=rss)
+### afd
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china](https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china-a-7c393168-63c8-42cf-b523-442c670847a9#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken-a-2dd1f382-6c6e-4dff-a478-e466063513a2#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd](https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss)
+### china
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china](https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china-a-7c393168-63c8-42cf-b523-442c670847a9#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr](https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss)
+### jahre
+
+* [https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross](https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross-a-8ee1c0b8-155e-4bd8-820e-d1a0fb5b6043#ref=rss)
+* [https://www.spiegel.de/geschichte/halbwaise-nach-dem-krieg-wieso-ein-81-jaehriger-immer-noch-kleidung-secondhand-kauft](https://www.spiegel.de/geschichte/halbwaise-nach-dem-krieg-wieso-ein-81-jaehriger-immer-noch-kleidung-secondhand-kauft-a-560308a8-911f-4abd-ab06-33e028b0c2c3#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### diego
+
+* [https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall](https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22#ref=rss)
+* [https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten](https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten-a-d624a477-41c8-4633-b66f-4a5902d54141#ref=rss)
+### maradona
+
+* [https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall](https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22#ref=rss)
+* [https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten](https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten-a-d624a477-41c8-4633-b66f-4a5902d54141#ref=rss)
+### felix
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers](https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef](https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef-a-b5e2b456-cfe2-4f5a-b64e-366fdbfd2cd8#ref=rss)
+### magdeburg
+
+* [https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers](https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken-a-2dd1f382-6c6e-4dff-a478-e466063513a2#ref=rss)
+### zeigt
+
+* [https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer](https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer-a-3608e48e-7fef-48dd-8afa-a640a73e1b70#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+* [https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf](https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf-a-8e7473fa-5468-486a-b0f8-dcb19b2d80f8#ref=rss)
 ### merz
 
-* [https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab](https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca#ref=rss)
-### dungeon
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china](https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china-a-7c393168-63c8-42cf-b523-442c670847a9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd](https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss)
+### rowling
 
-* [https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner](https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner-a-f32463cc-4d86-47d7-89c6-27e28b164741#ref=rss)
-### crawler
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt-a-a613e889-ba96-4ba4-a6f1-3cbb87f9b57f#ref=rss)
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt-a-5319b41f-7699-4ad8-b826-944bd4af1b21#ref=rss)
+### neue
 
-* [https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner](https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner-a-f32463cc-4d86-47d7-89c6-27e28b164741#ref=rss)
-### carl
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt-a-a613e889-ba96-4ba4-a6f1-3cbb87f9b57f#ref=rss)
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt-a-5319b41f-7699-4ad8-b826-944bd4af1b21#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr](https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss)
+### drei
 
-* [https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner](https://www.spiegel.de/kultur/literatur/dungeon-crawler-carl-ist-dieses-buch-das-perfekte-weihnachtsgeschenk-fuer-maenner-a-f32463cc-4d86-47d7-89c6-27e28b164741#ref=rss)
-### uno
+* [https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten](https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten-a-d624a477-41c8-4633-b66f-4a5902d54141#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr](https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss)
+### sachsenanhalt
 
-* [https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander](https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss)
-### frank
+* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken-a-2dd1f382-6c6e-4dff-a478-e466063513a2#ref=rss)
+* [https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund](https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund-a-25629714-8bed-4d00-9994-8c88d8c492da#ref=rss)
+### klopp
 
-* [https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander](https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss)
-### fitness
+* [https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross](https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross-a-8ee1c0b8-155e-4bd8-820e-d1a0fb5b6043#ref=rss)
+### fall
 
-* [https://www.spiegel.de/fitness/fitness-warum-ihre-knochen-ein-anderes-training-brauchen-als-ihr-herz](https://www.spiegel.de/fitness/fitness-warum-ihre-knochen-ein-anderes-training-brauchen-als-ihr-herz-a-428f0c31-fb70-4831-8a10-61ad17f03741#ref=rss)
-* [https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet](https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet-a-405706ba-023e-4be1-bb5a-c46328bc0f84#ref=rss)
-### erklärt
+* [https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch](https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch-a-45988a57-a626-453b-90eb-88b2b54fa378#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst](https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst-a-4d5c08f8-5826-43d9-aa39-0ebf4149ee26#ref=rss)
+* [https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf](https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf-a-8e7473fa-5468-486a-b0f8-dcb19b2d80f8#ref=rss)
+### zehntausende
 
-* [https://www.spiegel.de/fitness/fitness-warum-ihre-knochen-ein-anderes-training-brauchen-als-ihr-herz](https://www.spiegel.de/fitness/fitness-warum-ihre-knochen-ein-anderes-training-brauchen-als-ihr-herz-a-428f0c31-fb70-4831-8a10-61ad17f03741#ref=rss)
-* [https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet](https://www.spiegel.de/fitness/fitness-was-ihre-griffkraft-ueber-ein-langes-leben-verraet-a-405706ba-023e-4be1-bb5a-c46328bc0f84#ref=rss)
-### richard
+* [https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus](https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus-a-d5daa95b-7ac6-4bbc-8e8e-ac43a76eb98f#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### buenos
 
-* [https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben](https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben-a-52612fbb-ef0e-4112-9293-05ecd8d88a60#ref=rss)
-### portnow
+* [https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall](https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22#ref=rss)
+### aires
 
-* [https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben](https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben-a-52612fbb-ef0e-4112-9293-05ecd8d88a60#ref=rss)
-### gestorben
+* [https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall](https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22#ref=rss)
+### schule
 
-* [https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben](https://www.spiegel.de/kultur/kino/richard-portnow-ist-tot-sopranos-star-mit-79-jahren-gestorben-a-52612fbb-ef0e-4112-9293-05ecd8d88a60#ref=rss)
-### schindler
+* [https://www.spiegel.de/panorama/justiz/muehlhausen-17-jaehriger-in-u-haft-nach-amoktat-an-schule-in-thueringen](https://www.spiegel.de/panorama/justiz/muehlhausen-17-jaehriger-in-u-haft-nach-amoktat-an-schule-in-thueringen-a-45827fbf-c515-4eac-a8bb-7c2a17303df5#ref=rss)
+### thüringen
 
-* [https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab](https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab-a-9a021d42-4e66-449f-968c-fe4e37bc718f#ref=rss)
-### gar
+* [https://www.spiegel.de/panorama/justiz/muehlhausen-17-jaehriger-in-u-haft-nach-amoktat-an-schule-in-thueringen](https://www.spiegel.de/panorama/justiz/muehlhausen-17-jaehriger-in-u-haft-nach-amoktat-an-schule-in-thueringen-a-45827fbf-c515-4eac-a8bb-7c2a17303df5#ref=rss)
+### arbeitete
 
-* [https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab](https://www.spiegel.de/sport/darts-martin-schindler-rechnet-mit-onlinehassern-ab-a-9a021d42-4e66-449f-968c-fe4e37bc718f#ref=rss)
-* [https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden](https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150#ref=rss)
-### wetten
+* [https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers](https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017#ref=rss)
+* [https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross](https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross-a-8ee1c0b8-155e-4bd8-820e-d1a0fb5b6043#ref=rss)
+### spiegelinformationen
 
-* [https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege](https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss)
-### kriege
+* [https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers](https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017#ref=rss)
+* [https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund](https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund-a-25629714-8bed-4d00-9994-8c88d8c492da#ref=rss)
+### büro
 
-* [https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege](https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss)
-### todesfälle
+* [https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers](https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017#ref=rss)
+* [https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht](https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht-a-d4a2f3b6-a6d6-4e04-a7de-1238f70900e5#ref=rss)
+### alice
 
-* [https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege](https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss)
+* [https://www.spiegel.de/sport/radsport/irische-olympionikin-alice-sharpe-beklagt-diebstahl-von-medaillen-aus-ihrem-auto](https://www.spiegel.de/sport/radsport/irische-olympionikin-alice-sharpe-beklagt-diebstahl-von-medaillen-aus-ihrem-auto-a-96ad0f71-7c89-48b9-92ee-a01c1980ae7c#ref=rss)
+### sharpe
+
+* [https://www.spiegel.de/sport/radsport/irische-olympionikin-alice-sharpe-beklagt-diebstahl-von-medaillen-aus-ihrem-auto](https://www.spiegel.de/sport/radsport/irische-olympionikin-alice-sharpe-beklagt-diebstahl-von-medaillen-aus-ihrem-auto-a-96ad0f71-7c89-48b9-92ee-a01c1980ae7c#ref=rss)
+### medaillen
+
+* [https://www.spiegel.de/sport/radsport/irische-olympionikin-alice-sharpe-beklagt-diebstahl-von-medaillen-aus-ihrem-auto](https://www.spiegel.de/sport/radsport/irische-olympionikin-alice-sharpe-beklagt-diebstahl-von-medaillen-aus-ihrem-auto-a-96ad0f71-7c89-48b9-92ee-a01c1980ae7c#ref=rss)
+### bsi
+
+* [https://www.spiegel.de/netzwelt/bsi-sieht-nachbesserungsbedarf-bei-digitaler-brieftasche](https://www.spiegel.de/netzwelt/bsi-sieht-nachbesserungsbedarf-bei-digitaler-brieftasche-a-0cd6264c-9942-483e-9095-afde16781b29#ref=rss)
+### kurz
+
+* [https://www.spiegel.de/netzwelt/bsi-sieht-nachbesserungsbedarf-bei-digitaler-brieftasche](https://www.spiegel.de/netzwelt/bsi-sieht-nachbesserungsbedarf-bei-digitaler-brieftasche-a-0cd6264c-9942-483e-9095-afde16781b29#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken-a-2dd1f382-6c6e-4dff-a478-e466063513a2#ref=rss)
+### nintendo
+
+* [https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer](https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer-a-3608e48e-7fef-48dd-8afa-a640a73e1b70#ref=rss)
+### ersten
+
+* [https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer](https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer-a-3608e48e-7fef-48dd-8afa-a640a73e1b70#ref=rss)
+### trailer
+
+* [https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer](https://www.spiegel.de/kultur/kino/the-legend-of-zelda-kinofilm-nintendo-veroeffentlicht-ersten-trailer-a-3608e48e-7fef-48dd-8afa-a640a73e1b70#ref=rss)
+### mathias
+
+* [https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef](https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef-a-b5e2b456-cfe2-4f5a-b64e-366fdbfd2cd8#ref=rss)
+### döpfner
+
+* [https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef](https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef-a-b5e2b456-cfe2-4f5a-b64e-366fdbfd2cd8#ref=rss)
+### banaszak
+
+* [https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef](https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef-a-b5e2b456-cfe2-4f5a-b64e-366fdbfd2cd8#ref=rss)
+### springerchef
+
+* [https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef](https://www.spiegel.de/politik/deutschland/mathias-doepfner-felix-banaszak-verteidigt-erbschleicher-kritik-an-springer-chef-a-b5e2b456-cfe2-4f5a-b64e-366fdbfd2cd8#ref=rss)
+### friedrich
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china](https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china-a-7c393168-63c8-42cf-b523-442c670847a9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd](https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss)
+### kanzler
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china](https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china-a-7c393168-63c8-42cf-b523-442c670847a9#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd](https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss)
+### lage
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china](https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china-a-7c393168-63c8-42cf-b523-442c670847a9#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr](https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss)
+### flávio
+
+* [https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht](https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht-a-d4a2f3b6-a6d6-4e04-a7de-1238f70900e5#ref=rss)
+### bolsonaro
+
+* [https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht](https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht-a-d4a2f3b6-a6d6-4e04-a7de-1238f70900e5#ref=rss)
+### harrypotterserie
+
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt-a-a613e889-ba96-4ba4-a6f1-3cbb87f9b57f#ref=rss)
+### boykott
+
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt-a-a613e889-ba96-4ba4-a6f1-3cbb87f9b57f#ref=rss)
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt-a-5319b41f-7699-4ad8-b826-944bd4af1b21#ref=rss)
+### jk
+
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-von-j-k-rowling-wenig-bringt-a-a613e889-ba96-4ba4-a6f1-3cbb87f9b57f#ref=rss)
+### haftstrafen
+
+* [https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten](https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten-a-d624a477-41c8-4633-b66f-4a5902d54141#ref=rss)
+### migranten
+
+* [https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken](https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken-a-2dd1f382-6c6e-4dff-a478-e466063513a2#ref=rss)
+### harry
+
+* [https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt](https://www.spiegel.de/kultur/tv/harry-potter-serie-warum-ein-boykott-als-solidaritaet-mit-trans-menschen-gilt-a-5319b41f-7699-4ad8-b826-944bd4af1b21#ref=rss)
+### jürgen
+
+* [https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross](https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross-a-8ee1c0b8-155e-4bd8-820e-d1a0fb5b6043#ref=rss)
+### alles
+
+* [https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross](https://www.spiegel.de/sport/fussball/juergen-klopp-raet-zur-zahnpflege-dann-wirken-sie-nicht-so-gross-a-8ee1c0b8-155e-4bd8-820e-d1a0fb5b6043#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd](https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss)
+### macht
+
+* [https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd](https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss)
+* [https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat](https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss)
+### polizist
+
+* [https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch](https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch-a-45988a57-a626-453b-90eb-88b2b54fa378#ref=rss)
+### mann
+
+* [https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch](https://www.spiegel.de/panorama/justiz/duesseldorf-polizist-schiesst-auf-obdachlosen-bgh-kassiert-freispruch-a-45988a57-a626-453b-90eb-88b2b54fa378#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### selenskyj
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+### andrij
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+### janewskyj
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+### walerij
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+### saluschnyj
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+### botschafter
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+### london
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+### neuen
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss)
+* [https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund](https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund-a-25629714-8bed-4d00-9994-8c88d8c492da#ref=rss)
+### südbaden
+
+* [https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben](https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494#ref=rss)
+### tatverdächtige
+
+* [https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben](https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst](https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst-a-4d5c08f8-5826-43d9-aa39-0ebf4149ee26#ref=rss)
+### behörden
+
+* [https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben](https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494#ref=rss)
+### hamas
+
+* [https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat](https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss)
+### krieg
+
+* [https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat](https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss)
+* [https://www.spiegel.de/geschichte/halbwaise-nach-dem-krieg-wieso-ein-81-jaehriger-immer-noch-kleidung-secondhand-kauft](https://www.spiegel.de/geschichte/halbwaise-nach-dem-krieg-wieso-ein-81-jaehriger-immer-noch-kleidung-secondhand-kauft-a-560308a8-911f-4abd-ab06-33e028b0c2c3#ref=rss)
+### aktivrente
+
+* [https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus](https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus-a-d5daa95b-7ac6-4bbc-8e8e-ac43a76eb98f#ref=rss)
+### rentner
+
+* [https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus](https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus-a-d5daa95b-7ac6-4bbc-8e8e-ac43a76eb98f#ref=rss)
+### steuerfreie
+
+* [https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus](https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus-a-d5daa95b-7ac6-4bbc-8e8e-ac43a76eb98f#ref=rss)
+### diesem
+
+* [https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus](https://www.spiegel.de/politik/aktivrente-experten-gehen-von-mehrkosten-fuer-steuerzahler-durch-staerkere-nachfrage-aus-a-d5daa95b-7ac6-4bbc-8e8e-ac43a76eb98f#ref=rss)
+* [https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal](https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal-a-3b6de4ba-34f0-4156-b6a4-c4022dab7837#ref=rss)
+### bürgermeister
+
+* [https://www.spiegel.de/ausland/festnahme-in-serbien-belgrads-buergermeister-aleksandar-sapic-soll-vermoegen-verschwiegen-haben](https://www.spiegel.de/ausland/festnahme-in-serbien-belgrads-buergermeister-aleksandar-sapic-soll-vermoegen-verschwiegen-haben-a-65be42c5-4b1a-407b-bd98-a6adddda3a0e#ref=rss)
+### regensburg
+
+* [https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst](https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst-a-4d5c08f8-5826-43d9-aa39-0ebf4149ee26#ref=rss)
+### festgenommen
+
+* [https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst](https://www.spiegel.de/panorama/justiz/regensburg-zweijaehriger-getoetet-tatverdaechtige-gefasst-a-4d5c08f8-5826-43d9-aa39-0ebf4149ee26#ref=rss)
+### bahn
+
+* [https://www.spiegel.de/netzwelt/apps/deutsche-bahn-diese-apps-helfen-bei-der-planung-der-weihnachtsreise](https://www.spiegel.de/netzwelt/apps/deutsche-bahn-diese-apps-helfen-bei-der-planung-der-weihnachtsreise-a-586316bf-e05d-4142-81bb-45e54a8ae6be#ref=rss)
+### apps
+
+* [https://www.spiegel.de/netzwelt/apps/deutsche-bahn-diese-apps-helfen-bei-der-planung-der-weihnachtsreise](https://www.spiegel.de/netzwelt/apps/deutsche-bahn-diese-apps-helfen-bei-der-planung-der-weihnachtsreise-a-586316bf-e05d-4142-81bb-45e54a8ae6be#ref=rss)
+### offiziellen
+
+* [https://www.spiegel.de/netzwelt/apps/deutsche-bahn-diese-apps-helfen-bei-der-planung-der-weihnachtsreise](https://www.spiegel.de/netzwelt/apps/deutsche-bahn-diese-apps-helfen-bei-der-planung-der-weihnachtsreise-a-586316bf-e05d-4142-81bb-45e54a8ae6be#ref=rss)
+* [https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt](https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt-a-7f5a54e9-0f6d-4303-9d50-155944e6339e#ref=rss)
+### luis
+
+* [https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal](https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal-a-3b6de4ba-34f0-4156-b6a4-c4022dab7837#ref=rss)
+### rubiales
+
+* [https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal](https://www.spiegel.de/sport/fussball/luis-rubiales-oberstes-gericht-bestaetigt-verurteilung-im-kuss-skandal-a-3b6de4ba-34f0-4156-b6a4-c4022dab7837#ref=rss)
+### personenschützer
+
+* [https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund](https://www.spiegel.de/politik/lka-frueherer-personenschuetzer-der-innenministerin-wechselt-zu-ulrich-siegmund-a-25629714-8bed-4d00-9994-8c88d8c492da#ref=rss)
+### münchen
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### töchter
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### vater
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### haft
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### verurteilt
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt](https://www.spiegel.de/panorama/justiz/muenchen-toechter-16-jahre-lang-sexuell-missbraucht-vater-verurteilt-a-d0fd46e1-327c-462d-a539-9f80f8757078#ref=rss)
+### meldet
+
+* [https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr](https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss)
+### britney
+
+* [https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf](https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf-a-8e7473fa-5468-486a-b0f8-dcb19b2d80f8#ref=rss)
+### spears
+
+* [https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf](https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf-a-8e7473fa-5468-486a-b0f8-dcb19b2d80f8#ref=rss)
+### sängerin
+
+* [https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf](https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf-a-8e7473fa-5468-486a-b0f8-dcb19b2d80f8#ref=rss)
+### justin
+
+* [https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf](https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf-a-8e7473fa-5468-486a-b0f8-dcb19b2d80f8#ref=rss)
+### timberlake
+
+* [https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf](https://www.spiegel.de/panorama/leute/justin-timberlake-britney-spears-verteidigt-ex-freund-nach-abtreibungsvorwurf-a-8e7473fa-5468-486a-b0f8-dcb19b2d80f8#ref=rss)
+### tennisspielerin
+
+* [https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt](https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt-a-7f5a54e9-0f6d-4303-9d50-155944e6339e#ref=rss)
+### nikol
+
+* [https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt](https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt-a-7f5a54e9-0f6d-4303-9d50-155944e6339e#ref=rss)
+### palecek
+
+* [https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt](https://www.spiegel.de/sport/tennis/betrug-im-sport-tennisspielerin-nikol-palecek-wegen-manipulation-lange-gesperrt-a-7f5a54e9-0f6d-4303-9d50-155944e6339e#ref=rss)
 
