@@ -4,72 +4,306 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### neue
+### weihnachten
 
-* [https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen](https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen-a-881ba740-2dee-4d65-8101-0af93a0fde98#ref=rss)
-* [https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr](https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss)
-* [https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen](https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c#ref=rss)
-* [https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament](https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament-a-b7209ee2-0ed3-4d6f-8dd7-566ba2ed3bfc#ref=rss)
-### serien
+* [https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr](https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich](https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-festessen-so-muede-macht-und-was-dagegen-hilft](https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-festessen-so-muede-macht-und-was-dagegen-hilft-a-842a90d1-b91b-459b-b6c2-9156bc9cb27e#ref=rss)
+### tochter
 
-* [https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts](https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss)
-* [https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde](https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde-a-66b05ac9-ae8f-429e-b07b-cffd5fc2b96c#ref=rss)
-### mehr
+* [https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen](https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen-a-596ab4d9-6922-442f-b166-25c8cd1a6da2#ref=rss)
+* [https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml](https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml-a-4db75eaa-bcf2-4e2f-aa09-2078ee64065d#ref=rss)
+### deutschland
 
-* [https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr](https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss)
-* [https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen](https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c#ref=rss)
-### fordert
+* [https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen](https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen-a-596ab4d9-6922-442f-b166-25c8cd1a6da2#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich](https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
+### unwetter
 
-* [https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr](https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss)
-* [https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba](https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba-a-26b7661b-3253-4a70-8364-34cecce6a7bf#ref=rss)
-* [https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung](https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss)
+* [https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr](https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss)
+* [https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich](https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss)
+### erst
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+* [https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern](https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss)
+* [https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen](https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss)
+### israel
+
+* [https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf](https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss)
+* [https://www.spiegel.de/ausland/bethlehem-prozession-zu-beginn-von-weihnachtsfeiern](https://www.spiegel.de/ausland/bethlehem-prozession-zu-beginn-von-weihnachtsfeiern-a-70a66a35-ea8e-4190-9d6e-ce5727f7b7be#ref=rss)
+### euro
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden](https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene](https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene-a-714fa1f4-7841-419d-bb69-f08165b81b5d#ref=rss)
 ### usa
 
-* [https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus](https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss)
-* [https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten](https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten-a-9627d6d7-fd5b-4342-a105-c0ab17878034#ref=rss)
-### spanien
+* [https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr](https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss)
+* [https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern](https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss)
+### chaos
+
+* [https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr](https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss)
+### flugverkehr
+
+* [https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr](https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss)
+### new
+
+* [https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr](https://www.spiegel.de/ausland/usa-sturm-sorgt-an-weihnachten-fuer-chaos-im-flugverkehr-a-395fd4e6-6d54-4b5c-8cee-3de6c13b664d#ref=rss)
+* [https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern](https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss)
+### münchen
+
+* [https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen](https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen-a-596ab4d9-6922-442f-b166-25c8cd1a6da2#ref=rss)
+* [https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille](https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss)
+### abschiebung
+
+* [https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen](https://www.spiegel.de/panorama/flughafen-muenchen-uno-ausschuss-will-abschiebung-syrischer-mutter-und-tochter-aussetzen-a-596ab4d9-6922-442f-b166-25c8cd1a6da2#ref=rss)
+### türkei
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+* [https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan](https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan-a-fff7fdc1-f3a7-4f43-b04a-3b98628f8d25#ref=rss)
+### journalistin
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+### tuğba
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+### tekerek
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+### aktivisten
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+### frei
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+* [https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei](https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei-a-97e615b9-6ae4-4754-8ea8-391a56fa0a0f#ref=rss)
+### rechte
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+* [https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf](https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen](https://www.spiegel.de/ausland/tuerkei-journalistin-tugba-tekerek-und-aktivisten-vorlaeufig-aus-u-haft-entlassen-a-4da57496-534b-4ecc-91be-9bc333c5f00d#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/frankreich-mann-wirft-zwillinge-seiner-ex-partnerin-aus-drittem-stock](https://www.spiegel.de/panorama/justiz/frankreich-mann-wirft-zwillinge-seiner-ex-partnerin-aus-drittem-stock-a-01caa90e-1d4b-4109-8b8e-d95bb42493bb#ref=rss)
+### ukraine
+
+* [https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor](https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss)
+### verstöße
+
+* [https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor](https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss)
+### dagegen
+
+* [https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor](https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss)
+* [https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-festessen-so-muede-macht-und-was-dagegen-hilft](https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-festessen-so-muede-macht-und-was-dagegen-hilft-a-842a90d1-b91b-459b-b6c2-9156bc9cb27e#ref=rss)
+### präsident
+
+* [https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor](https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss)
+* [https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan](https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan-a-fff7fdc1-f3a7-4f43-b04a-3b98628f8d25#ref=rss)
+### eigenen
+
+* [https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann](https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann-a-67286b74-ec94-4ca8-aad1-791a7f4a58ae#ref=rss)
+### kindheit
+
+* [https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann](https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann-a-67286b74-ec94-4ca8-aad1-791a7f4a58ae#ref=rss)
+### versöhnen
+
+* [https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann](https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann-a-67286b74-ec94-4ca8-aad1-791a7f4a58ae#ref=rss)
+### jahren
+
+* [https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann](https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann-a-67286b74-ec94-4ca8-aad1-791a7f4a58ae#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
+### jacky
+
+* [https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern](https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss)
+### liang
+
+* [https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern](https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss)
+### jugendliche
+
+* [https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern](https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss)
+* [https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf](https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss)
+### alpenrand
+
+* [https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich](https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss)
+### drohen
+
+* [https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich](https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden](https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss)
+### zeit
+
+* [https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei](https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei-a-97e615b9-6ae4-4754-8ea8-391a56fa0a0f#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder](https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss)
+### entdeckt
+
+* [https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei](https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei-a-97e615b9-6ae4-4754-8ea8-391a56fa0a0f#ref=rss)
+* [https://www.spiegel.de/wissenschaft/grossbritannien-zwoelfjaehrige-findet-zahn-von-steppenmammut-am-strand](https://www.spiegel.de/wissenschaft/grossbritannien-zwoelfjaehrige-findet-zahn-von-steppenmammut-am-strand-a-ed3615df-3305-4e45-b929-8cb4e5f0f827#ref=rss)
+### einst
+
+* [https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei](https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei-a-97e615b9-6ae4-4754-8ea8-391a56fa0a0f#ref=rss)
+* [https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml](https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml-a-4db75eaa-bcf2-4e2f-aa09-2078ee64065d#ref=rss)
+### kiagenten
+
+* [https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik](https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9#ref=rss)
+### neue
+
+* [https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik](https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9#ref=rss)
+* [https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen](https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss)
+### konzern
+
+* [https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik](https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden](https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss)
+### gekommen
+
+* [https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik](https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
+### steppenmammut
+
+* [https://www.spiegel.de/wissenschaft/grossbritannien-zwoelfjaehrige-findet-zahn-von-steppenmammut-am-strand](https://www.spiegel.de/wissenschaft/grossbritannien-zwoelfjaehrige-findet-zahn-von-steppenmammut-am-strand-a-ed3615df-3305-4e45-b929-8cb4e5f0f827#ref=rss)
+### santa
+
+* [https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar](https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar-a-53067efb-64cc-4b29-a582-3d2e3b91f844#ref=rss)
+### tracker
+
+* [https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar](https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar-a-53067efb-64cc-4b29-a582-3d2e3b91f844#ref=rss)
+### weihnachtsmann
+
+* [https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar](https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar-a-53067efb-64cc-4b29-a582-3d2e3b91f844#ref=rss)
+### bringt
+
+* [https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar](https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar-a-53067efb-64cc-4b29-a582-3d2e3b91f844#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder](https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss)
+### thomas
+
+* [https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien](https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438#ref=rss)
+### gottschalk
+
+* [https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien](https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438#ref=rss)
+### jahr
+
+* [https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien](https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438#ref=rss)
+### meldet
+
+* [https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien](https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt](https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5#ref=rss)
+### jahres
+
+* [https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien](https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt](https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5#ref=rss)
+### afd
+
+* [https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder](https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss)
+* [https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf](https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf-a-f1d51d94-c23b-4dd6-9ff1-c781b3a113cf#ref=rss)
+### sachsenanhalt
+
+* [https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder](https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss)
+### gewerkschaften
+
+* [https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf](https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss)
+### attacken
+
+* [https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf](https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt](https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5#ref=rss)
+### macht
+
+* [https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-festessen-so-muede-macht-und-was-dagegen-hilft](https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-festessen-so-muede-macht-und-was-dagegen-hilft-a-842a90d1-b91b-459b-b6c2-9156bc9cb27e#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene](https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene-a-714fa1f4-7841-419d-bb69-f08165b81b5d#ref=rss)
+### verkauf
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden](https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss)
+### metas
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden](https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss)
+### kibrillen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden](https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss)
+### bedrohung
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden](https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt](https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5#ref=rss)
+### sicherheitskonferenz
+
+* [https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille](https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss)
+### warnt
+
+* [https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille](https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss)
+* [https://www.spiegel.de/panorama/irme-stetter-karp-praesidentin-von-katholischem-laiengremium-warnt-vor-anbiederung-an-rechten-zeitgeist](https://www.spiegel.de/panorama/irme-stetter-karp-praesidentin-von-katholischem-laiengremium-warnt-vor-anbiederung-an-rechten-zeitgeist-a-600b1d30-79eb-445e-9de8-8045d4c8e676#ref=rss)
+### wladimir
+
+* [https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille](https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss)
+### putin
+
+* [https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille](https://www.spiegel.de/ausland/chefin-von-muenchner-sicherheitskonferenz-warnt-vor-wladimir-putin-kein-verhandlungswille-a-ae56fb5a-9377-497a-9a9e-a24f403d1d1f#ref=rss)
+### deutsche
+
+* [https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt](https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5#ref=rss)
+* [https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde](https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95#ref=rss)
+### beamte
+
+* [https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen](https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss)
+### rentenversicherung
+
+* [https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen](https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss)
+### hürden
+
+* [https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen](https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss)
+### spätere
+
+* [https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen](https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss)
+### generationen
+
+* [https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen](https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss)
+### pflegekosten
+
+* [https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-haelt-hausverkauf-fuer-pflege-fuer-zumutbar](https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40#ref=rss)
+### hausverkauf
+
+* [https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-haelt-hausverkauf-fuer-pflege-fuer-zumutbar](https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40#ref=rss)
+### hillary
+
+* [https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml](https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml-a-4db75eaa-bcf2-4e2f-aa09-2078ee64065d#ref=rss)
+### clinton
+
+* [https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml](https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml-a-4db75eaa-bcf2-4e2f-aa09-2078ee64065d#ref=rss)
+### chelsea
+
+* [https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml](https://www.spiegel.de/ausland/hillary-und-bill-clinton-vergassen-einst-tochter-chelsea-im-kreml-a-4db75eaa-bcf2-4e2f-aa09-2078ee64065d#ref=rss)
+### ekrem
+
+* [https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan](https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan-a-fff7fdc1-f3a7-4f43-b04a-3b98628f8d25#ref=rss)
+### i̇mamoğlu
+
+* [https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan](https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan-a-fff7fdc1-f3a7-4f43-b04a-3b98628f8d25#ref=rss)
+### erdoğan
+
+* [https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan](https://www.spiegel.de/ausland/tuerkei-neues-strafverfahren-gegen-ekrem-imamoglu-ein-rivale-von-recep-tayyip-erdogan-a-fff7fdc1-f3a7-4f43-b04a-3b98628f8d25#ref=rss)
+### world
+
+* [https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus](https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844#ref=rss)
+### liberty
+
+* [https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus](https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844#ref=rss)
+### financial
+
+* [https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus](https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844#ref=rss)
+### steigen
+
+* [https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus](https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene](https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene-a-714fa1f4-7841-419d-bb69-f08165b81b5d#ref=rss)
+### trumps
+
+* [https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus](https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844#ref=rss)
+### kryptofirma
+
+* [https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus](https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-steigen-aus-donald-trumps-krypto-firma-aus-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844#ref=rss)
+### bilder
 
 * [https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
-* [https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament](https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament-a-b7209ee2-0ed3-4d6f-8dd7-566ba2ed3bfc#ref=rss)
 ### heiligabend
 
 * [https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
 * [https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde](https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95#ref=rss)
-* [https://www.spiegel.de/panorama/weihnachtsgottesdienste-warum-kirchengemeinden-an-heiligabend-eintrittskarten-verlangen](https://www.spiegel.de/panorama/weihnachtsgottesdienste-warum-kirchengemeinden-an-heiligabend-eintrittskarten-verlangen-a-36a4eec3-6930-498d-ad43-a083aaaf2202#ref=rss)
-### deutsche
-
-* [https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde](https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95#ref=rss)
-* [https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt](https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt-a-b8fb1b92-7b12-4254-afd2-4aeb538b9189#ref=rss)
-* [https://www.spiegel.de/sport/fussball/heldin-des-alltags-marie-louise-eta-die-pionierin](https://www.spiegel.de/sport/fussball/heldin-des-alltags-marie-louise-eta-die-pionierin-a-65df94c1-750d-4904-9282-2bac4d6305e1#ref=rss)
-### besten
-
-* [https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts](https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss)
-* [https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde](https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde-a-66b05ac9-ae8f-429e-b07b-cffd5fc2b96c#ref=rss)
-### regierung
-
-* [https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene](https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene-a-714fa1f4-7841-419d-bb69-f08165b81b5d#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz](https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss)
-### euro
-
-* [https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene](https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene-a-714fa1f4-7841-419d-bb69-f08165b81b5d#ref=rss)
-### juden
-
-* [https://www.spiegel.de/ausland/bethlehem-prozession-zu-beginn-von-weihnachtsfeiern](https://www.spiegel.de/ausland/bethlehem-prozession-zu-beginn-von-weihnachtsfeiern-a-70a66a35-ea8e-4190-9d6e-ce5727f7b7be#ref=rss)
-* [https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr](https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss)
-### bilder
-
-* [https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
-### deutschland
-
-* [https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
-* [https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr](https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss)
 ### steinmeier
 
 * [https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf](https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf-a-f1d51d94-c23b-4dd6-9ff1-c781b3a113cf#ref=rss)
-### hass
-
-* [https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf](https://www.spiegel.de/politik/frank-walter-steinmeier-bundespraesident-ruft-zu-einsatz-fuer-demokratie-auf-a-f1d51d94-c23b-4dd6-9ff1-c781b3a113cf#ref=rss)
-* [https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr](https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss)
 ### dartswm
 
 * [https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde](https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95#ref=rss)
@@ -88,182 +322,4 @@ tags: __no_header__
 ### runde
 
 * [https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde](https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95#ref=rss)
-### drei
-
-* [https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde](https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95#ref=rss)
-* [https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament](https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament-a-b7209ee2-0ed3-4d6f-8dd7-566ba2ed3bfc#ref=rss)
-### bolivien
-
-* [https://www.spiegel.de/ausland/bolivien-26-bergleute-nach-sturzflut-aus-goldbergwerk-gerettet](https://www.spiegel.de/ausland/bolivien-26-bergleute-nach-sturzflut-aus-goldbergwerk-gerettet-a-7d9a062a-f5a4-4ed9-9260-bdcdf0c8c0f2#ref=rss)
-### region
-
-* [https://www.spiegel.de/ausland/bolivien-26-bergleute-nach-sturzflut-aus-goldbergwerk-gerettet](https://www.spiegel.de/ausland/bolivien-26-bergleute-nach-sturzflut-aus-goldbergwerk-gerettet-a-7d9a062a-f5a4-4ed9-9260-bdcdf0c8c0f2#ref=rss)
-* [https://www.spiegel.de/ausland/russland-ehrt-soldaten-aus-nordkorea-mit-denkmal](https://www.spiegel.de/ausland/russland-ehrt-soldaten-aus-nordkorea-mit-denkmal-a-cce713d5-c860-430e-a3de-0c58c91767f2#ref=rss)
-### lebron
-
-* [https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen](https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen-a-881ba740-2dee-4d65-8101-0af93a0fde98#ref=rss)
-### james
-
-* [https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen](https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen-a-881ba740-2dee-4d65-8101-0af93a0fde98#ref=rss)
-### superstar
-
-* [https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen](https://www.spiegel.de/sport/basketball/lebron-james-superstar-gibt-jugendliga-anteile-ab-nike-vertrag-bleibt-bestehen-a-881ba740-2dee-4d65-8101-0af93a0fde98#ref=rss)
-### breaking
-
-* [https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts](https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss)
-### bad
-
-* [https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts](https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss)
-### fargo
-
-* [https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts](https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss)
-### 21
-
-* [https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts](https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss)
-* [https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde](https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde-a-66b05ac9-ae8f-429e-b07b-cffd5fc2b96c#ref=rss)
-### jahrhunderts
-
-* [https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts](https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss)
-* [https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde](https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde-a-66b05ac9-ae8f-429e-b07b-cffd5fc2b96c#ref=rss)
-### streaming
-
-* [https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde](https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde-a-66b05ac9-ae8f-429e-b07b-cffd5fc2b96c#ref=rss)
-### fernsehen
-
-* [https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde](https://www.spiegel.de/kultur/tv/streaming-die-besten-serien-des-21-jahrhunderts-wie-das-fernsehen-wild-wurde-a-66b05ac9-ae8f-429e-b07b-cffd5fc2b96c#ref=rss)
-### jerry
-
-* [https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba](https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba-a-26b7661b-3253-4a70-8364-34cecce6a7bf#ref=rss)
-### moran
-
-* [https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba](https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba-a-26b7661b-3253-4a70-8364-34cecce6a7bf#ref=rss)
-### senator
-
-* [https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba](https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba-a-26b7661b-3253-4a70-8364-34cecce6a7bf#ref=rss)
-### donald
-
-* [https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba](https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba-a-26b7661b-3253-4a70-8364-34cecce6a7bf#ref=rss)
-* [https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus](https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss)
-### trump
-
-* [https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba](https://www.spiegel.de/ausland/jerry-moran-republikanischer-senator-distanziert-sich-von-moeglichem-us-angriff-auf-kuba-a-26b7661b-3253-4a70-8364-34cecce6a7bf#ref=rss)
-* [https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus](https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss)
-### carsten
-
-* [https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse](https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse-a-7c03800c-cc4b-4882-b074-1240c8cea9eb#ref=rss)
-### maschmeyer
-
-* [https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse](https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse-a-7c03800c-cc4b-4882-b074-1240c8cea9eb#ref=rss)
-### tsv
-
-* [https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse](https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse-a-7c03800c-cc4b-4882-b074-1240c8cea9eb#ref=rss)
-### havelse
-
-* [https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse](https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse-a-7c03800c-cc4b-4882-b074-1240c8cea9eb#ref=rss)
-### unter
-
-* [https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse](https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse-a-7c03800c-cc4b-4882-b074-1240c8cea9eb#ref=rss)
-* [https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus](https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss)
-### trifft
-
-* [https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus](https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss)
-* [https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord](https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord-a-d7525c2f-4b42-4ca1-90fe-b5c894a1a335#ref=rss)
-### menschen
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung](https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-krieg-nur-etwa-zehn-bis-15-prozent-sagen-wir-sollten-aufgeben](https://www.spiegel.de/ausland/ukraine-krieg-nur-etwa-zehn-bis-15-prozent-sagen-wir-sollten-aufgeben-a-568f85fd-7d9e-42f1-9145-2612077acd0b#ref=rss)
-### openaichef
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung](https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss)
-### wenig
-
-* [https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung](https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz](https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss)
-### cristiano
-
-* [https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord](https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord-a-d7525c2f-4b42-4ca1-90fe-b5c894a1a335#ref=rss)
-### ronaldo
-
-* [https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord](https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord-a-d7525c2f-4b42-4ca1-90fe-b5c894a1a335#ref=rss)
-### 2026
-
-* [https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen](https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c#ref=rss)
-### parlament
-
-* [https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament](https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament-a-b7209ee2-0ed3-4d6f-8dd7-566ba2ed3bfc#ref=rss)
-### soldaten
-
-* [https://www.spiegel.de/ausland/russland-ehrt-soldaten-aus-nordkorea-mit-denkmal](https://www.spiegel.de/ausland/russland-ehrt-soldaten-aus-nordkorea-mit-denkmal-a-cce713d5-c860-430e-a3de-0c58c91767f2#ref=rss)
-### seehofer
-
-* [https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz](https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss)
-### friedrich
-
-* [https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz](https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss)
-### merz
-
-* [https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz](https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss)
-### behörden
-
-* [https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten](https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten-a-9627d6d7-fd5b-4342-a105-c0ab17878034#ref=rss)
-* [https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus](https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus-a-af561843-78e9-4bf7-aed3-54486e5497c6#ref=rss)
-### drohnen
-
-* [https://www.spiegel.de/ausland/iran-hat-offenbar-drohnen-mit-nvidia-chips-gegen-us-stuetzpunkte-eingesetzt](https://www.spiegel.de/ausland/iran-hat-offenbar-drohnen-mit-nvidia-chips-gegen-us-stuetzpunkte-eingesetzt-a-9645fb79-11a5-4770-8153-30a171549440#ref=rss)
-### untersucht
-
-* [https://www.spiegel.de/ausland/iran-hat-offenbar-drohnen-mit-nvidia-chips-gegen-us-stuetzpunkte-eingesetzt](https://www.spiegel.de/ausland/iran-hat-offenbar-drohnen-mit-nvidia-chips-gegen-us-stuetzpunkte-eingesetzt-a-9645fb79-11a5-4770-8153-30a171549440#ref=rss)
-* [https://www.spiegel.de/ausland/ukraine-krieg-nur-etwa-zehn-bis-15-prozent-sagen-wir-sollten-aufgeben](https://www.spiegel.de/ausland/ukraine-krieg-nur-etwa-zehn-bis-15-prozent-sagen-wir-sollten-aufgeben-a-568f85fd-7d9e-42f1-9145-2612077acd0b#ref=rss)
-### saidnajagefängnis
-
-* [https://www.spiegel.de/ausland/syrien-saidnaja-gefaengnis-gericht-verurteilt-ex-chef-von-militaerpolizei-zum-tode](https://www.spiegel.de/ausland/syrien-saidnaja-gefaengnis-gericht-verurteilt-ex-chef-von-militaerpolizei-zum-tode-a-d76f4c94-000e-4a14-9aae-5dc9a527c3a2#ref=rss)
-### jimmy
-
-* [https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus](https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus-a-af561843-78e9-4bf7-aed3-54486e5497c6#ref=rss)
-### lai
-
-* [https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus](https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus-a-af561843-78e9-4bf7-aed3-54486e5497c6#ref=rss)
-### laut
-
-* [https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus](https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus-a-af561843-78e9-4bf7-aed3-54486e5497c6#ref=rss)
-### gefängnis
-
-* [https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus](https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus-a-af561843-78e9-4bf7-aed3-54486e5497c6#ref=rss)
-* [https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik](https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik-a-582883e3-d54b-405d-87cc-ff92196ca699#ref=rss)
-### erich
-
-* [https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt](https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt-a-b8fb1b92-7b12-4254-afd2-4aeb538b9189#ref=rss)
-### kästner
-
-* [https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt](https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt-a-b8fb1b92-7b12-4254-afd2-4aeb538b9189#ref=rss)
-### tränen
-
-* [https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt](https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt-a-b8fb1b92-7b12-4254-afd2-4aeb538b9189#ref=rss)
-### rührt
-
-* [https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt](https://www.spiegel.de/kultur/schoener-schreiben-wie-erich-kaestner-mit-einem-kleinen-trick-zu-traenen-ruehrt-a-b8fb1b92-7b12-4254-afd2-4aeb538b9189#ref=rss)
-### brigg
-
-* [https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik](https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik-a-582883e3-d54b-405d-87cc-ff92196ca699#ref=rss)
-### polly
-
-* [https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik](https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik-a-582883e3-d54b-405d-87cc-ff92196ca699#ref=rss)
-### atlantik
-
-* [https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik](https://www.spiegel.de/geschichte/seefahrt-havarie-der-brigg-polly-1811-auf-der-reise-ueber-den-atlantik-a-582883e3-d54b-405d-87cc-ff92196ca699#ref=rss)
-### marielouise
-
-* [https://www.spiegel.de/sport/fussball/heldin-des-alltags-marie-louise-eta-die-pionierin](https://www.spiegel.de/sport/fussball/heldin-des-alltags-marie-louise-eta-die-pionierin-a-65df94c1-750d-4904-9282-2bac4d6305e1#ref=rss)
-### eta
-
-* [https://www.spiegel.de/sport/fussball/heldin-des-alltags-marie-louise-eta-die-pionierin](https://www.spiegel.de/sport/fussball/heldin-des-alltags-marie-louise-eta-die-pionierin-a-65df94c1-750d-4904-9282-2bac4d6305e1#ref=rss)
-### klingt
-
-* [https://www.spiegel.de/kultur/zehntausende-pilgern-zum-weihnachtssingen-ins-fussballstadion-klingt-das-so-schlimm-wie-es-klingt](https://www.spiegel.de/kultur/zehntausende-pilgern-zum-weihnachtssingen-ins-fussballstadion-klingt-das-so-schlimm-wie-es-klingt-a-bc978271-c840-49a7-a0bc-6d3d81fcc345#ref=rss)
-### kirchengemeinden
-
-* [https://www.spiegel.de/panorama/weihnachtsgottesdienste-warum-kirchengemeinden-an-heiligabend-eintrittskarten-verlangen](https://www.spiegel.de/panorama/weihnachtsgottesdienste-warum-kirchengemeinden-an-heiligabend-eintrittskarten-verlangen-a-36a4eec3-6930-498d-ad43-a083aaaf2202#ref=rss)
-### eintrittskarten
-
-* [https://www.spiegel.de/panorama/weihnachtsgottesdienste-warum-kirchengemeinden-an-heiligabend-eintrittskarten-verlangen](https://www.spiegel.de/panorama/weihnachtsgottesdienste-warum-kirchengemeinden-an-heiligabend-eintrittskarten-verlangen-a-36a4eec3-6930-498d-ad43-a083aaaf2202#ref=rss)
 
