@@ -4,100 +4,278 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
+### ich
+
+* [https://www.spiegel.de/wissenschaft/gestrandeter-wal-in-der-ostsee-eine-recherche-zwischen-luxus-und-morddrohungen](https://www.spiegel.de/wissenschaft/gestrandeter-wal-in-der-ostsee-eine-recherche-zwischen-luxus-und-morddrohungen-a-2c66d4dd-51c6-4eca-bf4a-c5c4c4e9659c#ref=rss)
+* [https://www.spiegel.de/ausland/taiwan-autofahren-lernen-in-der-verkehrshoelle](https://www.spiegel.de/ausland/taiwan-autofahren-lernen-in-der-verkehrshoelle-a-42d3419e-4d7f-4a42-b80a-347088f640ba#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert](https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498#ref=rss)
+### russische
+
+* [https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben](https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+* [https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben](https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216#ref=rss)
 ### mehr
 
+* [https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein](https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss)
+* [https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt](https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105#ref=rss)
+* [https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben](https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216#ref=rss)
 * [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
-* [https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender](https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender-a-1313c5e3-7040-4d65-bf04-3d2473799bc7#ref=rss)
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird](https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss)
-* [https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet](https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss)
-### israel
+### welt
 
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-* [https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv](https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### getötet
+* [https://www.spiegel.de/wissenschaft/gestrandeter-wal-in-der-ostsee-eine-recherche-zwischen-luxus-und-morddrohungen](https://www.spiegel.de/wissenschaft/gestrandeter-wal-in-der-ostsee-eine-recherche-zwischen-luxus-und-morddrohungen-a-2c66d4dd-51c6-4eca-bf4a-c5c4c4e9659c#ref=rss)
+* [https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird](https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+### russland
 
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### deutsche
+* [https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben](https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss)
+* [https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland](https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert](https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498#ref=rss)
+### özil
 
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen-a-93cd42cc-cbc6-4050-908f-50469f6738cc#ref=rss)
-* [https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein](https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss)
-* [https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet](https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss)
-### woche
+* [https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah](https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3#ref=rss)
+### leben
 
+* [https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah](https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3#ref=rss)
+* [https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen](https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss)
+### jahren
+
+* [https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden](https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### ukraine
+
+* [https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland](https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert](https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498#ref=rss)
+### friedrich
+
+* [https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg](https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss)
 * [https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster](https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster-a-74177eea-3c98-4ca5-b604-5cbb32d79d54#ref=rss)
-* [https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat](https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss)
-### wäre
+### merz
 
+* [https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg](https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss)
 * [https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster](https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster-a-74177eea-3c98-4ca5-b604-5cbb32d79d54#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut](https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss)
-* [https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird](https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss)
+### trump
+
+* [https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm](https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss)
+* [https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt](https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt-a-99a07048-ce2c-4ee1-b869-d7b9742d6688#ref=rss)
+### gestorben
+
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### colnago
+
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### morddrohungen
+
+* [https://www.spiegel.de/wissenschaft/gestrandeter-wal-in-der-ostsee-eine-recherche-zwischen-luxus-und-morddrohungen](https://www.spiegel.de/wissenschaft/gestrandeter-wal-in-der-ostsee-eine-recherche-zwischen-luxus-und-morddrohungen-a-2c66d4dd-51c6-4eca-bf4a-c5c4c4e9659c#ref=rss)
+### finnland
+
+* [https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben](https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss)
+### solche
+
+* [https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben](https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss)
+* [https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen](https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss)
+### mesut
+
+* [https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah](https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3#ref=rss)
+### mohamed
+
+* [https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah](https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3#ref=rss)
+### salah
+
+* [https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah](https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3#ref=rss)
+### carl
+
+* [https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein](https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss)
+### icahn
+
+* [https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein](https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss)
+### offenbar
+
+* [https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein](https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss)
+### stand
+
+* [https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein](https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss)
+* [https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster](https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster-a-74177eea-3c98-4ca5-b604-5cbb32d79d54#ref=rss)
+### netflix
+
+* [https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt](https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105#ref=rss)
+### tv
+
+* [https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt](https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105#ref=rss)
+* [https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden](https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss)
+### kunst
+
+* [https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt](https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105#ref=rss)
+* [https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit](https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit-a-d3f75da2-1669-4ee6-bb48-8f47416db57e#ref=rss)
 ### wir
 
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat](https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss)
-* [https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen](https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen-a-4d29c309-83a0-4f17-bcd2-01448a8d190b#ref=rss)
+* [https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt](https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105#ref=rss)
+* [https://www.spiegel.de/kultur/tv/tatort-finale-heute-aus-wien-dann-sind-wir-helden-im-schnellcheck](https://www.spiegel.de/kultur/tv/tatort-finale-heute-aus-wien-dann-sind-wir-helden-im-schnellcheck-a-da02852b-4a79-4e62-8f76-e791559d9c79#ref=rss)
+### israel
+
+* [https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird](https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss)
 ### neuen
 
-* [https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik](https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik-a-fcc389da-c4ff-4264-80dc-2a9a99c66a37#ref=rss)
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-### hisbollah
+* [https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird](https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss)
+* [https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt](https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt-a-99a07048-ce2c-4ee1-b869-d7b9742d6688#ref=rss)
+### einfach
 
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-### libanon
+* [https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird](https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss)
+* [https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen](https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss)
+### land
 
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-### drei
+* [https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird](https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss)
+* [https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland](https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss)
+### anderen
 
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-* [https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat](https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss)
-### kinder
+* [https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird](https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss)
+* [https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden](https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss)
+### karin
 
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-### verletzt
+* [https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden](https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss)
+### hanczewski
 
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-* [https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands](https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss)
-### quadrat
+* [https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden](https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss)
+### sieht
 
-* [https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat](https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss)
-### berlin
+* [https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden](https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg](https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss)
+### rakete
 
-* [https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird](https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen](https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen-a-b6310c49-8e9b-4718-bf85-2cf83780b73e#ref=rss)
-### neue
+* [https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland](https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss)
+### meinungsforscher
 
-* [https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv](https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### regierung
+* [https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg](https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss)
+### interview
 
-* [https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv](https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### israelischen
+* [https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg](https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss)
+* [https://www.spiegel.de/panorama/william-shatner-captain-kirk-musste-im-pick-up-hausen](https://www.spiegel.de/panorama/william-shatner-captain-kirk-musste-im-pick-up-hausen-a-97714bb3-1091-453c-ae0d-b3ff4f51d3ae#ref=rss)
+### wolfram
 
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### 7
+* [https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit](https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit-a-d3f75da2-1669-4ee6-bb48-8f47416db57e#ref=rss)
+### weimer
 
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-* [https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat](https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss)
+* [https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit](https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit-a-d3f75da2-1669-4ee6-bb48-8f47416db57e#ref=rss)
+### euro
+
+* [https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit](https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit-a-d3f75da2-1669-4ee6-bb48-8f47416db57e#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden](https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss)
+### bill
+
+* [https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm](https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss)
+### gates
+
+* [https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm](https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss)
+### clinton
+
+* [https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm](https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss)
+### wollten
+
+* [https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm](https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss)
+* [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
+### tod
+
+* [https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen](https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss)
+### manchmal
+
+* [https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen](https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss)
+### eiskunstlauf
+
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+### tatjana
+
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+### tarassowa
+
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+### sports
+
+* [https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot](https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss)
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### ernesto
+
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### gründer
+
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### 94
+
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### pogačar
+
+* [https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben](https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss)
+### jülich
+
+* [https://www.spiegel.de/panorama/juelich-nach-hausexplosion-sprengstoff-in-den-truemmern-gefunden](https://www.spiegel.de/panorama/juelich-nach-hausexplosion-sprengstoff-in-den-truemmern-gefunden-a-26fb85df-a3ee-4965-ae9e-2e45052a44db#ref=rss)
+### hausexplosion
+
+* [https://www.spiegel.de/panorama/juelich-nach-hausexplosion-sprengstoff-in-den-truemmern-gefunden](https://www.spiegel.de/panorama/juelich-nach-hausexplosion-sprengstoff-in-den-truemmern-gefunden-a-26fb85df-a3ee-4965-ae9e-2e45052a44db#ref=rss)
+### sprengstoff
+
+* [https://www.spiegel.de/panorama/juelich-nach-hausexplosion-sprengstoff-in-den-truemmern-gefunden](https://www.spiegel.de/panorama/juelich-nach-hausexplosion-sprengstoff-in-den-truemmern-gefunden-a-26fb85df-a3ee-4965-ae9e-2e45052a44db#ref=rss)
+### lake
+
+* [https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt](https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt-a-99a07048-ce2c-4ee1-b869-d7b9742d6688#ref=rss)
+### umbenannt
+
+* [https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt](https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt-a-99a07048-ce2c-4ee1-b869-d7b9742d6688#ref=rss)
+### blicken
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027](https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss)
+### sorgenvoll
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027](https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss)
+### jahr
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027](https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden](https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss)
+### 2027
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027](https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss)
+### vielen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027](https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss)
+* [https://www.spiegel.de/ausland/europa-zwischen-krieg-und-populismus-waehler-beenden-den-aufstieg-der-autokraten](https://www.spiegel.de/ausland/europa-zwischen-krieg-und-populismus-waehler-beenden-den-aufstieg-der-autokraten-a-052a4ed7-36eb-4af8-8f9f-0234df40057e#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027](https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss)
+* [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
+### stadt
+
+* [https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert](https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498#ref=rss)
+### tote
+
+* [https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert](https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498#ref=rss)
+* [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
+### william
+
+* [https://www.spiegel.de/panorama/william-shatner-captain-kirk-musste-im-pick-up-hausen](https://www.spiegel.de/panorama/william-shatner-captain-kirk-musste-im-pick-up-hausen-a-97714bb3-1091-453c-ae0d-b3ff4f51d3ae#ref=rss)
+### shatner
+
+* [https://www.spiegel.de/panorama/william-shatner-captain-kirk-musste-im-pick-up-hausen](https://www.spiegel.de/panorama/william-shatner-captain-kirk-musste-im-pick-up-hausen-a-97714bb3-1091-453c-ae0d-b3ff4f51d3ae#ref=rss)
+### elektroautos
+
+* [https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden](https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss)
+### nachfrage
+
+* [https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden](https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss)
+### 2026
+
+* [https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden](https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss)
+### deutlich
+
+* [https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden](https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss)
+* [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
+### hacker
+
+* [https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben](https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216#ref=rss)
 ### fragen
 
 * [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
 ### tag
 
 * [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-### wissen
-
-* [https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag](https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss)
-* [https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur](https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss)
 ### bahn
 
 * [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen-a-93cd42cc-cbc6-4050-908f-50469f6738cc#ref=rss)
@@ -107,14 +285,6 @@ tags: __no_header__
 ### baustellen
 
 * [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen-a-93cd42cc-cbc6-4050-908f-50469f6738cc#ref=rss)
-### kündigt
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen](https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagenturchef-kritisiert-chaos-bei-baustellen-a-93cd42cc-cbc6-4050-908f-50469f6738cc#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an](https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss)
-### premier
-
-* [https://www.spiegel.de/sport/fussball/premier-league-gianluigi-donnarumma-nach-erneutem-patzer-vor-degradierung-bei-manchetser-city](https://www.spiegel.de/sport/fussball/premier-league-gianluigi-donnarumma-nach-erneutem-patzer-vor-degradierung-bei-manchetser-city-a-15387dc8-a425-407b-827f-01c90090119b#ref=rss)
-* [https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv](https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss)
 ### gianluigi
 
 * [https://www.spiegel.de/sport/fussball/premier-league-gianluigi-donnarumma-nach-erneutem-patzer-vor-degradierung-bei-manchetser-city](https://www.spiegel.de/sport/fussball/premier-league-gianluigi-donnarumma-nach-erneutem-patzer-vor-degradierung-bei-manchetser-city-a-15387dc8-a425-407b-827f-01c90090119b#ref=rss)
@@ -124,206 +294,7 @@ tags: __no_header__
 ### cartoons
 
 * [https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster](https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster-a-74177eea-3c98-4ca5-b604-5cbb32d79d54#ref=rss)
-### tote
+### woche
 
-* [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich](https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss)
-### rapper
-
-* [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich](https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss)
-### menschen
-
-* [https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola](https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### stuhltransplantation
-
-* [https://www.spiegel.de/wissenschaft/sehr-kalte-smarties](https://www.spiegel.de/wissenschaft/sehr-kalte-smarties-a-c0e5d025-5428-4785-a58e-98bc2b2e94ed#ref=rss)
-### heraus
-
-* [https://www.spiegel.de/wissenschaft/sehr-kalte-smarties](https://www.spiegel.de/wissenschaft/sehr-kalte-smarties-a-c0e5d025-5428-4785-a58e-98bc2b2e94ed#ref=rss)
-* [https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen](https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen-a-4d29c309-83a0-4f17-bcd2-01448a8d190b#ref=rss)
-### ärzte
-
-* [https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender](https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender-a-1313c5e3-7040-4d65-bf04-3d2473799bc7#ref=rss)
-### umweltschützer
-
-* [https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender](https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender-a-1313c5e3-7040-4d65-bf04-3d2473799bc7#ref=rss)
-### länder
-
-* [https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender](https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender-a-1313c5e3-7040-4d65-bf04-3d2473799bc7#ref=rss)
-### sex
-
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-### weniger
-
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet](https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss)
-### beziehung
-
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/kultur/sie-haben-an-den-feiertagen-gemerkt-sie-wollen-sich-trennen-aber-ist-jetzt-der-ideale-zeitpunkt-dafuer](https://www.spiegel.de/kultur/sie-haben-an-den-feiertagen-gemerkt-sie-wollen-sich-trennen-aber-ist-jetzt-der-ideale-zeitpunkt-dafuer-a-3166617a-00f4-4d73-9785-9fc03f2ab515#ref=rss)
-### zufrieden
-
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen](https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen-a-4d29c309-83a0-4f17-bcd2-01448a8d190b#ref=rss)
-### erklärt
-
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut](https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss)
-### paare
-
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/kultur/sie-haben-an-den-feiertagen-gemerkt-sie-wollen-sich-trennen-aber-ist-jetzt-der-ideale-zeitpunkt-dafuer](https://www.spiegel.de/kultur/sie-haben-an-den-feiertagen-gemerkt-sie-wollen-sich-trennen-aber-ist-jetzt-der-ideale-zeitpunkt-dafuer-a-3166617a-00f4-4d73-9785-9fc03f2ab515#ref=rss)
-### andere
-
-* [https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung](https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss)
-* [https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen](https://www.spiegel.de/partnerschaft/sexleben-wie-zufrieden-sind-sie-im-vergleich-zu-anderen-a-4d29c309-83a0-4f17-bcd2-01448a8d190b#ref=rss)
-### harry
-
-* [https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik](https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik-a-fcc389da-c4ff-4264-80dc-2a9a99c66a37#ref=rss)
-### j
-
-* [https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik](https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik-a-fcc389da-c4ff-4264-80dc-2a9a99c66a37#ref=rss)
-### k
-
-* [https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik](https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik-a-fcc389da-c4ff-4264-80dc-2a9a99c66a37#ref=rss)
-### rowling
-
-* [https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik](https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik-a-fcc389da-c4ff-4264-80dc-2a9a99c66a37#ref=rss)
-### snape
-
-* [https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik](https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik-a-fcc389da-c4ff-4264-80dc-2a9a99c66a37#ref=rss)
-### markus
-
-* [https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef](https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef-a-1c84ee3f-bb43-45ac-8b74-8fe05b3015cd#ref=rss)
-### söder
-
-* [https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef](https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef-a-1c84ee3f-bb43-45ac-8b74-8fe05b3015cd#ref=rss)
-### ministerpräsidenten
-
-* [https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef](https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef-a-1c84ee3f-bb43-45ac-8b74-8fe05b3015cd#ref=rss)
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-### china
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein](https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss)
-### gewinne
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein](https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss)
-### hoher
-
-* [https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein](https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss)
-### eisenkot
-
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-* [https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv](https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss)
-### luftschlag
-
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-### beirut
-
-* [https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon](https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-### uli
-
-* [https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur](https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss)
-### hoeneß
-
-* [https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur](https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss)
-### leben
-
-* [https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur](https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### berichten
-
-* [https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur](https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss)
-* [https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte](https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss)
-### glaubt
-
-* [https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur](https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut](https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss)
-### saint
-
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-### petersburg
-
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-### frau
-
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-### zwei
-
-* [https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen](https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich](https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss)
-### siebentagegarantie
-
-* [https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend](https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss)
-### angriff
-
-* [https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte](https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-### nahe
-
-* [https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte](https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss)
-* [https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef](https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss)
-### strecken
-
-* [https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat](https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss)
-### frührente
-
-* [https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird](https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss)
-### deutschen
-
-* [https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird](https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss)
-* [https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet](https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss)
-### ums
-
-* [https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-die-guten-leute-mit-schenk-und-ballauf-aus-koeln](https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-die-guten-leute-mit-schenk-und-ballauf-aus-koeln-a-a564b075-228d-4bca-86fb-f3098b40cc48#ref=rss)
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### maes
-
-* [https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich](https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss)
-### marokko
-
-* [https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich](https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss)
-### frankreich
-
-* [https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich](https://www.spiegel.de/panorama/justiz/rapper-maes-in-marokko-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss)
-### russische
-
-* [https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands](https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss)
-### drohne
-
-* [https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands](https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss)
-### luftraum
-
-* [https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands](https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss)
-### alkohol
-
-* [https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet](https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss)
-### restaurants
-
-* [https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet](https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss)
-### pistole
-
-* [https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen](https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen-a-b6310c49-8e9b-4718-bf85-2cf83780b73e#ref=rss)
-### autofahrer
-
-* [https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen](https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen-a-b6310c49-8e9b-4718-bf85-2cf83780b73e#ref=rss)
-### wagen
-
-* [https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen](https://www.spiegel.de/panorama/justiz/berlin-pistole-auf-die-brust-gerichtet-raeuber-zwingen-autofahrer-aus-seinem-wagen-a-b6310c49-8e9b-4718-bf85-2cf83780b73e#ref=rss)
-### gaza
-
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### mindestens
-
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### zehn
-
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
-### angriffen
-
-* [https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet](https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss)
+* [https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster](https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster-a-74177eea-3c98-4ca5-b604-5cbb32d79d54#ref=rss)
 
