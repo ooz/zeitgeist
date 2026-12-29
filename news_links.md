@@ -6,336 +6,335 @@ tags: __no_header__
 
 ### kuba
 
-* [https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba](https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss)
-* [https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba](https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba-a-0f48f4db-2234-4fd7-9037-4e3180ec6ff7#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026](https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss)
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff](https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
-### leverkusen
+* [https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht](https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
+* [https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen](https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### angriff
 
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026](https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz](https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz](https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses](https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses-a-c06b88a5-134f-4a5a-8260-aa8b972f78ae#ref=rss)
-### usa
-
-* [https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba](https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba-a-0f48f4db-2234-4fd7-9037-4e3180ec6ff7#ref=rss)
-* [https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant](https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert](https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert-a-f2574d50-0c4f-4060-a51e-c1f4069049a3#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026](https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss)
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff](https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
-### trump
-
-* [https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba](https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba-a-0f48f4db-2234-4fd7-9037-4e3180ec6ff7#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026](https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss)
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff](https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-* [https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate](https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf#ref=rss)
-* [https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job](https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job-a-9b2e2cf1-803b-491d-ba3d-a2976e38b08e#ref=rss)
-### ki
-
-* [https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind](https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3#ref=rss)
-* [https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate](https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf#ref=rss)
-* [https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein](https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b0f2-efa850b1f6a2#ref=rss)
-### deutsche
-
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt](https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss)
-* [https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf](https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf-a-a308fa36-a6b6-43a4-b479-031837a5bf0c#ref=rss)
-* [https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen](https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen-a-11886d7c-b290-44eb-a131-c394f1667ec9#ref=rss)
-### aktuell
-
-* [https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba](https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss)
-* [https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant](https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0#ref=rss)
-* [https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen](https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen-a-11886d7c-b290-44eb-a131-c394f1667ec9#ref=rss)
-### neue
-
-* [https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind](https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3#ref=rss)
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-* [https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier](https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss)
-### oft
-
-* [https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind](https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3#ref=rss)
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-* [https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein](https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b0f2-efa850b1f6a2#ref=rss)
+* [https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern](https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern-a-6b74aaed-14f1-4c40-a554-afaf62ef82ea#ref=rss)
+* [https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht](https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
+* [https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen](https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
 ### menschen
 
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz](https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss)
-### ermittler
+* [https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre](https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert](https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss)
+* [https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen](https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss)
+* [https://www.spiegel.de/panorama/gesellschaft/schwarzwald-jaeger-sollen-den-hornisgrinde-wolf-toeten](https://www.spiegel.de/panorama/gesellschaft/schwarzwald-jaeger-sollen-den-hornisgrinde-wolf-toeten-a-ab07a6e1-c5f5-4c43-a03e-ab31e9ef69ce#ref=rss)
+### trump
 
-* [https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet](https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c#ref=rss)
-* [https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg](https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg-a-d89c47e9-f60c-4224-8780-24227cbfcbbe#ref=rss)
-### fragen
+* [https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen](https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### leverkusen
 
-* [https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet](https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c#ref=rss)
-* [https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job](https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job-a-9b2e2cf1-803b-491d-ba3d-a2976e38b08e#ref=rss)
-* [https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein](https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b0f2-efa850b1f6a2#ref=rss)
-### zwei
+* [https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden](https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet](https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss)
+### tagen
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz](https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz](https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss)
-### donald
-
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff](https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
-### haus
-
-* [https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz](https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz](https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses](https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses-a-c06b88a5-134f-4a5a-8260-aa8b972f78ae#ref=rss)
-### guantanamo
-
-* [https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba](https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss)
-### bay
-
-* [https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba](https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss)
-### rund
-
-* [https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba](https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz](https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9#ref=rss)
-### havanna
-
-* [https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba](https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss)
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-### diskutiert
-
-* [https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba](https://www.spiegel.de/ausland/guantanamo-bay-der-117-quadratkilometer-grosse-us-aussenposten-in-kuba-a-23855664-f10b-4b8f-b3ed-cd6c78043c79#ref=rss)
-* [https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf](https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf-a-a308fa36-a6b6-43a4-b479-031837a5bf0c#ref=rss)
-### äußert
-
-* [https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba](https://www.spiegel.de/ausland/lars-klingbeil-verurteilt-us-angriff-auf-kuba-a-0f48f4db-2234-4fd7-9037-4e3180ec6ff7#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff](https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
-### iran
-
-* [https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant](https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0#ref=rss)
-### ende
-
-* [https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant](https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus](https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus-a-61274dfd-5199-4763-bb84-2af6a0fc882d#ref=rss)
-### blockade
-
-* [https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert](https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert-a-f2574d50-0c4f-4060-a51e-c1f4069049a3#ref=rss)
-### verändert
-
-* [https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert](https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert-a-f2574d50-0c4f-4060-a51e-c1f4069049a3#ref=rss)
-### kretschmer
-
-* [https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen](https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen-a-150089f2-f5be-40ee-a33a-1294fbe9d769#ref=rss)
-### alles
-
-* [https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind](https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3#ref=rss)
-* [https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job](https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job-a-9b2e2cf1-803b-491d-ba3d-a2976e38b08e#ref=rss)
-### 2027
-
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-* [https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen](https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen-a-11886d7c-b290-44eb-a131-c394f1667ec9#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen](https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811#ref=rss)
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
 ### jahr
 
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-### deutschland
+* [https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern](https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern-a-6b74aaed-14f1-4c40-a554-afaf62ef82ea#ref=rss)
+* [https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger](https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss)
+* [https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck](https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss)
+### lage
 
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-* [https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf](https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf-a-a308fa36-a6b6-43a4-b479-031837a5bf0c#ref=rss)
-### frauen
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+* [https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je](https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### usa
 
-* [https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen](https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss)
-* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt](https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss)
-### hauseinsturz
+* [https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht](https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### trümmern
 
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026](https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz](https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9#ref=rss)
-### 2026
+* [https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden](https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet](https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss)
+### rettungskräfte
 
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026](https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus](https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus-a-61274dfd-5199-4763-bb84-2af6a0fc882d#ref=rss)
-### hauses
+* [https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden](https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet](https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss)
+### emma
 
-* [https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026](https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses](https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses-a-c06b88a5-134f-4a5a-8260-aa8b972f78ae#ref=rss)
-### bad
+* [https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen](https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811#ref=rss)
+### aicher
 
-* [https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet](https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c#ref=rss)
-### saarow
+* [https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen](https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811#ref=rss)
+### zwei
 
-* [https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet](https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c#ref=rss)
-### therme
+* [https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen](https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811#ref=rss)
+### vorzeitig
 
-* [https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet](https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c#ref=rss)
-### ersten
+* [https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen](https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre](https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7#ref=rss)
+### deutschlands
 
-* [https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet](https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c#ref=rss)
-* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt](https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss)
-### berlin
+* [https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen](https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811#ref=rss)
+* [https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert](https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss)
+### jahres
 
-* [https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet](https://www.spiegel.de/panorama/justiz/bad-saarow-ermittler-pruefen-nach-schuessen-in-therme-verbindung-zu-organisierter-kriminalitaet-a-f13c613c-0e9b-418c-bee5-60a6f8cc857c#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby](https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby-a-4170d062-d42e-476f-8410-58243b8477ad#ref=rss)
-### putin
+* [https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen](https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811#ref=rss)
+* [https://www.spiegel.de/kultur/joachim-fest-biografie-von-franz-walter-ist-dies-das-sachbuch-des-jahres](https://www.spiegel.de/kultur/joachim-fest-biografie-von-franz-walter-ist-dies-das-sachbuch-des-jahres-a-50dbaa76-0068-42d0-bbb8-aff36a7c8d5f#ref=rss)
+### hovercraft
 
-* [https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein](https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss)
-### räumt
+* [https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal](https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825#ref=rss)
+### spiegelleser
 
-* [https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein](https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss)
-### stubb
+* [https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal](https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825#ref=rss)
+### robert
 
-* [https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein](https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss)
-### luftraumverletzung
+* [https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal](https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825#ref=rss)
+### grauel
 
-* [https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein](https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss)
-### weihnachten
+* [https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal](https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825#ref=rss)
+### ärmelkanal
 
-* [https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein](https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss)
-* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt](https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss)
-### falsche
+* [https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal](https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825#ref=rss)
+### machte
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-### tochter
+* [https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal](https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825#ref=rss)
+* [https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen](https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen-a-6cc6da55-0672-4deb-89f0-56ca32f518bb#ref=rss)
+### zukunft
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-### zdf
+* [https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal](https://www.spiegel.de/panorama/hovercraft-spiegel-leser-robert-grauel-ueber-faehren-auf-dem-aermelkanal-a-18a467d9-e9d3-43d0-8e1e-0cecf8d07825#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert](https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss)
+### hbo
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-### herzschmerzdrama
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+### millionen
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-### juli
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre](https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7#ref=rss)
+### harry
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-* [https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf](https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf-a-a308fa36-a6b6-43a4-b479-031837a5bf0c#ref=rss)
-### zeigt
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+### drei
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-* [https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier](https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss)
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+* [https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre](https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7#ref=rss)
+### of
+
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+* [https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen](https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen-a-ed68fc90-60f1-4915-af4c-57d074db5faf#ref=rss)
+### offenbar
+
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet](https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss)
 ### gut
 
-* [https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch](https://www.spiegel.de/kultur/tv/die-falsche-tochter-im-zdf-herzschmerzdrama-mit-hochmoralischem-anspruch-a-9eceeb78-aa17-409c-abf1-701cdc52bbc9#ref=rss)
-* [https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab](https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss)
-### vierschanzentournee
+* [https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen](https://www.spiegel.de/kultur/tv/hbo-max-46-8-millionen-sehen-harry-potter-in-den-ersten-drei-tagen-a-e1f83f2f-abf7-48f6-b0a8-559efd6f104d#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### harald
 
-* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt](https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss)
-### oberstdorf
+* [https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor](https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685#ref=rss)
+### kujat
 
-* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt](https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss)
-### selina
+* [https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor](https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685#ref=rss)
+### bsw
 
-* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt](https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss)
-### kronberg
+* [https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor](https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685#ref=rss)
+### exgeneral
 
-* [https://www.spiegel.de/panorama/opel-zoo-in-kronberg-im-taunus-weihnachtsbaeume-an-elefanten-verfuettert](https://www.spiegel.de/panorama/opel-zoo-in-kronberg-im-taunus-weihnachtsbaeume-an-elefanten-verfuettert-a-303d318a-6e17-46c4-8eb2-518509606053#ref=rss)
-### taunus
+* [https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor](https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685#ref=rss)
+### eigenen
 
-* [https://www.spiegel.de/panorama/opel-zoo-in-kronberg-im-taunus-weihnachtsbaeume-an-elefanten-verfuettert](https://www.spiegel.de/panorama/opel-zoo-in-kronberg-im-taunus-weihnachtsbaeume-an-elefanten-verfuettert-a-303d318a-6e17-46c4-8eb2-518509606053#ref=rss)
-### elefanten
+* [https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor](https://www.spiegel.de/politik/deutschland/harald-kujat-bsw-schlaegt-ex-general-fuer-das-bundespraesidentenamt-vor-a-ef0814a9-8bf8-407b-8cf0-9db52ff41685#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+### bad
 
-* [https://www.spiegel.de/panorama/opel-zoo-in-kronberg-im-taunus-weihnachtsbaeume-an-elefanten-verfuettert](https://www.spiegel.de/panorama/opel-zoo-in-kronberg-im-taunus-weihnachtsbaeume-an-elefanten-verfuettert-a-303d318a-6e17-46c4-8eb2-518509606053#ref=rss)
-### medizinethikerin
+* [https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier](https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier-a-5abc5de3-3015-45d9-ac46-2de4b700328e#ref=rss)
+### teinach
 
-* [https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf](https://www.spiegel.de/familie/leihmutterschaft-medizinethikerin-kritisiert-deutsche-doppelmoral-in-der-reproduktionsmedizin-scharf-a-a308fa36-a6b6-43a4-b479-031837a5bf0c#ref=rss)
-### mehrere
-
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz](https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss)
-### kubanischen
-
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff](https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
-### dahintersteckt
-
-* [https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein](https://www.spiegel.de/ausland/usa-vs-kuba-es-duerfte-auch-der-ausdruck-einer-gewissen-ohnmacht-gewesen-sein-a-4fb1bc07-51fa-4e19-af82-3d9153b42608#ref=rss)
-* [https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus](https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus-a-61274dfd-5199-4763-bb84-2af6a0fc882d#ref=rss)
-### martin
-
-* [https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen](https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen-a-11886d7c-b290-44eb-a131-c394f1667ec9#ref=rss)
-### schindler
-
-* [https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen](https://www.spiegel.de/sport/martin-schindler-bei-der-darts-wm-2027-wie-weit-kann-es-fuer-den-deutschen-noch-gehen-a-11886d7c-b290-44eb-a131-c394f1667ec9#ref=rss)
-### laut
-
-* [https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff](https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
-### mindestens
-
-* [https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz](https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz](https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss)
-### unklar
-
-* [https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz](https://www.spiegel.de/panorama/leverkusen-mindestens-zwei-tote-bei-hauseinsturz-a-811a76e1-1e20-4479-b7d9-eb51193fdcf9#ref=rss)
-* [https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz](https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss)
-### sarajevo
-
-* [https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg](https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg-a-d89c47e9-f60c-4224-8780-24227cbfcbbe#ref=rss)
-### bosnienkrieg
-
-* [https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg](https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg-a-d89c47e9-f60c-4224-8780-24227cbfcbbe#ref=rss)
-### polizei
-
-* [https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby](https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby-a-4170d062-d42e-476f-8410-58243b8477ad#ref=rss)
-### entdeckt
-
-* [https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby](https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby-a-4170d062-d42e-476f-8410-58243b8477ad#ref=rss)
-### wohnung
-
-* [https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby](https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby-a-4170d062-d42e-476f-8410-58243b8477ad#ref=rss)
-### frankreich
-
-* [https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate](https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf#ref=rss)
+* [https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier](https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier-a-5abc5de3-3015-45d9-ac46-2de4b700328e#ref=rss)
 ### bürgermeister
 
-* [https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate](https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf#ref=rss)
-### sète
+* [https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier](https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier-a-5abc5de3-3015-45d9-ac46-2de4b700328e#ref=rss)
+### feuerwehr
 
-* [https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate](https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf#ref=rss)
-### kanye
+* [https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier](https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier-a-5abc5de3-3015-45d9-ac46-2de4b700328e#ref=rss)
+### polizei
 
-* [https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier](https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss)
-### west
+* [https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier](https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier-a-5abc5de3-3015-45d9-ac46-2de4b700328e#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden](https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss)
+### danach
 
-* [https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier](https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss)
-### bilder
+* [https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier](https://www.spiegel.de/panorama/bad-teinach-buergermeister-suspendiert-feuerwehr-nach-weihnachtsfeier-a-5abc5de3-3015-45d9-ac46-2de4b700328e#ref=rss)
+* [https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert](https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a#ref=rss)
+### schlechten
 
-* [https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier](https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss)
-### bianca
+* [https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre](https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7#ref=rss)
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+### kosten
 
-* [https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier](https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss)
-### censori
+* [https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre](https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7#ref=rss)
+* [https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten](https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss)
+### cleverreach
 
-* [https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier](https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss)
-### berichten
+* [https://www.spiegel.de/politik/deutschland/cleverreach-was-ueber-den-cyberangriff-auf-afd-und-union-bekannt-ist](https://www.spiegel.de/politik/deutschland/cleverreach-was-ueber-den-cyberangriff-auf-afd-und-union-bekannt-ist-a-6b13f05b-d2f3-4b0d-bca9-387f149952d0#ref=rss)
+### nahles
 
-* [https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses](https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses-a-c06b88a5-134f-4a5a-8260-aa8b972f78ae#ref=rss)
-### papst
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+### fordert
 
-* [https://www.spiegel.de/panorama/leute/papst-leo-xiv-hat-offenbar-einen-hund-als-mitbewohner](https://www.spiegel.de/panorama/leute/papst-leo-xiv-hat-offenbar-einen-hund-als-mitbewohner-a-37058917-8189-41ab-9a6f-4a9204c44a38#ref=rss)
-### leo
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+### wohnheimplätze
 
-* [https://www.spiegel.de/panorama/leute/papst-leo-xiv-hat-offenbar-einen-hund-als-mitbewohner](https://www.spiegel.de/panorama/leute/papst-leo-xiv-hat-offenbar-einen-hund-als-mitbewohner-a-37058917-8189-41ab-9a6f-4a9204c44a38#ref=rss)
-### xiv
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+### ausbildungsquote
 
-* [https://www.spiegel.de/panorama/leute/papst-leo-xiv-hat-offenbar-einen-hund-als-mitbewohner](https://www.spiegel.de/panorama/leute/papst-leo-xiv-hat-offenbar-einen-hund-als-mitbewohner-a-37058917-8189-41ab-9a6f-4a9204c44a38#ref=rss)
-### rewe
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+### verbessern
 
-* [https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck](https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck-a-aa35cbcf-08bf-4cc3-ab27-d30ba9112733#ref=rss)
-### ruft
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+### arbeit
 
-* [https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck](https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck-a-aa35cbcf-08bf-4cc3-ab27-d30ba9112733#ref=rss)
-### zurück
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+* [https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert](https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss)
+### studierende
 
-* [https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck](https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck-a-aa35cbcf-08bf-4cc3-ab27-d30ba9112733#ref=rss)
-### lufthansa
+* [https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern](https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss)
+* [https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt](https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569#ref=rss)
+### roboter
 
-* [https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab](https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss)
-### tarifpaket
+* [https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert](https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss)
+### rossmann
 
-* [https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab](https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss)
-### job
+* [https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert](https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss)
+### außenminister
 
-* [https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job](https://www.spiegel.de/karriere/selbstmanagement-vier-fragen-fuer-einen-gelasseneren-jahresstart-im-job-a-9b2e2cf1-803b-491d-ba3d-a2976e38b08e#ref=rss)
-### medizinische
+* [https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht](https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
+### miliband
 
-* [https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein](https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b0f2-efa850b1f6a2#ref=rss)
+* [https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht](https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
+### kongress
+
+* [https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht](https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+### alle
+
+* [https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht](https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden](https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss)
+### china
+
+* [https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert](https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss)
+### zehn
+
+* [https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert](https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### magnus
+
+* [https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert](https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a#ref=rss)
+### carlsen
+
+* [https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert](https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a#ref=rss)
+### pranav
+
+* [https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert](https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a#ref=rss)
+### venkatesh
+
+* [https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert](https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a#ref=rss)
+### brad
+
+* [https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen](https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen-a-ed68fc90-60f1-4915-af4c-57d074db5faf#ref=rss)
+### pitt
+
+* [https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen](https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen-a-ed68fc90-60f1-4915-af4c-57d074db5faf#ref=rss)
+### elizabeth
+
+* [https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen](https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen-a-ed68fc90-60f1-4915-af4c-57d074db5faf#ref=rss)
+### debicki
+
+* [https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen](https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen-a-ed68fc90-60f1-4915-af4c-57d074db5faf#ref=rss)
+### radomir
+
+* [https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt](https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569#ref=rss)
+### saičić
+
+* [https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt](https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569#ref=rss)
+### präsident
+
+* [https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt](https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569#ref=rss)
+* [https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je](https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss)
+### eyemouth
+
+* [https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen](https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen-a-6cc6da55-0672-4deb-89f0-56ca32f518bb#ref=rss)
+### 1881
+
+* [https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen](https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen-a-6cc6da55-0672-4deb-89f0-56ca32f518bb#ref=rss)
+### uspräsident
+
+* [https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen](https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+### macht
+
+* [https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen](https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+### havanna
+
+* [https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen](https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### wolfgang
+
+* [https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je](https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss)
+### ischinger
+
+* [https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je](https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss)
+### warnt
+
+* [https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je](https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss)
+* [https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten](https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss)
+### vornamen
+
+* [https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten](https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten-a-c11a7185-e084-4426-96c6-1c5f917ef4a0#ref=rss)
+### deutschland
+
+* [https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten](https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten-a-c11a7185-e084-4426-96c6-1c5f917ef4a0#ref=rss)
+### unter
+
+* [https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten](https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten-a-c11a7185-e084-4426-96c6-1c5f917ef4a0#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden](https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss)
+### schwarzwald
+
+* [https://www.spiegel.de/panorama/gesellschaft/schwarzwald-jaeger-sollen-den-hornisgrinde-wolf-toeten](https://www.spiegel.de/panorama/gesellschaft/schwarzwald-jaeger-sollen-den-hornisgrinde-wolf-toeten-a-ab07a6e1-c5f5-4c43-a03e-ab31e9ef69ce#ref=rss)
+### deutsche
+
+* [https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck](https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss)
+### unternehmen
+
+* [https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck](https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss)
+### deutlich
+
+* [https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck](https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln](https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss)
+### nacht
+
+* [https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden](https://www.spiegel.de/panorama/leverkusen-in-den-truemmern-sollen-sich-noch-sechs-vermisste-befinden-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss)
+* [https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet](https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss)
+### kiapokalypse
+
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### lastminuteerledigungen
+
+* [https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen](https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss)
+### hilft
+
+* [https://www.spiegel.de/fitness/sportverletzungen-was-gegen-einen-muskelfaserriss-hilft-wie-man-vorbeugt](https://www.spiegel.de/fitness/sportverletzungen-was-gegen-einen-muskelfaserriss-hilft-wie-man-vorbeugt-a-358229cd-b3db-43c3-a05c-9173546eaed1#ref=rss)
+### vorbeugt
+
+* [https://www.spiegel.de/fitness/sportverletzungen-was-gegen-einen-muskelfaserriss-hilft-wie-man-vorbeugt](https://www.spiegel.de/fitness/sportverletzungen-was-gegen-einen-muskelfaserriss-hilft-wie-man-vorbeugt-a-358229cd-b3db-43c3-a05c-9173546eaed1#ref=rss)
+### katze
+
+* [https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet](https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss)
+### dirk
+
+* [https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen](https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss)
+### wiese
+
+* [https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen](https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss)
 
