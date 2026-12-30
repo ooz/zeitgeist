@@ -4,299 +4,309 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### russland
-
-* [https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen](https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f#ref=rss)
-* [https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet](https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss)
-* [https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all](https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5#ref=rss)
-* [https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet](https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss)
-### kuba
-
-* [https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet](https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba](https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss)
-### neue
-
-* [https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten](https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten-a-cbdba987-12c5-477f-8f0d-d851fcec04e0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung](https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027](https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f#ref=rss)
-### mehr
-
-* [https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes](https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066#ref=rss)
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-* [https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet](https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss)
 ### jahr
 
-* [https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar](https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22#ref=rss)
-* [https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet](https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss)
-* [https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt](https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011#ref=rss)
-### alles
+* [https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026](https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026-a-f227fede-6622-4b8b-ade0-1989fc7f9aed#ref=rss)
+* [https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe](https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe-a-73b29cec-d782-4c6e-a7c2-14c8cfa3f2d4#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados](https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten](https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten-a-2e3d98c2-2a1d-4ec3-b75b-32225f879dd4#ref=rss)
+* [https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen](https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss)
+### 2026
 
-* [https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar](https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung](https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung-a-b5970762-fda0-479b-93f7-924e8cfb5ed0#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe](https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6#ref=rss)
-### davon
-
-* [https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar](https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren](https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet](https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss)
-### eastwood
-
-* [https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert](https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f#ref=rss)
-### angriff
-
-* [https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet](https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet](https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba](https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss)
-### trump
-
-* [https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung](https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung-a-b5970762-fda0-479b-93f7-924e8cfb5ed0#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet](https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss)
-### elon
-
-* [https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond](https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26#ref=rss)
-* [https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen](https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss)
-### musk
-
-* [https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond](https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26#ref=rss)
-* [https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen](https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss)
-### mond
-
-* [https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond](https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26#ref=rss)
-### otto
-
-* [https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot](https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot-a-20aa0ec9-c0d8-4ab5-be29-e1f74d2b178b#ref=rss)
-### schneitberger
-
-* [https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot](https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot-a-20aa0ec9-c0d8-4ab5-be29-e1f74d2b178b#ref=rss)
-### größter
-
-* [https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot](https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot-a-20aa0ec9-c0d8-4ab5-be29-e1f74d2b178b#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba](https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss)
-### gestorben
-
-* [https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot](https://www.spiegel.de/sport/eishockey/eishockey-deg-ikone-otto-schneitberger-ist-tot-a-20aa0ec9-c0d8-4ab5-be29-e1f74d2b178b#ref=rss)
-* [https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter](https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter-a-42765af6-e5d9-4b35-b925-ed598a4453a2#ref=rss)
-### seth
-
-* [https://www.spiegel.de/panorama/leute/seth-rogens-mutter-verteidigt-ihren-sohn-gegen-online-mobbing](https://www.spiegel.de/panorama/leute/seth-rogens-mutter-verteidigt-ihren-sohn-gegen-online-mobbing-a-36945834-422c-4fbf-8b01-9dd05ca5a18e#ref=rss)
-### sohn
-
-* [https://www.spiegel.de/panorama/leute/seth-rogens-mutter-verteidigt-ihren-sohn-gegen-online-mobbing](https://www.spiegel.de/panorama/leute/seth-rogens-mutter-verteidigt-ihren-sohn-gegen-online-mobbing-a-36945834-422c-4fbf-8b01-9dd05ca5a18e#ref=rss)
-### rogen
-
-* [https://www.spiegel.de/panorama/leute/seth-rogens-mutter-verteidigt-ihren-sohn-gegen-online-mobbing](https://www.spiegel.de/panorama/leute/seth-rogens-mutter-verteidigt-ihren-sohn-gegen-online-mobbing-a-36945834-422c-4fbf-8b01-9dd05ca5a18e#ref=rss)
-### mongolei
-
-* [https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten](https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten-a-cbdba987-12c5-477f-8f0d-d851fcec04e0#ref=rss)
-### oberhaupt
-
-* [https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten](https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten-a-cbdba987-12c5-477f-8f0d-d851fcec04e0#ref=rss)
-### schritt
-
-* [https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten](https://www.spiegel.de/panorama/mongolei-ein-elfjaehriger-ist-das-neue-spirituelle-oberhaupt-der-buddhisten-a-cbdba987-12c5-477f-8f0d-d851fcec04e0#ref=rss)
-* [https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all](https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5#ref=rss)
-### bahn
-
-* [https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter](https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter-a-42765af6-e5d9-4b35-b925-ed598a4453a2#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027](https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f#ref=rss)
-### leipzig
-
-* [https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter](https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter-a-42765af6-e5d9-4b35-b925-ed598a4453a2#ref=rss)
-### mann
-
-* [https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter](https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter-a-42765af6-e5d9-4b35-b925-ed598a4453a2#ref=rss)
-* [https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt](https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011#ref=rss)
-### schwer
-
-* [https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter](https://www.spiegel.de/panorama/bahn-unfaelle-in-leipzig-und-nrw-ein-toter-a-42765af6-e5d9-4b35-b925-ed598a4453a2#ref=rss)
-* [https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert](https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f#ref=rss)
-### ankara
-
-* [https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes](https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066#ref=rss)
-### russischen
-
-* [https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes](https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066#ref=rss)
-* [https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all](https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5#ref=rss)
-### usa
-
-* [https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes](https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066#ref=rss)
-* [https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet](https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss)
-### babylon
-
-* [https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe](https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c#ref=rss)
-### berlin
-
-* [https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe](https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c#ref=rss)
-### millionen
-
-* [https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe](https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus](https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus-a-c6e44d74-bf0e-4ed7-ba72-89f2321ec66f#ref=rss)
-### abrufe
-
-* [https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe](https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c#ref=rss)
-### beau
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### greaves
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### scheitert
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### michael
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### van
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### gerwen
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### erste
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### frau
-
-* [https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel](https://www.spiegel.de/sport/darts-wm-beau-greaves-scheitert-im-achtelfinale-michael-van-gerwen-erlebt-debakel-a-826c25a6-7eeb-4d00-bf17-7813e7c9159f#ref=rss)
-### bundesanwaltschaft
-
-* [https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen](https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f#ref=rss)
-### vermögen
-
-* [https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen](https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss)
-### usmillionäre
-
-* [https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen](https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss)
-### reichtum
-
-* [https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen](https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss)
-### kommen
-
-* [https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen](https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss)
-* [https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt](https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011#ref=rss)
-### oft
-
-* [https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen](https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe](https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6#ref=rss)
-### 2027
-
-* [https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar](https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22#ref=rss)
-* [https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027](https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f#ref=rss)
-### politiker
-
-* [https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar](https://www.spiegel.de/politik/koalition-manuela-schwesig-und-friedrich-merz-koennten-sich-gut-ergaenzen-kommentar-a-5efa1a00-111f-4199-a8ec-079c5e75ca22#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba](https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss)
+* [https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026](https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026-a-f227fede-6622-4b8b-ade0-1989fc7f9aed#ref=rss)
+* [https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe](https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe-a-73b29cec-d782-4c6e-a7c2-14c8cfa3f2d4#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados](https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn](https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss)
 ### leverkusen
 
-* [https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt](https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d#ref=rss)
-### zahl
+* [https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus](https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+### neuen
 
-* [https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt](https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d#ref=rss)
-### toten
+* [https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft](https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich](https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027](https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss)
+* [https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen](https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss)
+### menschen
 
-* [https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt](https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d#ref=rss)
-### acht
+* [https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen](https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss)
+* [https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig](https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig-a-37aff0a9-984e-4a4e-a0c3-7594055c39d6#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn](https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss)
+### bringt
 
-* [https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt](https://www.spiegel.de/panorama/leverkusen-letzte-vermisste-person-tot-geborgen-wohnungstuer-des-tatverdaechtigen-entdeckt-a-fed6b929-ff4b-415c-b5e4-585d8ee4103d#ref=rss)
-### dyou
+* [https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig](https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig-a-37aff0a9-984e-4a4e-a0c3-7594055c39d6#ref=rss)
+* [https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst](https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst-a-9682fd33-48db-4d87-934c-6ffd260c7559#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets](https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc#ref=rss)
+### 2027
 
-* [https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen](https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c#ref=rss)
-### amtliche
+* [https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe](https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe-a-73b29cec-d782-4c6e-a7c2-14c8cfa3f2d4#ref=rss)
+* [https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale](https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn](https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027](https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss)
+### haus
 
-* [https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen](https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c#ref=rss)
-### eröffnen
+* [https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus](https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+### zwei
 
-* [https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen](https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c#ref=rss)
-### clint
+* [https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft](https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172#ref=rss)
+* [https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden](https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-820253552a4c#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben](https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben-a-75af1355-2c7e-426b-b7a4-2c310d46b7f1#ref=rss)
+### schauspielerin
 
-* [https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert](https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f#ref=rss)
-### francesca
+* [https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot](https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss)
+* [https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger](https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger-a-a4ec4654-d928-4383-9203-67bde3331be1#ref=rss)
+### street
 
-* [https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert](https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f#ref=rss)
-### vater
+* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### neue
 
-* [https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert](https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f#ref=rss)
-### dinosaurier
+* [https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe](https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe-a-73b29cec-d782-4c6e-a7c2-14c8cfa3f2d4#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027](https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss)
+### hacker
 
-* [https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung](https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss)
-### jahres
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets](https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc#ref=rss)
+* [https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten](https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616#ref=rss)
+### verdacht
 
-* [https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung](https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss)
-### bundesregierung
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### stadt
 
-* [https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung](https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss)
-### bergleute
+* [https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus](https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss)
+### rund
 
-* [https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet](https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss)
-### nato
+* [https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus](https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss)
+* [https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen](https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss)
+### silvester
 
-* [https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all](https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5#ref=rss)
-### weltraum
+* [https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus](https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss)
+* [https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst](https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst-a-9682fd33-48db-4d87-934c-6ffd260c7559#ref=rss)
+### feuerwerk
 
-* [https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all](https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5#ref=rss)
-### eu
+* [https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus](https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss)
+* [https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst](https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst-a-9682fd33-48db-4d87-934c-6ffd260c7559#ref=rss)
+### bundesverfassungsgericht
 
-* [https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet](https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss)
-### machte
+* [https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft](https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172#ref=rss)
+### frauen
 
-* [https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet](https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss)
-* [https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch](https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch-a-a9fe0e4e-171a-4072-85c7-57bc780c97f2#ref=rss)
-### lage
+* [https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft](https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172#ref=rss)
+* [https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger](https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger-a-a4ec4654-d928-4383-9203-67bde3331be1#ref=rss)
+### gudrun
 
-* [https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet](https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba](https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss)
-### wahlabend
+* [https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot](https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss)
+### ritter
 
-* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren](https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de#ref=rss)
-### betroffen
+* [https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot](https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss)
+### deutschen
 
-* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren](https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus](https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus-a-c6e44d74-bf0e-4ed7-ba72-89f2321ec66f#ref=rss)
-### weiß
+* [https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot](https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss)
+* [https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale](https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080#ref=rss)
+### film
 
-* [https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren](https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de#ref=rss)
-* [https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe](https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6#ref=rss)
-### familien
+* [https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot](https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss)
+* [https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen](https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen-a-77016d47-336d-4e8c-929a-f3167fb9d4f6#ref=rss)
+### gestorben
 
-* [https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt](https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011#ref=rss)
-### hoffnung
+* [https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot](https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben](https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben-a-75af1355-2c7e-426b-b7a4-2c310d46b7f1#ref=rss)
+### migräne
 
-* [https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt](https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011#ref=rss)
-### zukunft
+* [https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen](https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss)
+### deutschland
 
-* [https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt](https://www.spiegel.de/familie/gisbert-zu-knyphausen-wie-ein-saenger-familien-hoffnung-fuer-die-zukunft-gibt-a-e3a65fa4-75ee-4fde-8199-29acfee34011#ref=rss)
-### fahrrad
+* [https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen](https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten](https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten-a-2e3d98c2-2a1d-4ec3-b75b-32225f879dd4#ref=rss)
+### unter
 
-* [https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027](https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f#ref=rss)
-### escooter
+* [https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen](https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+### viele
 
-* [https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027](https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f#ref=rss)
-### ändert
+* [https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen](https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss)
+* [https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados](https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss)
+### new
 
-* [https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027](https://www.spiegel.de/mobilitaet/bus-bahn/bahn-fahrrad-e-scooter-das-aendert-sich-2027-a-b44edd6d-7221-423c-8a67-3414c6d0631f#ref=rss)
-### motorsport
+* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
+### york
 
-* [https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch](https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch-a-a9fe0e4e-171a-4072-85c7-57bc780c97f2#ref=rss)
-### hannelore
+* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
+### city
 
-* [https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch](https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch-a-a9fe0e4e-171a-4072-85c7-57bc780c97f2#ref=rss)
-### karriere
+* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
+### tipps
 
-* [https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch](https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch-a-a9fe0e4e-171a-4072-85c7-57bc780c97f2#ref=rss)
-### besuch
+* [https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten](https://www.spiegel.de/ausland/new-york-city-sechs-etwas-andere-tipps-fuer-die-metropole-von-einem-us-korrespondenten-a-653a3044-f66e-4817-8f34-f0fcb97bceda#ref=rss)
+* [https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe](https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe-a-73b29cec-d782-4c6e-a7c2-14c8cfa3f2d4#ref=rss)
+### selbstoptimierung
 
-* [https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch](https://www.spiegel.de/sport/frauen-im-motorsport-hannelore-werners-karriere-im-rennwagen-ein-besuch-a-a9fe0e4e-171a-4072-85c7-57bc780c97f2#ref=rss)
-### donald
+* [https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig](https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig-a-37aff0a9-984e-4a4e-a0c3-7594055c39d6#ref=rss)
+### woche
 
-* [https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung](https://www.spiegel.de/ausland/donald-trump-richter-sieht-in-kostenpflichtigem-zugang-zu-posts-moegliche-verfassungsverletzung-a-b5970762-fda0-479b-93f7-924e8cfb5ed0#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba](https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss)
-### sicherheitsmängel
+* [https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig](https://www.spiegel.de/start/startklar-newsletter-warum-bringt-selbstoptimierung-bei-vorsaetzen-wenig-a-37aff0a9-984e-4a4e-a0c3-7594055c39d6#ref=rss)
+* [https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben](https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss)
+### drohnen
 
-* [https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus](https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus-a-c6e44d74-bf0e-4ed7-ba72-89f2321ec66f#ref=rss)
-### lateinamerika
+* [https://www.spiegel.de/ausland/drohnen-aus-kuba-jede-kommerzielle-drohne-kann-zur-toetungsmaschine-werden](https://www.spiegel.de/ausland/drohnen-aus-kuba-jede-kommerzielle-drohne-kann-zur-toetungsmaschine-werden-a-b645ee54-e188-434a-a858-e5c75e3e9852#ref=rss)
+* [https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst](https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst-a-9682fd33-48db-4d87-934c-6ffd260c7559#ref=rss)
+### kuba
 
-* [https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet](https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss)
-### trumps
+* [https://www.spiegel.de/ausland/drohnen-aus-kuba-jede-kommerzielle-drohne-kann-zur-toetungsmaschine-werden](https://www.spiegel.de/ausland/drohnen-aus-kuba-jede-kommerzielle-drohne-kann-zur-toetungsmaschine-werden-a-b645ee54-e188-434a-a858-e5c75e3e9852#ref=rss)
+### sehen
 
-* [https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba](https://www.spiegel.de/politik/deutschland/news-wahlgeheimnis-in-deutschland-gefahren-der-ki-trumps-angriff-auf-kuba-a-655c2002-ebc8-46a4-84bf-f58813ac4637#ref=rss)
+* [https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026](https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026-a-f227fede-6622-4b8b-ade0-1989fc7f9aed#ref=rss)
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### wir
+
+* [https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe](https://www.spiegel.de/gesundheit/reset-fuers-neue-jahr-wie-wir-2027-gut-klarkommen-podcastreihe-a-73b29cec-d782-4c6e-a7c2-14c8cfa3f2d4#ref=rss)
+### leise
+
+* [https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst](https://www.spiegel.de/deinspiegel/silvester-drohnen-statt-boellern-wie-sich-feuerwerk-leise-und-muellfrei-ersetzen-laesst-a-9682fd33-48db-4d87-934c-6ffd260c7559#ref=rss)
+### büro
+
+* [https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben](https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss)
+### elif
+
+* [https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben](https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss)
+### eralp
+
+* [https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben](https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss)
+### grünen
+
+* [https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben](https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss)
+* [https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027](https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss)
+### google
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets](https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn](https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss)
+### pistorius
+
+* [https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets](https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc#ref=rss)
+### dartswm
+
+* [https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale](https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080#ref=rss)
+### martin
+
+* [https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale](https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080#ref=rss)
+### schindler
+
+* [https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale](https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080#ref=rss)
+### neu
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen](https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen-a-88b72d5f-fa9d-41f6-91b6-fceae48f5006#ref=rss)
+### sieht
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen](https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen-a-88b72d5f-fa9d-41f6-91b6-fceae48f5006#ref=rss)
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### fall
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen](https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen-a-88b72d5f-fa9d-41f6-91b6-fceae48f5006#ref=rss)
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+### dazu
+
+* [https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen](https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen-a-88b72d5f-fa9d-41f6-91b6-fceae48f5006#ref=rss)
+* [https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten](https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616#ref=rss)
+### scooter
+
+* [https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten](https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616#ref=rss)
+### neues
+
+* [https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten](https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616#ref=rss)
+* [https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell](https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss)
+### leben
+
+* [https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten](https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616#ref=rss)
+* [https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger](https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger-a-a4ec4654-d928-4383-9203-67bde3331be1#ref=rss)
+### bekannt
+
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+### überblick
+
+* [https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist](https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss)
+* [https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen](https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss)
+### einzigen
+
+* [https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados](https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss)
+* [https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen](https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss)
+### großen
+
+* [https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados](https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss)
+* [https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen](https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss)
+### polizisten
+
+* [https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten](https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten-a-2e3d98c2-2a1d-4ec3-b75b-32225f879dd4#ref=rss)
+* [https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller](https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller-a-9b5d5a76-0c9a-4e32-9feb-5474d4410e58#ref=rss)
+### bedrohung
+
+* [https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten](https://www.spiegel.de/panorama/justiz/gewalt-gegen-polizisten-bka-registriert-mehr-als-46-000-taten-a-2e3d98c2-2a1d-4ec3-b75b-32225f879dd4#ref=rss)
+* [https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich](https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss)
+### kijahr
+
+* [https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn](https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss)
+### endet
+
+* [https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn](https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss)
+### maria
+
+* [https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger](https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger-a-a4ec4654-d928-4383-9203-67bde3331be1#ref=rss)
+### furtwängler
+
+* [https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger](https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger-a-a4ec4654-d928-4383-9203-67bde3331be1#ref=rss)
+### allem
+
+* [https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger](https://www.spiegel.de/panorama/leute/maria-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger-a-a4ec4654-d928-4383-9203-67bde3331be1#ref=rss)
+### bgh
+
+* [https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell](https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss)
+### teslafahrer
+
+* [https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell](https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss)
+### unfall
+
+* [https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell](https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss)
+### teureres
+
+* [https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell](https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss)
+### modell
+
+* [https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell](https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss)
+### frankreich
+
+* [https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich](https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss)
+### premierminister
+
+* [https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich](https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss)
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### kommen
+
+* [https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden](https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-820253552a4c#ref=rss)
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### keller
+
+* [https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller](https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller-a-9b5d5a76-0c9a-4e32-9feb-5474d4410e58#ref=rss)
+### sohn
+
+* [https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller](https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller-a-9b5d5a76-0c9a-4e32-9feb-5474d4410e58#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben](https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben-a-75af1355-2c7e-426b-b7a4-2c310d46b7f1#ref=rss)
+### downing
+
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### andy
+
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### burnham
+
+* [https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet](https://www.spiegel.de/ausland/downing-street-dementiert-dass-premier-burnham-auf-den-tod-von-larry-dem-kater-wartet-a-80dc3977-102d-4cdc-ac21-5e8e88b356ca#ref=rss)
+### eugenehmigung
+
+* [https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027](https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss)
+### startet
+
+* [https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen](https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen-a-77016d47-336d-4e8c-929a-f3167fb9d4f6#ref=rss)
+### ard
+
+* [https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen](https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss)
 
