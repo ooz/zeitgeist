@@ -4,88 +4,399 @@ tags: __no_header__
 
 # [Zeitgeist News Links](index.html)
 
-### 2026
+### trump
 
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-* [https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt](https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss)
-* [https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026](https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026-a-9c4cffc4-7225-46bd-a0f9-213fc86e8457#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes](https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes-a-3527c66c-9fc4-4b83-be52-65eaab910111#ref=rss)
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
-### mann
-
-* [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
-* [https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein](https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25#ref=rss)
-* [https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen](https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010#ref=rss)
-* [https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann](https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307#ref=rss)
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch](https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba](https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss)
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
 ### jahr
 
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-* [https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme](https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss)
-* [https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt](https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss)
-* [https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026](https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026-a-9c4cffc4-7225-46bd-a0f9-213fc86e8457#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes](https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes-a-3527c66c-9fc4-4b83-be52-65eaab910111#ref=rss)
-### wir
+* [https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung](https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss)
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+* [https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe](https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss)
+### silvester
 
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-* [https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026](https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026-a-9c4cffc4-7225-46bd-a0f9-213fc86e8457#ref=rss)
-* [https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann](https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307#ref=rss)
-### 2027
+* [https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe](https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news](https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei](https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss)
+### usa
 
-* [https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt](https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes](https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes-a-3527c66c-9fc4-4b83-be52-65eaab910111#ref=rss)
-### frankreich
+* [https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen](https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen-a-0f59caaa-65e8-4616-8e7c-402b981e898d#ref=rss)
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch](https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss)
+* [https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation](https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss)
+### jahreswechsel
 
-* [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
-* [https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein](https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25#ref=rss)
-### spritpreise
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe](https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss)
-### viele
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
-### unter
-
-* [https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein](https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen](https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss)
-### kroos
-
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-### zurück
-
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-* [https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann](https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307#ref=rss)
-### 25
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-* [https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren](https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss)
-### alle
-
-* [https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder](https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder-a-efa07add-e8bc-4b8e-9070-4076e73249d7#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes](https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes-a-3527c66c-9fc4-4b83-be52-65eaab910111#ref=rss)
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
+* [https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben](https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben-a-2e846507-de81-4c08-9260-29f923c28bbc#ref=rss)
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
 ### neue
 
-* [https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt](https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe](https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes](https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes-a-3527c66c-9fc4-4b83-be52-65eaab910111#ref=rss)
-### menschen
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss)
+* [https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort](https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort-a-c0c48a70-916e-4e37-978a-a1579a64cdcd#ref=rss)
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+* [https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation](https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss)
+### uspräsident
 
-* [https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt](https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss)
-* [https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche](https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche-a-15f458d7-81e0-4ce9-9bf2-7d4b785ba9b8#ref=rss)
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba](https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss)
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+### donald
+
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch](https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba](https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss)
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
 ### mehr
 
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-* [https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind](https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0#ref=rss)
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba](https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss)
 ### leben
 
-* [https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume](https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss)
-* [https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann](https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307#ref=rss)
-* [https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg](https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235#ref=rss)
+* [https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen](https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss)
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa](https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+### 2027
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden](https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss)
+### wir
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+* [https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe](https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0#ref=rss)
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+### ohne
+
+* [https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe](https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0#ref=rss)
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+* [https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike](https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss)
+* [https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt](https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss)
+### welt
+
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+* [https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden](https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss)
+* [https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt](https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss)
+### autos
+
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch](https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss)
+### hoeneß
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss)
+### essen
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+### ukraine
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+### russland
+
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+### mann
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
+### gekommen
+
+* [https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa](https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+### drei
+
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei](https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss)
+### kaliforniens
+
+* [https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen](https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen-a-0f59caaa-65e8-4616-8e7c-402b981e898d#ref=rss)
+* [https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben](https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben-a-2e846507-de81-4c08-9260-29f923c28bbc#ref=rss)
+### sollten
+
+* [https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen](https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen-a-0f59caaa-65e8-4616-8e7c-402b981e898d#ref=rss)
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+### china
+
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba](https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss)
+### droht
+
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch](https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss)
+### gesorgt
+
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
+### dürfen
+
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen](https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss)
+### kritik
+
+* [https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt](https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss)
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss)
+### kanada
+
+* [https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch](https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss)
+### uli
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss)
+### jamal
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss)
+### musiala
+
+* [https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala](https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss)
+### großbritannien
+
+* [https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen](https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss)
+### 18
+
+* [https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen](https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa](https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss)
+### kaufen
+
+* [https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen](https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss)
+### regierung
+
+* [https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen](https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss)
+* [https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba](https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss)
+### mehreren
+
+* [https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung](https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa](https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss)
+### schnell
+
+* [https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung](https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss)
+* [https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe](https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0#ref=rss)
+### verschoben
+
+* [https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben](https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben-a-2e846507-de81-4c08-9260-29f923c28bbc#ref=rss)
+### erstmals
+
+* [https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben](https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben-a-2e846507-de81-4c08-9260-29f923c28bbc#ref=rss)
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+### sport
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+### gesünder
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+### einmal
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
+### uns
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+### 2026
+
+* [https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen](https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss)
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+### verspricht
+
+* [https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba](https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss)
+* [https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft](https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-verspricht-erfolge-und-eu-mitgliedschaft-a-1ce05ddc-ce68-4ec7-b1ab-74874ab75ee3#ref=rss)
+### ich
+
+* [https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe](https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0#ref=rss)
+### großen
+
+* [https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe](https://www.spiegel.de/effilee/kochen-was-koche-ich-schnell-aus-den-zutaten-die-ich-schon-im-haus-habe-a-7e32c284-b332-48d3-8da9-0f01906cdad0#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
+### sieben
+
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+### neuen
+
+* [https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten](https://www.spiegel.de/effilee/essen-sieben-kochbuecher-die-uns-2026-ueberzeugt-haben-und-sie-im-neuen-jahr-begeistern-koennten-a-b0d39fe7-4bfa-45de-a6de-7e6ba1296278#ref=rss)
+### angriff
+
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+* [https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa](https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss)
+### angriffen
+
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+### iran
+
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+* [https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation](https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss)
+### irans
+
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+* [https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation](https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss)
+### außenminister
+
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+* [https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation](https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss)
+### weg
+
+* [https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff](https://www.spiegel.de/ausland/iran-krieg-donald-trump-wettert-gegen-teheran-und-vertagt-angriff-a-de07650b-8fcd-48e7-a54c-82af58756770#ref=rss)
+* [https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden](https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss)
+### cransmontana
+
+* [https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe](https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss)
+### angehörige
+
+* [https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe](https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss)
+### arm
+
+* [https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe](https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss)
+### stehen
+
+* [https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe](https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss)
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+### starben
+
+* [https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe](https://www.spiegel.de/ausland/crans-montana-angehoerige-gedenken-der-brandopfer-ein-jahr-nach-der-katastrophe-a-875c303e-2173-4ba9-87b5-382e3c0e527b#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+### deutschland
+
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news](https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss)
+### berlin
+
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news](https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss)
+### niedersachsen
+
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+### männer
+
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news](https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss)
+### einsatzkräfte
+
+* [https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027](https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss)
+* [https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news](https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss)
+### toter
+
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+### viele
+
+* [https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter](https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
+### frankreich
+
+* [https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden](https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
+### krieg
+
+* [https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden](https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+### zürich
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+### zwei
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+### deutsche
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+### schweizer
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+### bahnhof
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+### geworfen
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+### erst
+
+* [https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben](https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss)
+* [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
+### gta
+
+* [https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike](https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss)
+### 6
+
+* [https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike](https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss)
+### boobie
+
+* [https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike](https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss)
+### ike
+
+* [https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike](https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss)
+### ums
+
+* [https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa](https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss)
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+### kyjiw
+
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+### schweren
+
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+### drohnen
+
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+* [https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand](https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss)
+### menschen
+
+* [https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor](https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss)
+* [https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand](https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss)
+### jonas
+
+* [https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand](https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss)
+### kern
+
+* [https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand](https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss)
+### silvesteridee
+
+* [https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand](https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss)
+### unternehmen
+
+* [https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand](https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss)
+### antónio
+
+* [https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt](https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss)
+### guterres
+
+* [https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt](https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss)
+### mindestens
+
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+### unfällen
+
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+### polizei
+
+* [https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel](https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss)
+* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
+### newcomerin
+
+* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei](https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss)
+### annafay
+
+* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei](https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss)
+### scharfenberg
+
+* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei](https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss)
+### begeistert
+
+* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei](https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss)
+### rang
+
+* [https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei](https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss)
 ### straßburger
 
 * [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
@@ -101,257 +412,4 @@ tags: __no_header__
 ### evakuiert
 
 * [https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert](https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss)
-### tankrabatt
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe](https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss)
-### endet
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme](https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss)
-### chaos
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-### neujahr
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe](https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss)
-### steigen
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe](https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss)
-### silvestertag
-
-* [https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos](https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss)
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
-### waffenruhe
-
-* [https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet](https://www.spiegel.de/wirtschaft/charkiw-russischer-drohnenangriff-inmitten-von-waffenruhe-ein-kind-getoetet-a-1c0d2241-9b1b-46d2-96cf-cf0e79043e6c#ref=rss)
-### inneren
-
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-* [https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann](https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307#ref=rss)
-### fünf
-
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-### frauen
-
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-* [https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann](https://www.spiegel.de/psychologie/resilienz-wie-wir-krisen-gestaerkt-ueberstehen-und-was-dabei-helfen-kann-a-5e3143ba-549c-4519-879f-ea9379e0b307#ref=rss)
-### kennen
-
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-* [https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten](https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19#ref=rss)
-### sollten
-
-* [https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten](https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss)
-* [https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten](https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19#ref=rss)
-### drogenhändler
-
-* [https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein](https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25#ref=rss)
-### offenbar
-
-* [https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein](https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25#ref=rss)
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-### auflagen
-
-* [https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein](https://www.spiegel.de/ausland/frankreich-drogenhaendler-taucht-unter-justizminister-leitet-untersuchung-ein-a-f837d126-510d-45a9-b068-eec00218ab25#ref=rss)
-* [https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen](https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss)
-### hanseatic
-
-* [https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme](https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss)
-### bank
-
-* [https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme](https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss)
-### macht
-
-* [https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme](https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss)
-* [https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben](https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec#ref=rss)
-### tagen
-
-* [https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme](https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss)
-### unternehmen
-
-* [https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme](https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss)
-* [https://www.spiegel.de/netzwelt/apps/snapchat-fuer-us-teenager-gilt-bald-ein-90-minuten-tageslimit](https://www.spiegel.de/netzwelt/apps/snapchat-fuer-us-teenager-gilt-bald-ein-90-minuten-tageslimit-a-8d458811-9499-465c-9a6a-5a4b879dc9ec#ref=rss)
-### arbeitsrecht
-
-* [https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten](https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19#ref=rss)
-### toni
-
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-### icon
-
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-### league
-
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-### diesem
-
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-### format
-
-* [https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus](https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss)
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-### jahren
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-* [https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren](https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss)
-### abgehörtkolumne
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-### popkritik
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-### tot
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-* [https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg](https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235#ref=rss)
-### lang
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-* [https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg](https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235#ref=rss)
-### stellen
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-* [https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder](https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder-a-efa07add-e8bc-4b8e-9070-4076e73249d7#ref=rss)
-### 2001
-
-* [https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne](https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss)
-* [https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren](https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss)
-### manuel
-
-* [https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen](https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss)
-### cuesta
-
-* [https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen](https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss)
-### morúa
-
-* [https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen](https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss)
-### lange
-
-* [https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen](https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss)
-* [https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben](https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec#ref=rss)
-### irland
-
-* [https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder](https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder-a-efa07add-e8bc-4b8e-9070-4076e73249d7#ref=rss)
-### laienbrüder
-
-* [https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder](https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder-a-efa07add-e8bc-4b8e-9070-4076e73249d7#ref=rss)
-### trump
-
-* [https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben](https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec#ref=rss)
-* [https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026](https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026-a-9c4cffc4-7225-46bd-a0f9-213fc86e8457#ref=rss)
-### silvester
-
-* [https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt](https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss)
-* [https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes](https://www.spiegel.de/panorama/silvester-kiritimati-begruesst-2027-als-erstes-a-3527c66c-9fc4-4b83-be52-65eaab910111#ref=rss)
-### aiways
-
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-### u5
-
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-### hacker
-
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-### hilfe
-
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-* [https://www.spiegel.de/sport/wintersport/langlauf-victoria-carl-bereitet-sich-mit-mentaltrainer-auf-kritik-nach-dopingsperre-vor](https://www.spiegel.de/sport/wintersport/langlauf-victoria-carl-bereitet-sich-mit-mentaltrainer-auf-kritik-nach-dopingsperre-vor-a-fed3f6b6-59f1-4acb-89bf-cf9145a1dff5#ref=rss)
-### club
-
-* [https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker](https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss)
-* [https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg](https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235#ref=rss)
-### lars
-
-* [https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume](https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss)
-### bünning
-
-* [https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume](https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss)
-### gerade
-
-* [https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume](https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss)
-* [https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026](https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026-a-9c4cffc4-7225-46bd-a0f9-213fc86e8457#ref=rss)
-### florian
-
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-### wirtz
-
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-### fc
-
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-### liverpool
-
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-### aston
-
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-### villa
-
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-### deutschlands
-
-* [https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa](https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss)
-* [https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren](https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss)
-### lebenszufriedenheit
-
-* [https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche](https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche-a-15f458d7-81e0-4ce9-9bf2-7d4b785ba9b8#ref=rss)
-### finden
-
-* [https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche](https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche-a-15f458d7-81e0-4ce9-9bf2-7d4b785ba9b8#ref=rss)
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
-### dorf
-
-* [https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen](https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010#ref=rss)
-* [https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck](https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck-a-7a31c11c-ec08-418a-8075-0b8af1bf48a1#ref=rss)
-### miersch
-
-* [https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe](https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss)
-### nsa
-
-* [https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind](https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0#ref=rss)
-### dazu
-
-* [https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind](https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0#ref=rss)
-### cransmontana
-
-* [https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte](https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte-a-0889ed6c-173a-4443-b8be-c3095fe1dfd1#ref=rss)
-### schweiz
-
-* [https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte](https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte-a-0889ed6c-173a-4443-b8be-c3095fe1dfd1#ref=rss)
-### tote
-
-* [https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte](https://www.spiegel.de/ausland/crans-montana-wie-der-verheerende-brand-in-der-silvesternacht-die-schweiz-erschuetterte-a-0889ed6c-173a-4443-b8be-c3095fe1dfd1#ref=rss)
-* [https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck](https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck-a-7a31c11c-ec08-418a-8075-0b8af1bf48a1#ref=rss)
-### dinner
-
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
-### for
-
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
-### one
-
-* [https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft](https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d#ref=rss)
-### otto
-
-* [https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg](https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235#ref=rss)
-### schneitberger
-
-* [https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg](https://www.spiegel.de/sport/eishockey/otto-schneitberger-ist-tot-er-war-mister-deg-a-87f6897f-0a8e-4cbd-a361-db55375bb235#ref=rss)
-### susanne
-
-* [https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren](https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss)
-### holst
-
-* [https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren](https://www.spiegel.de/kultur/tv/susanne-holst-tagesschau-moderatorin-verabschiedet-sich-nach-25-jahren-a-f401b551-6239-421a-85a6-33d0b0818f77#ref=rss)
-### victoria
-
-* [https://www.spiegel.de/sport/wintersport/langlauf-victoria-carl-bereitet-sich-mit-mentaltrainer-auf-kritik-nach-dopingsperre-vor](https://www.spiegel.de/sport/wintersport/langlauf-victoria-carl-bereitet-sich-mit-mentaltrainer-auf-kritik-nach-dopingsperre-vor-a-fed3f6b6-59f1-4acb-89bf-cf9145a1dff5#ref=rss)
-### carl
-
-* [https://www.spiegel.de/sport/wintersport/langlauf-victoria-carl-bereitet-sich-mit-mentaltrainer-auf-kritik-nach-dopingsperre-vor](https://www.spiegel.de/sport/wintersport/langlauf-victoria-carl-bereitet-sich-mit-mentaltrainer-auf-kritik-nach-dopingsperre-vor-a-fed3f6b6-59f1-4acb-89bf-cf9145a1dff5#ref=rss)
 
